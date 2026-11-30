@@ -1,0 +1,7 @@
+project:
+  title: "Beyond Basic Literacy"
+
+execute:
+  echo: false
+  warning: false
+  message: false

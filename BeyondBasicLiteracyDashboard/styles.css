@@ -1,0 +1,138 @@
+/* Visual styling for Beyond Basic Literacy */
+:root {
+  --navy: #14243b;
+  --blue: #277da1;
+  --teal: #43aa8b;
+  --orange: #e07a36;
+  --purple: #8064a2;
+  --page-bg: #f4f7fb;
+}
+
+body {
+  background: var(--page-bg);
+}
+
+.navbar {
+  background: var(--navy) !important;
+  box-shadow: 0 2px 12px rgba(20, 36, 59, 0.14);
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: #ffffff !important;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: #a9dbe8 !important;
+}
+
+.dashboard-page {
+  padding-top: 0.4rem;
+}
+
+.card {
+  border: 1px solid #e5eaf1;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(30, 50, 80, 0.045);
+}
+
+.kpi-card {
+  min-height: 126px;
+  padding: 1.1rem 1.15rem;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #e4eaf1;
+  border-top: 4px solid var(--blue);
+  box-shadow: 0 3px 12px rgba(30, 50, 80, 0.045);
+}
+
+.kpi-blue { border-top-color: var(--blue); }
+.kpi-teal { border-top-color: var(--teal); }
+.kpi-orange { border-top-color: var(--orange); }
+.kpi-purple { border-top-color: var(--purple); }
+
+.kpi-label {
+  color: #64748b;
+  font-size: 0.83rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+}
+
+.kpi-value {
+  color: #14243b;
+  font-size: 2rem;
+  font-weight: 750;
+  line-height: 1.25;
+  margin: 0.25rem 0;
+}
+
+.kpi-note,
+.small-note {
+  color: #8290a3;
+  font-size: 0.75rem;
+}
+
+.sample-alert,
+.live-alert,
+.analysis-note {
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  margin: 0.3rem 0;
+  font-size: 0.9rem;
+}
+
+.sample-alert {
+  color: #784d0b;
+  background: #fff5df;
+  border: 1px solid #f4dba6;
+}
+
+.live-alert {
+  color: #155b48;
+  background: #e8f6f0;
+  border: 1px solid #bce5d5;
+}
+
+.analysis-note {
+  color: #42536a;
+  background: #eef3f8;
+  border: 1px solid #dce5ef;
+}
+
+.correlation-card {
+  padding: 1rem;
+  background: #f2f7fb;
+  border: 1px solid #dce8f1;
+  border-radius: 12px;
+}
+
+.correlation-value {
+  color: var(--blue);
+  font-size: 1.8rem;
+  font-weight: 750;
+  margin: 0.25rem 0 0.5rem;
+}
+
+.findings-wrap h4 {
+  color: var(--navy);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-top: 0.4rem;
+}
+
+.findings-wrap li {
+  margin-bottom: 0.45rem;
+}
+
+.sidebar-help {
+  color: #718096;
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 768px) {
+  .kpi-value {
+    font-size: 1.65rem;
+  }
+}
