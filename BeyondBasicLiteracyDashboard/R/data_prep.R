@@ -2,9 +2,24 @@
 # The sample values generated below are simulated and are only for testing.
 
 sample_region_names <- c(
-  "NCR", "CAR", "Region I", "Region II", "Region III", "Region IV-A",
-  "MIMAROPA", "Region V", "Region VI", "NIR", "Region VII", "Region VIII",
-  "Region IX", "Region X", "Region XI", "Region XII", "Region XIII", "BARMM"
+  "NCR",
+  "CAR",
+  "Region I",
+  "Region II",
+  "Region III",
+  "Region IV-A",
+  "MIMAROPA",
+  "Region V",
+  "Region VI",
+  "NIR",
+  "Region VII",
+  "Region VIII",
+  "Region IX",
+  "Region X",
+  "Region XI",
+  "Region XII",
+  "Region XIII",
+  "BARMM"
 )
 
 parse_numeric_column <- function(x) {
@@ -17,7 +32,10 @@ parse_numeric_column <- function(x) {
 read_template_csv <- function(data_dir, filename, expected_columns) {
   path <- file.path(data_dir, filename)
   if (!file.exists(path)) {
-    return(as.data.frame(stats::setNames(replicate(length(expected_columns), logical(0), simplify = FALSE), expected_columns)))
+    return(as.data.frame(stats::setNames(
+      replicate(length(expected_columns), logical(0), simplify = FALSE),
+      expected_columns
+    )))
   }
 
   result <- utils::read.csv(path, stringsAsFactors = FALSE, check.names = FALSE)
@@ -25,7 +43,9 @@ read_template_csv <- function(data_dir, filename, expected_columns) {
   if (length(missing_columns) > 0) {
     stop(
       paste0(
-        "The file data/", filename, " is missing these required column(s): ",
+        "The file data/",
+        filename,
+        " is missing these required column(s): ",
         paste(missing_columns, collapse = ", "),
         ". Check data/README.md for the required format."
       ),
@@ -41,12 +61,27 @@ make_sample_data <- function() {
   index <- seq_along(regions)
 
   # Simulated regional indicators. These are intentionally fictional examples.
-  basic <- pmin(99, pmax(82, 97.5 - (index - 1) * 0.43 + stats::rnorm(length(index), 0, 0.8)))
-  functional <- pmin(basic - 3, pmax(52, basic - (13 + index * 0.35 + stats::rnorm(length(index), 0, 1.2))))
+  basic <- pmin(
+    99,
+    pmax(82, 97.5 - (index - 1) * 0.43 + stats::rnorm(length(index), 0, 0.8))
+  )
+  functional <- pmin(
+    basic - 3,
+    pmax(52, basic - (13 + index * 0.35 + stats::rnorm(length(index), 0, 1.2)))
+  )
 
-  internet <- pmin(96, pmax(25, 31 + (basic - 82) * 3.1 + stats::rnorm(length(index), 0, 5)))
-  reading <- pmin(95, pmax(20, 37 + (basic - 82) * 2.0 + stats::rnorm(length(index), 0, 5)))
-  audiovisual <- pmin(99, pmax(35, 62 + (basic - 82) * 1.3 + stats::rnorm(length(index), 0, 4)))
+  internet <- pmin(
+    96,
+    pmax(25, 31 + (basic - 82) * 3.1 + stats::rnorm(length(index), 0, 5))
+  )
+  reading <- pmin(
+    95,
+    pmax(20, 37 + (basic - 82) * 2.0 + stats::rnorm(length(index), 0, 5))
+  )
+  audiovisual <- pmin(
+    99,
+    pmax(35, 62 + (basic - 82) * 1.3 + stats::rnorm(length(index), 0, 4))
+  )
 
   regional_literacy <- data.frame(
     region = regions,
@@ -63,7 +98,16 @@ make_sample_data <- function() {
     stringsAsFactors = FALSE
   )
 
-  basic_ages <- c("5-9", "10-14", "15-24", "25-34", "35-44", "45-54", "55-64", "65+")
+  basic_ages <- c(
+    "5-9",
+    "10-14",
+    "15-24",
+    "25-34",
+    "35-44",
+    "45-54",
+    "55-64",
+    "65+"
+  )
   detail_basic <- expand.grid(
     region = regions,
     sex = c("Female", "Male"),
@@ -74,7 +118,16 @@ make_sample_data <- function() {
   age_index <- match(detail_basic$age_group, basic_ages)
   sex_adjustment <- ifelse(detail_basic$sex == "Female", 0.4, -0.2)
   detail_basic$basic_literacy_rate <- round(
-    pmin(99, pmax(40, basic[region_index] - (age_index - 1) * 1.4 + sex_adjustment + stats::rnorm(nrow(detail_basic), 0, 0.5))),
+    pmin(
+      99,
+      pmax(
+        40,
+        basic[region_index] -
+          (age_index - 1) * 1.4 +
+          sex_adjustment +
+          stats::rnorm(nrow(detail_basic), 0, 0.5)
+      )
+    ),
     1
   )
 
@@ -89,7 +142,16 @@ make_sample_data <- function() {
   age_index <- match(detail_functional$age_group, functional_ages)
   sex_adjustment <- ifelse(detail_functional$sex == "Female", 0.6, -0.3)
   detail_functional$functional_literacy_rate <- round(
-    pmin(96, pmax(25, functional[region_index] - (age_index - 1) * 1.1 + sex_adjustment + stats::rnorm(nrow(detail_functional), 0, 0.8))),
+    pmin(
+      96,
+      pmax(
+        25,
+        functional[region_index] -
+          (age_index - 1) * 1.1 +
+          sex_adjustment +
+          stats::rnorm(nrow(detail_functional), 0, 0.8)
+      )
+    ),
     1
   )
 
@@ -101,14 +163,25 @@ make_sample_data <- function() {
   )
   region_index <- match(detail_levels$region, regions)
   age_index <- match(detail_levels$age_group, functional_ages)
-  total_population <- round(65000 + (region_index %% 5) * 12000 + age_index * 4500)
-  basic_share <- pmin(0.94, pmax(0.56, basic[region_index] / 100 - age_index * 0.012))
+  total_population <- round(
+    65000 + (region_index %% 5) * 12000 + age_index * 4500
+  )
+  basic_share <- pmin(
+    0.94,
+    pmax(0.56, basic[region_index] / 100 - age_index * 0.012)
+  )
   low_share <- pmin(0.30, pmax(0.04, (1 - basic_share) * 0.48 + 0.09))
   illiterate_share <- pmax(0.01, 1 - basic_share - low_share)
   share_total <- basic_share + low_share + illiterate_share
-  detail_levels$basic_literate_population <- round(total_population * basic_share / share_total)
-  detail_levels$low_literate_population <- round(total_population * low_share / share_total)
-  detail_levels$illiterate_population <- total_population - detail_levels$basic_literate_population - detail_levels$low_literate_population
+  detail_levels$basic_literate_population <- round(
+    total_population * basic_share / share_total
+  )
+  detail_levels$low_literate_population <- round(
+    total_population * low_share / share_total
+  )
+  detail_levels$illiterate_population <- total_population -
+    detail_levels$basic_literate_population -
+    detail_levels$low_literate_population
 
   media_trends <- expand.grid(
     year = c(2019, 2024),
@@ -117,7 +190,14 @@ make_sample_data <- function() {
   )
   media_trends$exposure_rate <- c(52.0, 46.0, 79.0, 83.0, 48.0, 72.0)
 
-  platforms <- c("Television", "Radio", "Newspapers", "Social media", "Online video", "Online news")
+  platforms <- c(
+    "Television",
+    "Radio",
+    "Newspapers",
+    "Social media",
+    "Online video",
+    "Online news"
+  )
   frequencies <- c("Daily", "Weekly", "Monthly", "Rarely/Never")
   media_frequency <- expand.grid(
     platform = platforms,
@@ -152,31 +232,50 @@ load_dashboard_data <- function(data_dir = "data", use_sample_data = TRUE) {
   } else {
     raw <- list(
       regional_literacy = read_template_csv(
-        data_dir, "regional_literacy.csv",
+        data_dir,
+        "regional_literacy.csv",
         c("region", "basic_literacy_rate", "functional_literacy_rate")
       ),
       regional_media = read_template_csv(
-        data_dir, "regional_media.csv",
-        c("region", "reading_exposure_rate", "audiovisual_exposure_rate", "internet_exposure_rate")
+        data_dir,
+        "regional_media.csv",
+        c(
+          "region",
+          "reading_exposure_rate",
+          "audiovisual_exposure_rate",
+          "internet_exposure_rate"
+        )
       ),
       basic_profile = read_template_csv(
-        data_dir, "basic_literacy_profile.csv",
+        data_dir,
+        "basic_literacy_profile.csv",
         c("region", "sex", "age_group", "basic_literacy_rate")
       ),
       functional_profile = read_template_csv(
-        data_dir, "functional_literacy_profile.csv",
+        data_dir,
+        "functional_literacy_profile.csv",
         c("region", "sex", "age_group", "functional_literacy_rate")
       ),
       literacy_levels = read_template_csv(
-        data_dir, "literacy_levels.csv",
-        c("region", "sex", "age_group", "illiterate_population", "low_literate_population", "basic_literate_population")
+        data_dir,
+        "literacy_levels.csv",
+        c(
+          "region",
+          "sex",
+          "age_group",
+          "illiterate_population",
+          "low_literate_population",
+          "basic_literate_population"
+        )
       ),
       media_trends = read_template_csv(
-        data_dir, "media_national_trend.csv",
+        data_dir,
+        "media_national_trend.csv",
         c("year", "media_type", "exposure_rate")
       ),
       media_frequency = read_template_csv(
-        data_dir, "media_platform_frequency.csv",
+        data_dir,
+        "media_platform_frequency.csv",
         c("platform", "frequency", "exposure_rate")
       )
     )
@@ -186,7 +285,11 @@ load_dashboard_data <- function(data_dir = "data", use_sample_data = TRUE) {
   # Convert numeric fields. Rates are expected to be 0-100 percentages.
   rate_columns <- list(
     regional_literacy = c("basic_literacy_rate", "functional_literacy_rate"),
-    regional_media = c("reading_exposure_rate", "audiovisual_exposure_rate", "internet_exposure_rate"),
+    regional_media = c(
+      "reading_exposure_rate",
+      "audiovisual_exposure_rate",
+      "internet_exposure_rate"
+    ),
     basic_profile = "basic_literacy_rate",
     functional_profile = "functional_literacy_rate",
     media_trends = "exposure_rate",
@@ -206,26 +309,47 @@ load_dashboard_data <- function(data_dir = "data", use_sample_data = TRUE) {
   if ("year" %in% names(raw$media_trends)) {
     raw$media_trends$year <- parse_numeric_column(raw$media_trends$year)
   }
-  population_columns <- c("illiterate_population", "low_literate_population", "basic_literate_population")
+  population_columns <- c(
+    "illiterate_population",
+    "low_literate_population",
+    "basic_literate_population"
+  )
   for (column_name in population_columns) {
     if (column_name %in% names(raw$literacy_levels)) {
-      raw$literacy_levels[[column_name]] <- parse_numeric_column(raw$literacy_levels[[column_name]])
+      raw$literacy_levels[[
+        column_name
+      ]] <- parse_numeric_column(raw$literacy_levels[[column_name]])
     }
   }
 
   # Required regional tables are joined using the region name.
   if (nrow(raw$regional_literacy) == 0) {
-    stop("regional_literacy.csv has no data rows. Add the Table 4 regional rates, or set use_sample_data <- TRUE for the demo.", call. = FALSE)
+    stop(
+      "regional_literacy.csv has no data rows. Add the Table 4 regional rates, or set use_sample_data <- TRUE for the demo.",
+      call. = FALSE
+    )
   }
   if (nrow(raw$regional_media) == 0) {
-    stop("regional_media.csv has no data rows. Add the regional media rates, or set use_sample_data <- TRUE for the demo.", call. = FALSE)
+    stop(
+      "regional_media.csv has no data rows. Add the regional media rates, or set use_sample_data <- TRUE for the demo.",
+      call. = FALSE
+    )
   }
 
-  regional <- merge(raw$regional_literacy, raw$regional_media, by = "region", all = TRUE)
+  regional <- merge(
+    raw$regional_literacy,
+    raw$regional_media,
+    by = "region",
+    all = TRUE
+  )
   regional$region <- as.character(regional$region)
 
   # Ensure optional profile fields can be filtered safely.
-  for (dataset_name in c("basic_profile", "functional_profile", "literacy_levels")) {
+  for (dataset_name in c(
+    "basic_profile",
+    "functional_profile",
+    "literacy_levels"
+  )) {
     dataset <- raw[[dataset_name]]
     for (column_name in c("region", "sex", "age_group")) {
       if (column_name %in% names(dataset)) {

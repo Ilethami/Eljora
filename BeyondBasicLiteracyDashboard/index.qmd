@@ -25,7 +25,7 @@ library(plotly)
 # Keep TRUE while exploring this template. The values are SIMULATED examples,
 # not official PSA statistics. After filling the CSV files in /data, change
 # this to FALSE so the dashboard reads your actual data.
-use_sample_data <- TRUE
+use_sample_data <- FALSE
 
 dashboard_data <- load_dashboard_data(
   data_dir = "data",

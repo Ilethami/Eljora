@@ -359,23 +359,23 @@ grid-auto-rows: minmax(0, 1fr);">
 <label class="control-label" id="regions-label" for="regions">Regions included</label>
 <div>
 <select class="shiny-input-select form-control" id="regions" multiple="multiple"><option value="BARMM" selected="">BARMM</option>
+<option value="Bicol Region" selected="">Bicol Region</option>
+<option value="Cagayan Valley" selected="">Cagayan Valley</option>
+<option value="CALABARZON" selected="">CALABARZON</option>
 <option value="CAR" selected="">CAR</option>
+<option value="Caraga" selected="">Caraga</option>
+<option value="Central Luzon" selected="">Central Luzon</option>
+<option value="Central Visayas" selected="">Central Visayas</option>
+<option value="Davao Region" selected="">Davao Region</option>
+<option value="Eastern Visayas" selected="">Eastern Visayas</option>
+<option value="Ilocos Region" selected="">Ilocos Region</option>
 <option value="MIMAROPA" selected="">MIMAROPA</option>
 <option value="NCR" selected="">NCR</option>
 <option value="NIR" selected="">NIR</option>
-<option value="Region I" selected="">Region I</option>
-<option value="Region II" selected="">Region II</option>
-<option value="Region III" selected="">Region III</option>
-<option value="Region IV-A" selected="">Region IV-A</option>
-<option value="Region IX" selected="">Region IX</option>
-<option value="Region V" selected="">Region V</option>
-<option value="Region VI" selected="">Region VI</option>
-<option value="Region VII" selected="">Region VII</option>
-<option value="Region VIII" selected="">Region VIII</option>
-<option value="Region X" selected="">Region X</option>
-<option value="Region XI" selected="">Region XI</option>
-<option value="Region XII" selected="">Region XII</option>
-<option value="Region XIII" selected="">Region XIII</option></select>
+<option value="Northern Mindanao" selected="">Northern Mindanao</option>
+<option value="SOCCSKSARGEN" selected="">SOCCSKSARGEN</option>
+<option value="Western Visayas" selected="">Western Visayas</option>
+<option value="Zamboanga Peninsula" selected="">Zamboanga Peninsula</option></select>
 <script type="application/json" data-for="regions">{"placeholder":"Choose one or more regions","plugins":["selectize-plugin-a11y"]}</script>
 </div>
 </div>
@@ -398,12 +398,14 @@ grid-auto-rows: minmax(0, 1fr);">
 <select id="age_filter" class="shiny-input-select"><option value="All" selected="">All</option>
 <option value="5-9">5-9</option>
 <option value="10-14">10-14</option>
-<option value="15-24">15-24</option>
-<option value="25-34">25-34</option>
-<option value="35-44">35-44</option>
-<option value="45-54">45-54</option>
-<option value="55-64">55-64</option>
-<option value="65+">65+</option></select>
+<option value="15-19">15-19</option>
+<option value="20-24">20-24</option>
+<option value="25-29">25-29</option>
+<option value="30-39">30-39</option>
+<option value="40-49">40-49</option>
+<option value="50-59">50-59</option>
+<option value="60-64">60-64</option>
+<option value="60+">60+</option></select>
 <script type="application/json" data-for="age_filter" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
 </div>
 </div>
@@ -436,7 +438,7 @@ library(plotly)
 # Keep TRUE while exploring this template. The values are SIMULATED examples,
 # not official PSA statistics. After filling the CSV files in /data, change
 # this to FALSE so the dashboard reads your actual data.
-use_sample_data <- TRUE
+use_sample_data <- FALSE
 
 dashboard_data <- load_dashboard_data(
   data_dir = "data",
