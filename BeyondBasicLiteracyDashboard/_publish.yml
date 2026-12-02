@@ -1,0 +1,4 @@
+- source: index.qmd
+  posit-connect-cloud:
+    - id: 01a236c5-d9f1-8369-b325-93d9e7441174
+      url: https://connect.posit.cloud/ilethami/content/01a236c5-d9f1-8369-b325-93d9e7441174
