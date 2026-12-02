@@ -354,6 +354,146 @@ grid-auto-rows: minmax(0, 1fr);">
 </div>
 </div>
 </div></div><aside id="bslib-sidebar-1" class="sidebar html-fill-container html-fill-item"><div class="html-fill-container html-fill-item">
+<div class="cell-output-display">
+<style type="text/css">/* Visual styling for Beyond Basic Literacy */
+:root {
+  --navy: #14243b;
+  --blue: #277da1;
+  --teal: #43aa8b;
+  --orange: #e07a36;
+  --purple: #8064a2;
+  --page-bg: #f4f7fb;
+}
+
+body {
+  background: var(--page-bg);
+}
+
+.navbar {
+  background: var(--navy) !important;
+  box-shadow: 0 2px 12px rgba(20, 36, 59, 0.14);
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: #ffffff !important;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: #a9dbe8 !important;
+}
+
+.dashboard-page {
+  padding-top: 0.4rem;
+}
+
+.card {
+  border: 1px solid #e5eaf1;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(30, 50, 80, 0.045);
+}
+
+.kpi-card {
+  min-height: 126px;
+  padding: 1.1rem 1.15rem;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #e4eaf1;
+  border-top: 4px solid var(--blue);
+  box-shadow: 0 3px 12px rgba(30, 50, 80, 0.045);
+}
+
+.kpi-blue { border-top-color: var(--blue); }
+.kpi-teal { border-top-color: var(--teal); }
+.kpi-orange { border-top-color: var(--orange); }
+.kpi-purple { border-top-color: var(--purple); }
+
+.kpi-label {
+  color: #64748b;
+  font-size: 0.83rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+}
+
+.kpi-value {
+  color: #14243b;
+  font-size: 2rem;
+  font-weight: 750;
+  line-height: 1.25;
+  margin: 0.25rem 0;
+}
+
+.kpi-note,
+.small-note {
+  color: #8290a3 ;
+  font-size: 0.75rem ;
+}
+
+.sample-alert,
+.live-alert,
+.analysis-note {
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  margin: 0.3rem 0;
+  font-size: 0.9rem;
+}
+
+.sample-alert {
+  color: #784d0b;
+  background: #fff5df;
+  border: 1px solid #f4dba6;
+}
+
+.live-alert {
+  color: #155b48;
+  background: #e8f6f0;
+  border: 1px solid #bce5d5;
+}
+
+.analysis-note {
+  color: #42536a;
+  background: #eef3f8;
+  border: 1px solid #dce5ef;
+}
+
+.correlation-card {
+  padding: 1rem;
+  background: #f2f7fb;
+  border: 1px solid #dce8f1;
+  border-radius: 12px;
+}
+
+.correlation-value {
+  color: var(--blue);
+  font-size: 1.8rem;
+  font-weight: 750;
+  margin: 0.25rem 0 0.5rem;
+}
+
+.findings-wrap h4 {
+  color: var(--navy);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-top: 0.4rem;
+}
+
+.findings-wrap li {
+  margin-bottom: 0.45rem;
+}
+
+.sidebar-help {
+  color: #718096;
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 768px) {
+  .kpi-value {
+    font-size: 1.65rem;
+  }
+}</style>
+</div>
 <div class="cell-output-display no-overflow-x">
 <div class="form-group shiny-input-container">
 <label class="control-label" id="regions-label" for="regions">Regions included</label>
@@ -428,7 +568,6 @@ bslib.Sidebar.initCollapsibleAll()
 <script type="application/shiny-prerendered" data-context="server-start">
 # Load the data-preparation functions and dashboard data.
 source("R/data_prep.R")
-
 library(shiny)
 library(plotly)
 
@@ -439,8 +578,8 @@ library(plotly)
 use_sample_data <- FALSE
 
 dashboard_data <- load_dashboard_data(
-  data_dir = "data",
-  use_sample_data = use_sample_data
+    data_dir = "data",
+    use_sample_data = use_sample_data
 )
 
 regional_data <- dashboard_data$regional
@@ -452,512 +591,526 @@ media_frequency <- dashboard_data$media_frequency
 
 region_choices <- sort(unique(regional_data$region))
 if (length(region_choices) == 0) {
-  stop("No regional data were loaded. Check the CSV files in the data folder.")
+    stop("No regional data were loaded. Check the CSV files in the data folder.")
 }
 
 age_values <- unique(c(
-  as.character(basic_profile$age_group),
-  as.character(functional_profile$age_group),
-  as.character(literacy_levels$age_group)
+    as.character(basic_profile$age_group),
+    as.character(functional_profile$age_group),
+    as.character(literacy_levels$age_group)
 ))
 age_values <- age_values[!is.na(age_values) & nzchar(age_values)]
 age_order <- c("5-9", "10-14", "15-24", "25-34", "35-44", "45-54", "55-64", "65+")
 age_choices <- c(age_order[age_order %in% age_values], sort(setdiff(age_values, age_order)))
 
 media_labels <- c(
-  reading_exposure_rate = "Reading exposure",
-  audiovisual_exposure_rate = "Audio/visual exposure",
-  internet_exposure_rate = "Internet platform exposure"
+    reading_exposure_rate = "Reading exposure",
+    audiovisual_exposure_rate = "Audio/visual exposure",
+    internet_exposure_rate = "Internet platform exposure"
 )
 
 literacy_labels <- c(
-  basic_literacy_rate = "Basic literacy rate",
-  functional_literacy_rate = "Functional literacy rate"
+    basic_literacy_rate = "Basic literacy rate",
+    functional_literacy_rate = "Functional literacy rate"
 )
 
 format_rate <- function(x) {
-  if (length(x) == 0 || !is.finite(x)) return("N/A")
-  paste0(sprintf("%.1f", x), "%")
+    if (length(x) == 0 || !is.finite(x)) {
+        return("N/A")
+    }
+    paste0(sprintf("%.1f", x), "%")
 }
 </script>
  
 <script type="application/shiny-prerendered" data-context="server">
 # Apply the region selector to regional summaries.
 selected_regions <- reactive({
-  chosen <- input$regions
-  if (is.null(chosen) || length(chosen) == 0) {
-    region_choices
-  } else {
-    chosen
-  }
+    chosen <- input$regions
+    if (is.null(chosen) || length(chosen) == 0) {
+        region_choices
+    } else {
+        chosen
+    }
 })
 
 filtered_regions <- reactive({
-  dplyr::filter(regional_data, region %in% selected_regions())
+    dplyr::filter(regional_data, region %in% selected_regions())
 })
 
 # Apply region, sex, and age filters to detailed literacy datasets.
 filter_profile <- function(data) {
-  if (nrow(data) == 0) return(data)
+    if (nrow(data) == 0) {
+        return(data)
+    }
 
-  result <- data
-  if (!is.null(input$regions) && length(input$regions) > 0) {
-    result <- dplyr::filter(result, region %in% input$regions)
-  }
-  if (!is.null(input$sex_filter) && input$sex_filter != "All" && "sex" %in% names(result)) {
-    result <- dplyr::filter(result, sex == input$sex_filter)
-  }
-  if (!is.null(input$age_filter) && input$age_filter != "All" && "age_group" %in% names(result)) {
-    result <- dplyr::filter(result, age_group == input$age_filter)
-  }
-  result
+    result <- data
+    if (!is.null(input$regions) && length(input$regions) > 0) {
+        result <- dplyr::filter(result, region %in% input$regions)
+    }
+    if (!is.null(input$sex_filter) && input$sex_filter != "All" && "sex" %in% names(result)) {
+        result <- dplyr::filter(result, sex == input$sex_filter)
+    }
+    if (!is.null(input$age_filter) && input$age_filter != "All" && "age_group" %in% names(result)) {
+        result <- dplyr::filter(result, age_group == input$age_filter)
+    }
+    result
 }
 
 # Compute the selected Spearman correlation using complete regional pairs.
 correlation_result <- reactive({
-  d <- filtered_regions()
-  x_name <- input$media_variable
-  y_name <- input$literacy_variable
+    d <- filtered_regions()
+    x_name <- input$media_variable
+    y_name <- input$literacy_variable
 
-  if (is.null(x_name) || is.null(y_name) ||
-      !x_name %in% names(d) || !y_name %in% names(d)) {
-    return(list(ok = FALSE, message = "Choose an available media and literacy variable."))
-  }
+    if (is.null(x_name) || is.null(y_name) ||
+        !x_name %in% names(d) || !y_name %in% names(d)) {
+        return(list(ok = FALSE, message = "Choose an available media and literacy variable."))
+    }
 
-  x <- suppressWarnings(as.numeric(d[[x_name]]))
-  y <- suppressWarnings(as.numeric(d[[y_name]]))
-  complete <- stats::complete.cases(x, y)
-  x <- x[complete]
-  y <- y[complete]
-  n <- length(x)
+    x <- suppressWarnings(as.numeric(d[[x_name]]))
+    y <- suppressWarnings(as.numeric(d[[y_name]]))
+    complete <- stats::complete.cases(x, y)
+    x <- x[complete]
+    y <- y[complete]
+    n <- length(x)
 
-  if (n < 3) {
-    return(list(ok = FALSE, message = "Select at least three regions with complete data to calculate a correlation."))
-  }
-  if (length(unique(x)) < 2 || length(unique(y)) < 2) {
-    return(list(ok = FALSE, message = "The selected variables do not vary enough to calculate a correlation."))
-  }
+    if (n < 3) {
+        return(list(ok = FALSE, message = "Select at least three regions with complete data to calculate a correlation."))
+    }
+    if (length(unique(x)) < 2 || length(unique(y)) < 2) {
+        return(list(ok = FALSE, message = "The selected variables do not vary enough to calculate a correlation."))
+    }
 
-  test <- tryCatch(
-    stats::cor.test(x, y, method = "spearman", exact = FALSE),
-    error = function(e) NULL
-  )
+    test <- tryCatch(
+        stats::cor.test(x, y, method = "spearman", exact = FALSE),
+        error = function(e) NULL
+    )
 
-  if (is.null(test)) {
-    return(list(ok = FALSE, message = "The correlation could not be calculated from the selected data."))
-  }
+    if (is.null(test)) {
+        return(list(ok = FALSE, message = "The correlation could not be calculated from the selected data."))
+    }
 
-  rho <- unname(test$estimate)
-  p_value <- test$p.value
-  strength <- if (abs(rho) < 0.20) "very weak" else if (abs(rho) < 0.40) "weak" else if (abs(rho) < 0.60) "moderate" else if (abs(rho) < 0.80) "strong" else "very strong"
-  direction <- if (rho > 0) "positive" else if (rho < 0) "negative" else "near-zero"
+    rho <- unname(test$estimate)
+    p_value <- test$p.value
+    strength <- if (abs(rho) < 0.20) "very weak" else if (abs(rho) < 0.40) "weak" else if (abs(rho) < 0.60) "moderate" else if (abs(rho) < 0.80) "strong" else "very strong"
+    direction <- if (rho > 0) "positive" else if (rho < 0) "negative" else "near-zero"
 
-  list(
-    ok = TRUE,
-    rho = rho,
-    p_value = p_value,
-    n = n,
-    strength = strength,
-    direction = direction,
-    x_label = unname(media_labels[[x_name]]),
-    y_label = unname(literacy_labels[[y_name]])
-  )
+    list(
+        ok = TRUE,
+        rho = rho,
+        p_value = p_value,
+        n = n,
+        strength = strength,
+        direction = direction,
+        x_label = unname(media_labels[[x_name]]),
+        y_label = unname(literacy_labels[[y_name]])
+    )
 })
 
 # KPI cards. These are averages across the selected regions, not national
 # population-weighted estimates.
 output$kpi_basic <- renderUI({
-  d <- filtered_regions()
-  value <- mean(d$basic_literacy_rate, na.rm = TRUE)
-  tags$div(class = "kpi-card kpi-blue",
-    tags$div(class = "kpi-label", "Average basic literacy rate"),
-    tags$div(class = "kpi-value", format_rate(value)),
-    tags$div(class = "kpi-note", "Average of selected regional rates")
-  )
+    d <- filtered_regions()
+    value <- mean(d$basic_literacy_rate, na.rm = TRUE)
+    tags$div(
+        class = "kpi-card kpi-blue",
+        tags$div(class = "kpi-label", "Average basic literacy rate"),
+        tags$div(class = "kpi-value", format_rate(value)),
+        tags$div(class = "kpi-note", "Average of selected regional rates")
+    )
 })
 
 output$kpi_functional <- renderUI({
-  d <- filtered_regions()
-  value <- mean(d$functional_literacy_rate, na.rm = TRUE)
-  tags$div(class = "kpi-card kpi-teal",
-    tags$div(class = "kpi-label", "Average functional literacy rate"),
-    tags$div(class = "kpi-value", format_rate(value)),
-    tags$div(class = "kpi-note", "Average of selected regional rates")
-  )
+    d <- filtered_regions()
+    value <- mean(d$functional_literacy_rate, na.rm = TRUE)
+    tags$div(
+        class = "kpi-card kpi-teal",
+        tags$div(class = "kpi-label", "Average functional literacy rate"),
+        tags$div(class = "kpi-value", format_rate(value)),
+        tags$div(class = "kpi-note", "Average of selected regional rates")
+    )
 })
 
 output$kpi_gap <- renderUI({
-  d <- filtered_regions()
-  gap <- mean(d$basic_literacy_rate - d$functional_literacy_rate, na.rm = TRUE)
-  tags$div(class = "kpi-card kpi-orange",
-    tags$div(class = "kpi-label", "Average literacy gap"),
-    tags$div(class = "kpi-value", if (is.finite(gap)) paste0(sprintf("%.1f", gap), " pp") else "N/A"),
-    tags$div(class = "kpi-note", "Basic minus functional literacy")
-  )
+    d <- filtered_regions()
+    gap <- mean(d$basic_literacy_rate - d$functional_literacy_rate, na.rm = TRUE)
+    tags$div(
+        class = "kpi-card kpi-orange",
+        tags$div(class = "kpi-label", "Average literacy gap"),
+        tags$div(class = "kpi-value", if (is.finite(gap)) paste0(sprintf("%.1f", gap), " pp") else "N/A"),
+        tags$div(class = "kpi-note", "Basic minus functional literacy")
+    )
 })
 
 output$kpi_regions <- renderUI({
-  d <- filtered_regions()
-  tags$div(class = "kpi-card kpi-purple",
-    tags$div(class = "kpi-label", "Regions included"),
-    tags$div(class = "kpi-value", as.character(nrow(d))),
-    tags$div(class = "kpi-note", "Based on the current region selection")
-  )
+    d <- filtered_regions()
+    tags$div(
+        class = "kpi-card kpi-purple",
+        tags$div(class = "kpi-label", "Regions included"),
+        tags$div(class = "kpi-value", as.character(nrow(d))),
+        tags$div(class = "kpi-note", "Based on the current region selection")
+    )
 })
 
 output$data_notice <- renderUI({
-  if (dashboard_data$is_sample) {
-    tags$div(class = "sample-alert",
-      tags$strong("DEMO DATA: "),
-      "The displayed values are simulated for testing the template. They are not official PSA findings. Replace the CSV files and set use_sample_data <- FALSE before submitting."
-    )
-  } else {
-    tags$div(class = "live-alert",
-      tags$strong("YOUR DATA IS LOADED: "),
-      "The dashboard is reading the CSV files in the data folder. Check all values and source references before publishing."
-    )
-  }
+    if (dashboard_data$is_sample) {
+        tags$div(
+            class = "sample-alert",
+            tags$strong("DEMO DATA: "),
+            "The displayed values are simulated for testing the template. They are not official PSA findings. Replace the CSV files and set use_sample_data <- FALSE before submitting."
+        )
+    } else {
+        tags$div(
+            class = "live-alert",
+            tags$strong("YOUR DATA IS LOADED: "),
+            "The dashboard is reading the CSV files in the data folder. Check all values and source references before publishing."
+        )
+    }
 })
 
 output$about_data_notice <- renderUI({
-  if (dashboard_data$is_sample) {
-    tags$div(class = "sample-alert",
-      "This preview uses simulated data. Do not quote its statistics in your report or presentation."
-    )
-  } else {
-    tags$div(class = "live-alert",
-      "Actual-data mode is active. Verify that each table has been cleaned, aligned, and documented correctly."
-    )
-  }
+    if (dashboard_data$is_sample) {
+        tags$div(
+            class = "sample-alert",
+            "This preview uses simulated data. Do not quote its statistics in your report or presentation."
+        )
+    } else {
+        tags$div(
+            class = "live-alert",
+            "Actual-data mode is active. Verify that each table has been cleaned, aligned, and documented correctly."
+        )
+    }
 })
 
 # Home: literacy comparison.
 output$home_literacy_chart <- renderPlotly({
-  d <- filtered_regions()
-  validate(need(nrow(d) > 0, "Select at least one region."))
+    d <- filtered_regions()
+    validate(need(nrow(d) > 0, "Select at least one region."))
 
-  ordered_regions <- dplyr::arrange(d, functional_literacy_rate)$region
-  plot_data <- d |>
-    tidyr::pivot_longer(
-      cols = c(basic_literacy_rate, functional_literacy_rate),
-      names_to = "literacy_type",
-      values_to = "rate"
+    ordered_regions <- dplyr::arrange(d, functional_literacy_rate)$region
+    plot_data <- d |>
+        tidyr::pivot_longer(
+            cols = c(basic_literacy_rate, functional_literacy_rate),
+            names_to = "literacy_type",
+            values_to = "rate"
+        )
+    plot_data$region <- factor(plot_data$region, levels = ordered_regions)
+    plot_data$literacy_type <- factor(
+        plot_data$literacy_type,
+        levels = c("basic_literacy_rate", "functional_literacy_rate"),
+        labels = c("Basic literacy", "Functional literacy")
     )
-  plot_data$region <- factor(plot_data$region, levels = ordered_regions)
-  plot_data$literacy_type <- factor(
-    plot_data$literacy_type,
-    levels = c("basic_literacy_rate", "functional_literacy_rate"),
-    labels = c("Basic literacy", "Functional literacy")
-  )
 
-  p <- ggplot2::ggplot(
-    plot_data,
-    ggplot2::aes(
-      x = region, y = rate, fill = literacy_type,
-      text = paste0(region, "<br>", literacy_type, ": ", sprintf("%.1f%%", rate))
-    )
-  ) +
-    ggplot2::geom_col(position = "dodge", width = 0.72) +
-    ggplot2::coord_flip() +
-    ggplot2::scale_fill_manual(values = c("Basic literacy" = "#277DA1", "Functional literacy" = "#43AA8B")) +
-    ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20), expand = c(0, 0)) +
-    ggplot2::labs(x = NULL, y = "Rate (%)", fill = NULL) +
-    ggplot2::theme_minimal(base_size = 12) +
-    ggplot2::theme(legend.position = "top", panel.grid.minor = ggplot2::element_blank())
+    p <- ggplot2::ggplot(
+        plot_data,
+        ggplot2::aes(
+            x = region, y = rate, fill = literacy_type,
+            text = paste0(region, "<br>", literacy_type, ": ", sprintf("%.1f%%", rate))
+        )
+    ) +
+        ggplot2::geom_col(position = "dodge", width = 0.72) +
+        ggplot2::coord_flip() +
+        ggplot2::scale_fill_manual(values = c("Basic literacy" = "#277DA1", "Functional literacy" = "#43AA8B")) +
+        ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20), expand = c(0, 0)) +
+        ggplot2::labs(x = NULL, y = "Rate (%)", fill = NULL) +
+        ggplot2::theme_minimal(base_size = 12) +
+        ggplot2::theme(legend.position = "top", panel.grid.minor = ggplot2::element_blank())
 
-  plotly::ggplotly(p, tooltip = "text")
+    plotly::ggplotly(p, tooltip = "text")
 })
 
 # Home: media exposure comparison.
 output$home_media_chart <- renderPlotly({
-  d <- filtered_regions()
-  validate(need(nrow(d) > 0, "Select at least one region."))
+    d <- filtered_regions()
+    validate(need(nrow(d) > 0, "Select at least one region."))
 
-  media_cols <- intersect(names(media_labels), names(d))
-  validate(need(length(media_cols) > 0, "No regional media indicators were found."))
+    media_cols <- intersect(names(media_labels), names(d))
+    validate(need(length(media_cols) > 0, "No regional media indicators were found."))
 
-  plot_data <- d |>
-    tidyr::pivot_longer(
-      cols = dplyr::all_of(media_cols),
-      names_to = "media_type",
-      values_to = "rate"
+    plot_data <- d |>
+        tidyr::pivot_longer(
+            cols = dplyr::all_of(media_cols),
+            names_to = "media_type",
+            values_to = "rate"
+        )
+    plot_data$media_type <- factor(
+        plot_data$media_type,
+        levels = media_cols,
+        labels = unname(media_labels[media_cols])
     )
-  plot_data$media_type <- factor(
-    plot_data$media_type,
-    levels = media_cols,
-    labels = unname(media_labels[media_cols])
-  )
 
-  p <- ggplot2::ggplot(
-    plot_data,
-    ggplot2::aes(
-      x = region, y = rate, fill = media_type,
-      text = paste0(region, "<br>", media_type, ": ", sprintf("%.1f%%", rate))
-    )
-  ) +
-    ggplot2::geom_col(position = "dodge", width = 0.72) +
-    ggplot2::coord_flip() +
-    ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20), expand = c(0, 0)) +
-    ggplot2::labs(x = NULL, y = "Exposure rate (%)", fill = NULL) +
-    ggplot2::theme_minimal(base_size = 12) +
-    ggplot2::theme(legend.position = "top", panel.grid.minor = ggplot2::element_blank())
+    p <- ggplot2::ggplot(
+        plot_data,
+        ggplot2::aes(
+            x = region, y = rate, fill = media_type,
+            text = paste0(region, "<br>", media_type, ": ", sprintf("%.1f%%", rate))
+        )
+    ) +
+        ggplot2::geom_col(position = "dodge", width = 0.72) +
+        ggplot2::coord_flip() +
+        ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20), expand = c(0, 0)) +
+        ggplot2::labs(x = NULL, y = "Exposure rate (%)", fill = NULL) +
+        ggplot2::theme_minimal(base_size = 12) +
+        ggplot2::theme(legend.position = "top", panel.grid.minor = ggplot2::element_blank())
 
-  plotly::ggplotly(p, tooltip = "text")
+    plotly::ggplotly(p, tooltip = "text")
 })
 
 # Regional Analysis: same data with a dedicated comparison view.
 output$regional_literacy_chart <- renderPlotly({
-  d <- filtered_regions()
-  validate(need(nrow(d) > 0, "Select at least one region."))
-  ordered_regions <- dplyr::arrange(d, functional_literacy_rate)$region
-  plot_data <- d |>
-    tidyr::pivot_longer(
-      cols = c(basic_literacy_rate, functional_literacy_rate),
-      names_to = "literacy_type",
-      values_to = "rate"
+    d <- filtered_regions()
+    validate(need(nrow(d) > 0, "Select at least one region."))
+    ordered_regions <- dplyr::arrange(d, functional_literacy_rate)$region
+    plot_data <- d |>
+        tidyr::pivot_longer(
+            cols = c(basic_literacy_rate, functional_literacy_rate),
+            names_to = "literacy_type",
+            values_to = "rate"
+        )
+    plot_data$region <- factor(plot_data$region, levels = ordered_regions)
+    plot_data$literacy_type <- factor(
+        plot_data$literacy_type,
+        levels = c("basic_literacy_rate", "functional_literacy_rate"),
+        labels = c("Basic literacy", "Functional literacy")
     )
-  plot_data$region <- factor(plot_data$region, levels = ordered_regions)
-  plot_data$literacy_type <- factor(
-    plot_data$literacy_type,
-    levels = c("basic_literacy_rate", "functional_literacy_rate"),
-    labels = c("Basic literacy", "Functional literacy")
-  )
-  p <- ggplot2::ggplot(plot_data, ggplot2::aes(
-    x = region, y = rate, fill = literacy_type,
-    text = paste0(region, "<br>", literacy_type, ": ", sprintf("%.1f%%", rate))
-  )) +
-    ggplot2::geom_col(position = "dodge", width = 0.72) +
-    ggplot2::coord_flip() +
-    ggplot2::scale_fill_manual(values = c("Basic literacy" = "#277DA1", "Functional literacy" = "#43AA8B")) +
-    ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20), expand = c(0, 0)) +
-    ggplot2::labs(x = NULL, y = "Rate (%)", fill = NULL) +
-    ggplot2::theme_minimal(base_size = 12) +
-    ggplot2::theme(legend.position = "top", panel.grid.minor = ggplot2::element_blank())
-  plotly::ggplotly(p, tooltip = "text")
+    p <- ggplot2::ggplot(plot_data, ggplot2::aes(
+        x = region, y = rate, fill = literacy_type,
+        text = paste0(region, "<br>", literacy_type, ": ", sprintf("%.1f%%", rate))
+    )) +
+        ggplot2::geom_col(position = "dodge", width = 0.72) +
+        ggplot2::coord_flip() +
+        ggplot2::scale_fill_manual(values = c("Basic literacy" = "#277DA1", "Functional literacy" = "#43AA8B")) +
+        ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20), expand = c(0, 0)) +
+        ggplot2::labs(x = NULL, y = "Rate (%)", fill = NULL) +
+        ggplot2::theme_minimal(base_size = 12) +
+        ggplot2::theme(legend.position = "top", panel.grid.minor = ggplot2::element_blank())
+    plotly::ggplotly(p, tooltip = "text")
 })
 
 output$regional_media_chart <- renderPlotly({
-  d <- filtered_regions()
-  validate(need(nrow(d) > 0, "Select at least one region."))
-  media_cols <- intersect(names(media_labels), names(d))
-  validate(need(length(media_cols) > 0, "No regional media indicators were found."))
-  plot_data <- d |>
-    tidyr::pivot_longer(
-      cols = dplyr::all_of(media_cols),
-      names_to = "media_type",
-      values_to = "rate"
-    )
-  plot_data$media_type <- factor(plot_data$media_type, levels = media_cols, labels = unname(media_labels[media_cols]))
-  p <- ggplot2::ggplot(plot_data, ggplot2::aes(
-    x = region, y = rate, fill = media_type,
-    text = paste0(region, "<br>", media_type, ": ", sprintf("%.1f%%", rate))
-  )) +
-    ggplot2::geom_col(position = "dodge", width = 0.72) +
-    ggplot2::coord_flip() +
-    ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20), expand = c(0, 0)) +
-    ggplot2::labs(x = NULL, y = "Exposure rate (%)", fill = NULL) +
-    ggplot2::theme_minimal(base_size = 12) +
-    ggplot2::theme(legend.position = "top", panel.grid.minor = ggplot2::element_blank())
-  plotly::ggplotly(p, tooltip = "text")
+    d <- filtered_regions()
+    validate(need(nrow(d) > 0, "Select at least one region."))
+    media_cols <- intersect(names(media_labels), names(d))
+    validate(need(length(media_cols) > 0, "No regional media indicators were found."))
+    plot_data <- d |>
+        tidyr::pivot_longer(
+            cols = dplyr::all_of(media_cols),
+            names_to = "media_type",
+            values_to = "rate"
+        )
+    plot_data$media_type <- factor(plot_data$media_type, levels = media_cols, labels = unname(media_labels[media_cols]))
+    p <- ggplot2::ggplot(plot_data, ggplot2::aes(
+        x = region, y = rate, fill = media_type,
+        text = paste0(region, "<br>", media_type, ": ", sprintf("%.1f%%", rate))
+    )) +
+        ggplot2::geom_col(position = "dodge", width = 0.72) +
+        ggplot2::coord_flip() +
+        ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20), expand = c(0, 0)) +
+        ggplot2::labs(x = NULL, y = "Exposure rate (%)", fill = NULL) +
+        ggplot2::theme_minimal(base_size = 12) +
+        ggplot2::theme(legend.position = "top", panel.grid.minor = ggplot2::element_blank())
+    plotly::ggplotly(p, tooltip = "text")
 })
 
 # Scatter plot and correlation summary use the same selected regions.
 output$correlation_scatter <- renderPlotly({
-  d <- filtered_regions()
-  x_name <- input$media_variable
-  y_name <- input$literacy_variable
-  validate(need(!is.null(x_name) && !is.null(y_name), "Choose both variables."))
+    d <- filtered_regions()
+    x_name <- input$media_variable
+    y_name <- input$literacy_variable
+    validate(need(!is.null(x_name) && !is.null(y_name), "Choose both variables."))
 
-  d$x_value <- suppressWarnings(as.numeric(d[[x_name]]))
-  d$y_value <- suppressWarnings(as.numeric(d[[y_name]]))
-  d <- d[stats::complete.cases(d[, c("x_value", "y_value")]), , drop = FALSE]
-  validate(need(nrow(d) >= 2, "Select at least two regions with complete data to display the scatter plot."))
+    d$x_value <- suppressWarnings(as.numeric(d[[x_name]]))
+    d$y_value <- suppressWarnings(as.numeric(d[[y_name]]))
+    d <- d[stats::complete.cases(d[, c("x_value", "y_value")]), , drop = FALSE]
+    validate(need(nrow(d) >= 2, "Select at least two regions with complete data to display the scatter plot."))
 
-  p <- ggplot2::ggplot(d, ggplot2::aes(
-    x = x_value, y = y_value,
-    text = paste0(
-      region,
-      "<br>", unname(media_labels[[x_name]]), ": ", sprintf("%.1f%%", x_value),
-      "<br>", unname(literacy_labels[[y_name]]), ": ", sprintf("%.1f%%", y_value)
-    )
-  )) +
-    ggplot2::geom_point(size = 3.2, color = "#277DA1", alpha = 0.9) +
-    ggplot2::geom_smooth(method = "lm", formula = y ~ x, se = FALSE, color = "#E07A36", linewidth = 0.8) +
-    ggplot2::scale_x_continuous(limits = c(0, 100), breaks = seq(0, 100, 20)) +
-    ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20)) +
-    ggplot2::labs(x = unname(media_labels[[x_name]]), y = unname(literacy_labels[[y_name]])) +
-    ggplot2::theme_minimal(base_size = 12) +
-    ggplot2::theme(panel.grid.minor = ggplot2::element_blank())
-  plotly::ggplotly(p, tooltip = "text")
+    p <- ggplot2::ggplot(d, ggplot2::aes(
+        x = x_value, y = y_value,
+        text = paste0(
+            region,
+            "<br>", unname(media_labels[[x_name]]), ": ", sprintf("%.1f%%", x_value),
+            "<br>", unname(literacy_labels[[y_name]]), ": ", sprintf("%.1f%%", y_value)
+        )
+    )) +
+        ggplot2::geom_point(size = 3.2, color = "#277DA1", alpha = 0.9) +
+        ggplot2::geom_smooth(method = "lm", formula = y ~ x, se = FALSE, color = "#E07A36", linewidth = 0.8) +
+        ggplot2::scale_x_continuous(limits = c(0, 100), breaks = seq(0, 100, 20)) +
+        ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20)) +
+        ggplot2::labs(x = unname(media_labels[[x_name]]), y = unname(literacy_labels[[y_name]])) +
+        ggplot2::theme_minimal(base_size = 12) +
+        ggplot2::theme(panel.grid.minor = ggplot2::element_blank())
+    plotly::ggplotly(p, tooltip = "text")
 })
 
 output$correlation_summary <- renderUI({
-  result <- correlation_result()
-  if (!isTRUE(result$ok)) {
-    return(tags$div(class = "analysis-note", result$message))
-  }
+    result <- correlation_result()
+    if (!isTRUE(result$ok)) {
+        return(tags$div(class = "analysis-note", result$message))
+    }
 
-  p_text <- if (result$p_value < 0.001) "p < 0.001" else paste0("p = ", sprintf("%.3f", result$p_value))
-  significance <- if (result$p_value < 0.05) {
-    "The result is statistically significant at the 0.05 level."
-  } else {
-    "The result is not statistically significant at the 0.05 level."
-  }
+    p_text <- if (result$p_value < 0.001) "p < 0.001" else paste0("p = ", sprintf("%.3f", result$p_value))
+    significance <- if (result$p_value < 0.05) {
+        "The result is statistically significant at the 0.05 level."
+    } else {
+        "The result is not statistically significant at the 0.05 level."
+    }
 
-  tags$div(class = "correlation-card",
-    tags$div(class = "kpi-label", "Spearman rank correlation"),
-    tags$div(class = "correlation-value", sprintf("rho = %.3f", result$rho)),
-    tags$p(paste0("A ", result$strength, " ", result$direction, " association.")),
-    tags$p(paste0("N = ", result$n, " regions; ", p_text, ".")),
-    tags$p(significance),
-    tags$small("Correlation does not imply causation. Interpret this as a region-level association.")
-  )
+    tags$div(
+        class = "correlation-card",
+        tags$div(class = "kpi-label", "Spearman rank correlation"),
+        tags$div(class = "correlation-value", sprintf("rho = %.3f", result$rho)),
+        tags$p(paste0("A ", result$strength, " ", result$direction, " association.")),
+        tags$p(paste0("N = ", result$n, " regions; ", p_text, ".")),
+        tags$p(significance),
+        tags$small("Correlation does not imply causation. Interpret this as a region-level association.")
+    )
 })
 
 # Literacy Table 2: population composition.
 output$literacy_distribution_chart <- renderPlotly({
-  d <- filter_profile(literacy_levels)
-  validate(need(nrow(d) > 0, "Add Literacy Table 2 records to data/literacy_levels.csv to display this chart."))
+    d <- filter_profile(literacy_levels)
+    validate(need(nrow(d) > 0, "Add Literacy Table 2 records to data/literacy_levels.csv to display this chart."))
 
-  level_cols <- c("illiterate_population", "low_literate_population", "basic_literate_population")
-  validate(need(all(level_cols %in% names(d)), "Literacy Table 2 is missing one or more population columns."))
+    level_cols <- c("illiterate_population", "low_literate_population", "basic_literate_population")
+    validate(need(all(level_cols %in% names(d)), "Literacy Table 2 is missing one or more population columns."))
 
-  plot_data <- d |>
-    dplyr::group_by(age_group) |>
-    dplyr::summarise(
-      illiterate_population = sum(illiterate_population, na.rm = TRUE),
-      low_literate_population = sum(low_literate_population, na.rm = TRUE),
-      basic_literate_population = sum(basic_literate_population, na.rm = TRUE),
-      .groups = "drop"
-    ) |>
-    tidyr::pivot_longer(
-      cols = dplyr::all_of(level_cols),
-      names_to = "literacy_level",
-      values_to = "population"
+    plot_data <- d |>
+        dplyr::group_by(age_group) |>
+        dplyr::summarise(
+            illiterate_population = sum(illiterate_population, na.rm = TRUE),
+            low_literate_population = sum(low_literate_population, na.rm = TRUE),
+            basic_literate_population = sum(basic_literate_population, na.rm = TRUE),
+            .groups = "drop"
+        ) |>
+        tidyr::pivot_longer(
+            cols = dplyr::all_of(level_cols),
+            names_to = "literacy_level",
+            values_to = "population"
+        )
+    plot_data$literacy_level <- factor(
+        plot_data$literacy_level,
+        levels = level_cols,
+        labels = c("Illiterate", "Low-literate", "Basic-literate")
     )
-  plot_data$literacy_level <- factor(
-    plot_data$literacy_level,
-    levels = level_cols,
-    labels = c("Illiterate", "Low-literate", "Basic-literate")
-  )
 
-  p <- ggplot2::ggplot(plot_data, ggplot2::aes(
-    x = age_group, y = population, fill = literacy_level,
-    text = paste0(age_group, "<br>", literacy_level, ": ", scales::comma(population))
-  )) +
-    ggplot2::geom_col(position = "fill") +
-    ggplot2::scale_y_continuous(labels = scales::label_percent()) +
-    ggplot2::scale_fill_manual(values = c("Illiterate" = "#D96C5F", "Low-literate" = "#E9B44C", "Basic-literate" = "#43AA8B")) +
-    ggplot2::labs(x = "Age group", y = "Share of population", fill = NULL) +
-    ggplot2::theme_minimal(base_size = 12) +
-    ggplot2::theme(legend.position = "top", panel.grid.minor = ggplot2::element_blank())
-  plotly::ggplotly(p, tooltip = "text")
+    p <- ggplot2::ggplot(plot_data, ggplot2::aes(
+        x = age_group, y = population, fill = literacy_level,
+        text = paste0(age_group, "<br>", literacy_level, ": ", scales::comma(population))
+    )) +
+        ggplot2::geom_col(position = "fill") +
+        ggplot2::scale_y_continuous(labels = scales::label_percent()) +
+        ggplot2::scale_fill_manual(values = c("Illiterate" = "#D96C5F", "Low-literate" = "#E9B44C", "Basic-literate" = "#43AA8B")) +
+        ggplot2::labs(x = "Age group", y = "Share of population", fill = NULL) +
+        ggplot2::theme_minimal(base_size = 12) +
+        ggplot2::theme(legend.position = "top", panel.grid.minor = ggplot2::element_blank())
+    plotly::ggplotly(p, tooltip = "text")
 })
 
 # Literacy Tables 1 and 3: age/sex profile views.
 output$basic_profile_chart <- renderPlotly({
-  d <- filter_profile(basic_profile)
-  validate(need(nrow(d) > 0, "Add Literacy Table 1 records to data/basic_literacy_profile.csv to display this chart."))
-  profile_summary <- d |>
-    dplyr::group_by(age_group, sex) |>
-    dplyr::summarise(rate = mean(basic_literacy_rate, na.rm = TRUE), .groups = "drop")
-  profile_summary$age_group <- factor(profile_summary$age_group, levels = age_choices)
-  p <- ggplot2::ggplot(profile_summary, ggplot2::aes(
-    x = age_group, y = rate, color = sex, group = sex,
-    text = paste0(sex, "<br>", age_group, ": ", sprintf("%.1f%%", rate))
-  )) +
-    ggplot2::geom_line(linewidth = 0.8) +
-    ggplot2::geom_point(size = 2) +
-    ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20)) +
-    ggplot2::labs(x = "Age group", y = "Average basic literacy rate (%)", color = "Sex") +
-    ggplot2::theme_minimal(base_size = 11) +
-    ggplot2::theme(axis.text.x = ggplot2::element_text(angle = 35, hjust = 1))
-  plotly::ggplotly(p, tooltip = "text")
+    d <- filter_profile(basic_profile)
+    validate(need(nrow(d) > 0, "Add Literacy Table 1 records to data/basic_literacy_profile.csv to display this chart."))
+    profile_summary <- d |>
+        dplyr::group_by(age_group, sex) |>
+        dplyr::summarise(rate = mean(basic_literacy_rate, na.rm = TRUE), .groups = "drop")
+    profile_summary$age_group <- factor(profile_summary$age_group, levels = age_choices)
+    p <- ggplot2::ggplot(profile_summary, ggplot2::aes(
+        x = age_group, y = rate, color = sex, group = sex,
+        text = paste0(sex, "<br>", age_group, ": ", sprintf("%.1f%%", rate))
+    )) +
+        ggplot2::geom_line(linewidth = 0.8) +
+        ggplot2::geom_point(size = 2) +
+        ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20)) +
+        ggplot2::labs(x = "Age group", y = "Average basic literacy rate (%)", color = "Sex") +
+        ggplot2::theme_minimal(base_size = 11) +
+        ggplot2::theme(axis.text.x = ggplot2::element_text(angle = 35, hjust = 1))
+    plotly::ggplotly(p, tooltip = "text")
 })
 
 output$functional_profile_chart <- renderPlotly({
-  d <- filter_profile(functional_profile)
-  validate(need(nrow(d) > 0, "Add Literacy Table 3 records to data/functional_literacy_profile.csv to display this chart."))
-  profile_summary <- d |>
-    dplyr::group_by(age_group, sex) |>
-    dplyr::summarise(rate = mean(functional_literacy_rate, na.rm = TRUE), .groups = "drop")
-  profile_summary$age_group <- factor(profile_summary$age_group, levels = age_choices)
-  p <- ggplot2::ggplot(profile_summary, ggplot2::aes(
-    x = age_group, y = rate, color = sex, group = sex,
-    text = paste0(sex, "<br>", age_group, ": ", sprintf("%.1f%%", rate))
-  )) +
-    ggplot2::geom_line(linewidth = 0.8) +
-    ggplot2::geom_point(size = 2) +
-    ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20)) +
-    ggplot2::labs(x = "Age group", y = "Average functional literacy rate (%)", color = "Sex") +
-    ggplot2::theme_minimal(base_size = 11) +
-    ggplot2::theme(axis.text.x = ggplot2::element_text(angle = 35, hjust = 1))
-  plotly::ggplotly(p, tooltip = "text")
+    d <- filter_profile(functional_profile)
+    validate(need(nrow(d) > 0, "Add Literacy Table 3 records to data/functional_literacy_profile.csv to display this chart."))
+    profile_summary <- d |>
+        dplyr::group_by(age_group, sex) |>
+        dplyr::summarise(rate = mean(functional_literacy_rate, na.rm = TRUE), .groups = "drop")
+    profile_summary$age_group <- factor(profile_summary$age_group, levels = age_choices)
+    p <- ggplot2::ggplot(profile_summary, ggplot2::aes(
+        x = age_group, y = rate, color = sex, group = sex,
+        text = paste0(sex, "<br>", age_group, ": ", sprintf("%.1f%%", rate))
+    )) +
+        ggplot2::geom_line(linewidth = 0.8) +
+        ggplot2::geom_point(size = 2) +
+        ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20)) +
+        ggplot2::labs(x = "Age group", y = "Average functional literacy rate (%)", color = "Sex") +
+        ggplot2::theme_minimal(base_size = 11) +
+        ggplot2::theme(axis.text.x = ggplot2::element_text(angle = 35, hjust = 1))
+    plotly::ggplotly(p, tooltip = "text")
 })
 
 # Media Table 1: national 2019 versus 2024 comparison.
 output$media_trend_chart <- renderPlotly({
-  d <- media_trends
-  validate(need(nrow(d) > 0, "Add Media Table 1 records to data/media_national_trend.csv to display this chart."))
-  p <- ggplot2::ggplot(d, ggplot2::aes(
-    x = factor(year), y = exposure_rate, fill = media_type,
-    text = paste0(year, "<br>", media_type, ": ", sprintf("%.1f%%", exposure_rate))
-  )) +
-    ggplot2::geom_col(position = "dodge", width = 0.65) +
-    ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20)) +
-    ggplot2::labs(x = "Year", y = "Exposure rate (%)", fill = NULL) +
-    ggplot2::theme_minimal(base_size = 12) +
-    ggplot2::theme(legend.position = "top")
-  plotly::ggplotly(p, tooltip = "text")
+    d <- media_trends
+    validate(need(nrow(d) > 0, "Add Media Table 1 records to data/media_national_trend.csv to display this chart."))
+    p <- ggplot2::ggplot(d, ggplot2::aes(
+        x = factor(year), y = exposure_rate, fill = media_type,
+        text = paste0(year, "<br>", media_type, ": ", sprintf("%.1f%%", exposure_rate))
+    )) +
+        ggplot2::geom_col(position = "dodge", width = 0.65) +
+        ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20)) +
+        ggplot2::labs(x = "Year", y = "Exposure rate (%)", fill = NULL) +
+        ggplot2::theme_minimal(base_size = 12) +
+        ggplot2::theme(legend.position = "top")
+    plotly::ggplotly(p, tooltip = "text")
 })
 
 # Media Table 3: frequency distribution by platform.
 output$media_frequency_chart <- renderPlotly({
-  d <- media_frequency
-  validate(need(nrow(d) > 0, "Add Media Table 3 records to data/media_platform_frequency.csv to display this chart."))
-  p <- ggplot2::ggplot(d, ggplot2::aes(
-    x = platform, y = exposure_rate, fill = frequency,
-    text = paste0(platform, "<br>", frequency, ": ", sprintf("%.1f%%", exposure_rate))
-  )) +
-    ggplot2::geom_col(position = "fill") +
-    ggplot2::scale_y_continuous(labels = scales::label_percent()) +
-    ggplot2::labs(x = NULL, y = "Share within platform", fill = "Frequency") +
-    ggplot2::theme_minimal(base_size = 12) +
-    ggplot2::theme(legend.position = "top", axis.text.x = ggplot2::element_text(angle = 25, hjust = 1))
-  plotly::ggplotly(p, tooltip = "text")
+    d <- media_frequency
+    validate(need(nrow(d) > 0, "Add Media Table 3 records to data/media_platform_frequency.csv to display this chart."))
+    p <- ggplot2::ggplot(d, ggplot2::aes(
+        x = platform, y = exposure_rate, fill = frequency,
+        text = paste0(platform, "<br>", frequency, ": ", sprintf("%.1f%%", exposure_rate))
+    )) +
+        ggplot2::geom_col(position = "fill") +
+        ggplot2::scale_y_continuous(labels = scales::label_percent()) +
+        ggplot2::labs(x = NULL, y = "Share within platform", fill = "Frequency") +
+        ggplot2::theme_minimal(base_size = 12) +
+        ggplot2::theme(legend.position = "top", axis.text.x = ggplot2::element_text(angle = 25, hjust = 1))
+    plotly::ggplotly(p, tooltip = "text")
 })
 
 # Auto-generated summary to help the group interpret its selected results.
 output$findings_and_recommendations <- renderUI({
-  d <- filtered_regions()
-  basic_avg <- mean(d$basic_literacy_rate, na.rm = TRUE)
-  functional_avg <- mean(d$functional_literacy_rate, na.rm = TRUE)
-  gap <- mean(d$basic_literacy_rate - d$functional_literacy_rate, na.rm = TRUE)
-  result <- correlation_result()
+    d <- filtered_regions()
+    basic_avg <- mean(d$basic_literacy_rate, na.rm = TRUE)
+    functional_avg <- mean(d$functional_literacy_rate, na.rm = TRUE)
+    gap <- mean(d$basic_literacy_rate - d$functional_literacy_rate, na.rm = TRUE)
+    result <- correlation_result()
 
-  correlation_text <- if (isTRUE(result$ok)) {
-    paste0(
-      "For the selected regions, ", result$direction, " Spearman association (rho = ",
-      sprintf("%.3f", result$rho), ") was observed between ", result$x_label,
-      " and ", result$y_label, " (N = ", result$n, "). This is an association, not evidence of causation."
+    correlation_text <- if (isTRUE(result$ok)) {
+        paste0(
+            "For the selected regions, ", result$direction, " Spearman association (rho = ",
+            sprintf("%.3f", result$rho), ") was observed between ", result$x_label,
+            " and ", result$y_label, " (N = ", result$n, "). This is an association, not evidence of causation."
+        )
+    } else {
+        result$message
+    }
+
+    tags$div(
+        class = "findings-wrap",
+        tags$h4("Descriptive findings for the selected regions"),
+        tags$p(paste0("Average basic literacy: ", format_rate(basic_avg), ". Average functional literacy: ", format_rate(functional_avg), ". Average gap: ", if (is.finite(gap)) paste0(sprintf("%.1f", gap), " percentage points.") else "not available.")),
+        tags$p(correlation_text),
+        tags$h4("Recommendations to consider"),
+        tags$ul(
+            tags$li("Prioritize functional literacy, reading comprehension, and the practical use of information in areas where the basic-to-functional literacy gap is large."),
+            tags$li("Support equitable access to reliable reading, audio/visual, and internet resources, especially where exposure is comparatively low."),
+            tags$li("Promote critical media and information literacy so that access to media is matched by the ability to evaluate and use information."),
+            tags$li("Use local evidence and consult educators and communities before proposing interventions for a specific region.")
+        ),
+        tags$p(class = "small-note", "These are starting points. Edit them to reflect the final cleaned data, statistical results, and limitations of the project.")
     )
-  } else {
-    result$message
-  }
-
-  tags$div(class = "findings-wrap",
-    tags$h4("Descriptive findings for the selected regions"),
-    tags$p(paste0("Average basic literacy: ", format_rate(basic_avg), ". Average functional literacy: ", format_rate(functional_avg), ". Average gap: ", if (is.finite(gap)) paste0(sprintf("%.1f", gap), " percentage points.") else "not available.")),
-    tags$p(correlation_text),
-    tags$h4("Recommendations to consider"),
-    tags$ul(
-      tags$li("Prioritize functional literacy, reading comprehension, and the practical use of information in areas where the basic-to-functional literacy gap is large."),
-      tags$li("Support equitable access to reliable reading, audio/visual, and internet resources, especially where exposure is comparatively low."),
-      tags$li("Promote critical media and information literacy so that access to media is matched by the ability to evaluate and use information."),
-      tags$li("Use local evidence and consult educators and communities before proposing interventions for a specific region.")
-    ),
-    tags$p(class = "small-note", "These are starting points. Edit them to reflect the final cleaned data, statistical results, and limitations of the project.")
-  )
 })
 </script>
  
@@ -1008,7 +1161,7 @@ ojs_define <- function(..., .session = shiny::getDefaultReactiveDomain()) {
 <!--/html_preserve-->
 <!--html_preserve-->
 <script type="application/shiny-prerendered" data-context="execution_dependencies">
-{"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["packages"]}},"value":[{"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["packages","version"]},"class":{"type":"character","attributes":{},"value":["data.frame"]},"row.names":{"type":"integer","attributes":{},"value":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58]}},"value":[{"type":"character","attributes":{},"value":["base","bslib","cachem","cli","compiler","data.table","datasets","digest","dplyr","evaluate","farver","fastmap","generics","ggplot2","glue","graphics","grDevices","grid","gtable","htmltools","htmlwidgets","httpuv","httr","jquerylib","jsonlite","knitr","later","lifecycle","magrittr","memoise","methods","mime","otel","pillar","pkgconfig","plotly","promises","purrr","R6","RColorBrewer","Rcpp","rlang","rmarkdown","sass","scales","shiny","stats","tibble","tidyr","tidyselect","tools","utils","vctrs","viridisLite","withr","xfun","xtable","yaml"]},{"type":"character","attributes":{},"value":["4.6.2","0.12.0","1.1.0","3.6.6","4.6.2","1.18.6.1","4.6.2","0.6.39","1.2.1","1.0.5","2.1.2","1.2.0","0.1.4","3.5.2","1.8.1","4.6.2","4.6.2","4.6.2","0.3.6","0.5.9","1.6.4","1.6.17","1.4.9","0.1.4","2.0.0","1.52","1.4.8","1.0.5","2.0.5","2.0.1","4.6.2","0.13","0.3.0","1.11.1","2.0.3","4.12.1","1.5.0","1.2.2","2.6.1","1.1-3","1.1.2","1.3.0","2.32","0.4.10","1.4.0","1.15.0","4.6.2","3.3.1","1.3.2","1.2.1","4.6.2","4.6.2","0.7.3","0.4.3","3.0.3","0.62","1.8-8","2.3.12"]}]}]}
+{"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["packages"]}},"value":[{"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["packages","version"]},"class":{"type":"character","attributes":{},"value":["data.frame"]},"row.names":{"type":"integer","attributes":{},"value":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59]}},"value":[{"type":"character","attributes":{},"value":["base","bslib","cachem","cli","compiler","data.table","datasets","digest","dplyr","evaluate","farver","fastmap","generics","ggplot2","glue","graphics","grDevices","grid","gtable","htmltools","htmlwidgets","httpuv","httr","jquerylib","jsonlite","knitr","later","lifecycle","magrittr","memoise","methods","mime","otel","pillar","pkgconfig","plotly","promises","purrr","R6","RColorBrewer","Rcpp","rlang","rmarkdown","S7","sass","scales","shiny","stats","tibble","tidyr","tidyselect","tools","utils","vctrs","viridisLite","withr","xfun","xtable","yaml"]},{"type":"character","attributes":{},"value":["4.6.2","0.12.0","1.1.0","3.6.6","4.6.2","1.18.6.1","4.6.2","0.6.39","1.2.1","1.0.5","2.1.2","1.2.0","0.1.4","4.0.4","1.8.1","4.6.2","4.6.2","4.6.2","0.3.6","0.5.9","1.6.4","1.6.17","1.4.9","0.1.4","2.0.0","1.51","1.4.8","1.0.5","2.0.5","2.0.1","4.6.2","0.13","0.2.0","1.11.1","2.0.3","4.12.1","1.5.0","1.2.2","2.6.1","1.1-3","1.1.2","1.3.0","2.32","1.0.0","0.5.0","1.4.0","1.15.0","4.6.2","3.3.1","1.3.2","1.2.1","4.6.2","4.6.2","0.7.3","0.4.3","3.0.3","0.60","1.8-8","2.3.12"]}]}]}
 </script>
 <!--/html_preserve-->
 
