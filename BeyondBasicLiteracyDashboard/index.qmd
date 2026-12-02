@@ -126,12 +126,6 @@ uiOutput("kpi_gap")
 uiOutput("kpi_regions")
 ```
 
-## Data status
-
-```{r}
-uiOutput("data_notice")
-```
-
 ## Literacy across regions
 
 ```{r}
@@ -209,10 +203,6 @@ The central question is:
 > **Across Philippine regions, are higher levels of media exposure associated with higher basic or functional literacy rates?**
 
 The dashboard is intended to help students, educators, researchers, and other interested stakeholders examine regional patterns and identify areas that may deserve further study.
-
-```{r}
-uiOutput("about_data_notice")
-```
 
 ## Literacy profile by age and sex
 
@@ -408,36 +398,6 @@ output$kpi_regions <- renderUI({
     )
 })
 
-output$data_notice <- renderUI({
-    if (dashboard_data$is_sample) {
-        tags$div(
-            class = "sample-alert",
-            tags$strong("DEMO DATA: "),
-            "The displayed values are simulated for testing the template. They are not official PSA findings. Replace the CSV files and set use_sample_data <- FALSE before submitting."
-        )
-    } else {
-        tags$div(
-            class = "live-alert",
-            tags$strong("YOUR DATA IS LOADED: "),
-            "The dashboard is reading the CSV files in the data folder. Check all values and source references before publishing."
-        )
-    }
-})
-
-output$about_data_notice <- renderUI({
-    if (dashboard_data$is_sample) {
-        tags$div(
-            class = "sample-alert",
-            "This preview uses simulated data. Do not quote its statistics in your report or presentation."
-        )
-    } else {
-        tags$div(
-            class = "live-alert",
-            "Actual-data mode is active. Verify that each table has been cleaned, aligned, and documented correctly."
-        )
-    }
-})
-
 # Home: literacy comparison.
 output$home_literacy_chart <- renderPlotly({
     d <- filtered_regions()
@@ -601,7 +561,7 @@ output$correlation_scatter <- renderPlotly({
 output$correlation_summary <- renderUI({
     result <- correlation_result()
     if (!isTRUE(result$ok)) {
-        return(tags$div(class = "analysis-note", result$message))
+        return(tags$p(result$message))
     }
 
     p_text <- if (result$p_value < 0.001) "p < 0.001" else paste0("p = ", sprintf("%.3f", result$p_value))
