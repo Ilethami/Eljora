@@ -170,14 +170,14 @@ plotlyOutput("correlation_scatter", height = "460px")
 selectInput(
     inputId = "media_variable",
     label = "Media exposure (X-axis)",
-    choices = media_labels,
+    choices = stats::setNames(names(media_labels), unname(media_labels)),
     selected = "internet_exposure_rate"
 )
 
 selectInput(
     inputId = "literacy_variable",
     label = "Literacy outcome (Y-axis)",
-    choices = literacy_labels,
+    choices = stats::setNames(names(literacy_labels), unname(literacy_labels)),
     selected = "functional_literacy_rate"
 )
 
