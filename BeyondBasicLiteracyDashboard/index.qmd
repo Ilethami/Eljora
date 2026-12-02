@@ -1,7 +1,7 @@
 ---
 title: "Beyond Basic Literacy"
 subtitle: "Media Exposure and Literacy Across Philippine Regions"
-author: "[Group Name]"
+author: ""
 format:
   dashboard:
     theme: flatly
