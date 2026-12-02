@@ -281,11 +281,11 @@ plotlyOutput("home_media_chart", height = "430px")
 
 ## Regional literacy comparison
 
+Compare basic and functional literacy rates across the selected regions. The gap between the two rates can help identify places where basic reading and writing skills may not translate into broader functional literacy.
+
 ```{r}
 plotlyOutput("regional_literacy_chart", height = "470px")
 ```
-
-Compare basic and functional literacy rates across the selected regions. The gap between the two rates can help identify places where basic reading and writing skills may not translate into broader functional literacy.
 
 ## Regional media exposure
 
@@ -317,35 +317,35 @@ selectInput(
     inputId = "literacy_variable",
     label = "Literacy outcome (Y-axis)",
     choices = stats::setNames(literacy_cols, vapply(literacy_cols, label_for, character(1), USE.NAMES = FALSE)),
-    selected = if ("basic_literacy_rate" %in% literacy_cols) "basic_literacy_rate" else literacy_cols[1]
+    selected = if ("functional_literacy_rate" %in% literacy_cols) "functional_literacy_rate" else literacy_cols[1]
 )
 
 uiOutput("correlation_summary")
 ```
 
 ## Correlation matrix
+
+Spearman rho for every media indicator against basic and functional literacy. Blue cells are positive associations and red cells are negative.
+
 ```{r}
 plotlyOutput("correlation_heatmap", height = "560px")
 ```
 
-Spearman rho for every media indicator against basic and functional literacy. Blue cells are positive associations and red cells are negative.
-
-
 ## Correlation table
+
+Unadjusted p-values come from the Spearman rank correlation test. Because many indicators are tested together, Holm-adjusted p-values are shown next to them.
 
 ```{r}
 tableOutput("correlation_table")
 ```
 
-Unadjusted p-values come from the Spearman rank correlation test. Because many indicators are tested together, Holm-adjusted p-values are shown next to them.
-
 ## Literacy-level distribution (Literacy Table 2)
-```{r}
-plotlyOutput("literacy_distribution_chart", height = "440px")
-```
 
 This chart shows the population distribution across illiterate, low-literate, and basic-literate categories. It uses population counts, not literacy rates.
 
+```{r}
+plotlyOutput("literacy_distribution_chart", height = "440px")
+```
 
 # About
 
