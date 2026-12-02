@@ -800,39 +800,65 @@ output$basic_profile_chart <- renderPlotly({
     validate(need(nrow(d) > 0, "Add Literacy Table 1 records to data/basic_literacy_profile.csv to display this chart."))
     profile_summary <- d |>
         dplyr::group_by(age_group, sex) |>
-        dplyr::summarise(rate = mean(basic_literacy_rate, na.rm = TRUE), .groups = "drop")
+        dplyr::summarise(count = dplyr::n(), .groups = "drop")
     profile_summary$age_group <- factor(profile_summary$age_group, levels = age_choices)
-    p <- ggplot2::ggplot(profile_summary, ggplot2::aes(
-        x = age_group, y = rate, color = sex, group = sex,
-        text = paste0(sex, "<br>", age_group, ": ", sprintf("%.1f%%", rate))
-    )) +
-        ggplot2::geom_line(linewidth = 0.8) +
-        ggplot2::geom_point(size = 2) +
-        ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20)) +
-        ggplot2::labs(x = "Age group", y = "Average basic literacy rate (%)", color = "Sex") +
-        ggplot2::theme_minimal(base_size = 11) +
-        ggplot2::theme(axis.text.x = ggplot2::element_text(angle = 35, hjust = 1))
-    plotly::ggplotly(p, tooltip = "text")
+   p <- ggplot2::ggplot(profile_summary, ggplot2::aes(
+    x = age_group,
+    y = count,
+    color = sex,
+    group = sex,
+    text = paste0(
+        sex, "<br>",
+        age_group, ": ",
+        count, " respondents"
+    )
+)) +
+    ggplot2::geom_line(linewidth = 0.8) +
+    ggplot2::geom_point(size = 2) +
+    ggplot2::labs(
+        x = "Age group",
+        y = "Number of respondents",
+        color = "Sex"
+    ) +
+    ggplot2::theme_minimal(base_size = 11) +
+    ggplot2::theme(
+        axis.text.x = ggplot2::element_text(angle = 35, hjust = 1)
+    )
+
+plotly::ggplotly(p, tooltip = "text")
 })
 
 output$functional_profile_chart <- renderPlotly({
     d <- filter_profile(functional_profile)
     validate(need(nrow(d) > 0, "Add Literacy Table 3 records to data/functional_literacy_profile.csv to display this chart."))
-    profile_summary <- d |>
+     profile_summary <- d |>
         dplyr::group_by(age_group, sex) |>
-        dplyr::summarise(rate = mean(functional_literacy_rate, na.rm = TRUE), .groups = "drop")
+        dplyr::summarise(count = dplyr::n(), .groups = "drop")
     profile_summary$age_group <- factor(profile_summary$age_group, levels = age_choices)
-    p <- ggplot2::ggplot(profile_summary, ggplot2::aes(
-        x = age_group, y = rate, color = sex, group = sex,
-        text = paste0(sex, "<br>", age_group, ": ", sprintf("%.1f%%", rate))
-    )) +
-        ggplot2::geom_line(linewidth = 0.8) +
-        ggplot2::geom_point(size = 2) +
-        ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20)) +
-        ggplot2::labs(x = "Age group", y = "Average functional literacy rate (%)", color = "Sex") +
-        ggplot2::theme_minimal(base_size = 11) +
-        ggplot2::theme(axis.text.x = ggplot2::element_text(angle = 35, hjust = 1))
-    plotly::ggplotly(p, tooltip = "text")
+   p <- ggplot2::ggplot(profile_summary, ggplot2::aes(
+    x = age_group,
+    y = count,
+    color = sex,
+    group = sex,
+    text = paste0(
+        sex, "<br>",
+        age_group, ": ",
+        count, " respondents"
+    )
+)) +
+    ggplot2::geom_line(linewidth = 0.8) +
+    ggplot2::geom_point(size = 2) +
+    ggplot2::labs(
+        x = "Age group",
+        y = "Number of respondents",
+        color = "Sex"
+    ) +
+    ggplot2::theme_minimal(base_size = 11) +
+    ggplot2::theme(
+        axis.text.x = ggplot2::element_text(angle = 35, hjust = 1)
+    )
+
+plotly::ggplotly(p, tooltip = "text")
 })
 
 # Media Table 3: frequency distribution by platform.
