@@ -290,13 +290,13 @@ Compare reading, audio/visual, and internet platform exposure across the selecte
 
 ## Correlation explorer
 
-### Column {width="68%"}
+### Column {width="70%"}
 
 ```{r}
-plotlyOutput("correlation_scatter", height = "460px")
+plotlyOutput("correlation_scatter", height = "560px")
 ```
 
-### Column {width="32%"}
+### Column {width="30%"}
 
 Basic and functional literacy rates (Literacy Table 4) are compared with each media exposure indicator (Media Tables 2a, 2b and 2c). All rates cover ages 10 to 64, each point is one region, and every matched region is used. The Spearman rank correlation describes the strength and direction of a regional association; it does not establish cause and effect.
 
@@ -305,14 +305,16 @@ selectInput(
     inputId = "media_variable",
     label = "Media exposure (X-axis)",
     choices = stats::setNames(media_cols, vapply(media_cols, label_for, character(1), USE.NAMES = FALSE)),
-    selected = if ("internet_social_media" %in% media_cols) "internet_social_media" else media_cols[1]
+    selected = if ("internet_social_media" %in% media_cols) "internet_social_media" else media_cols[1],
+    selectize = FALSE
 )
 
 selectInput(
     inputId = "literacy_variable",
     label = "Literacy outcome (Y-axis)",
     choices = stats::setNames(literacy_cols, vapply(literacy_cols, label_for, character(1), USE.NAMES = FALSE)),
-    selected = if ("basic_literacy_rate" %in% literacy_cols) "basic_literacy_rate" else literacy_cols[1]
+    selected = if ("basic_literacy_rate" %in% literacy_cols) "basic_literacy_rate" else literacy_cols[1],
+    selectize = FALSE
 )
 
 uiOutput("correlation_summary")
@@ -358,25 +360,33 @@ This chart shows the population distribution across illiterate, low-literate, an
 
 ## Why this dashboard was created
 
-This dashboard explores how literacy and mass media exposure vary across Philippine regions. It brings together regional literacy indicators and measures of exposure to reading materials, audio/visual media, and internet platforms.
+**The problem is:**
 
-The central question is:
+Although the Philippines has a high basic literacy rate, its functional literacy rate is considerably lower. Regional differences in literacy outcomes and media exposure make it difficult to identify literacy gaps and understand how media exposure is associated with literacy using statistical tables alone.
 
-> **Across Philippine regions, are higher levels of media exposure associated with higher basic or functional literacy rates?**
+Local government units (LGUs), policymakers, and educators need an accessible way to explore these patterns and identify regions that may require further educational support.
 
-The dashboard is intended to help students, educators, researchers, and other interested stakeholders examine regional patterns and identify areas that may deserve further study.
+**The solution:**
+
+This project transforms data from the 2024 Functional Literacy, Education and Mass Media Survey (FLEMMS) into an interactive dashboard that examines regional literacy outcomes and media exposure.
+
+It allows users to compare literacy rates, explore media consumption patterns, and identify associations between media exposure and literacy outcomes. These insights can help stakeholders recognize potential literacy gaps and guide evidence-based educational interventions.
+
+**The central question is:**
+
+Across Philippine regions, are higher levels of media exposure associated with higher basic or functional literacy rates?
 
 ## Literacy profile by age and sex
 
 ### Column {width="68%"}
 
-**Basic literacy (Literacy Table 1)**
+**Basic literacy**
 
 ```{r}
 plotlyOutput("basic_profile_chart", height = "400px")
 ```
 
-**Functional literacy (Literacy Table 3)**
+**Functional literacy**
 
 ```{r}
 plotlyOutput("functional_profile_chart", height = "400px")
@@ -399,8 +409,6 @@ plotlyOutput("media_frequency_chart", height = "420px")
 This chart shows how frequently respondents are exposed to each media platform. Each bar represents the distribution of reported exposure frequency within a platform.
 
 ## Key findings and recommendations
-
-The text below updates when the region selection changes. Replace or refine the recommendations after examining your final results and the limitations of the source data.
 
 ```{r}
 uiOutput("findings_and_recommendations")
@@ -757,6 +765,16 @@ output$literacy_distribution_chart <- renderPlotly({
             names_to = "literacy_level",
             values_to = "population"
         )
+    age_order <- c(
+        "5-9", "10-14", "15-19", "20-24",
+        "25-29", "30-39", "40-49", "50-59",
+        "60+"
+    )
+
+    plot_data$age_group <- factor(
+        plot_data$age_group,
+        levels = age_order
+    )
     plot_data$literacy_level <- factor(
         plot_data$literacy_level,
         levels = level_cols,
@@ -859,12 +877,11 @@ output$findings_and_recommendations <- renderUI({
         tags$p(correlation_text),
         tags$h4("Recommendations to consider"),
         tags$ul(
-            tags$li("Prioritize functional literacy, reading comprehension, and the practical use of information in areas where the basic-to-functional literacy gap is large."),
-            tags$li("Support equitable access to reliable reading, audio/visual, and internet resources, especially where exposure is comparatively low."),
-            tags$li("Promote critical media and information literacy so that access to media is matched by the ability to evaluate and use information."),
-            tags$li("Use local evidence and consult educators and communities before proposing interventions for a specific region.")
-        ),
-        tags$p(class = "small-note", "These are starting points. Edit them to reflect the final cleaned data, statistical results, and limitations of the project.")
+            tags$li("Develop functional literacy programs that strengthen reading comprehension, critical thinking, and the practical application of information, particularly in regions with a large gap between basic and functional literacy."),
+            tags$li("Expand access to books, libraries, newspapers, and digital reading materials, especially in regions with lower reading-oriented media exposure and literacy outcomes."),
+            tags$li("Promote the educational use of digital media by encouraging online research, reading, and information gathering alongside responsible and productive internet use."),
+            tags$li("Regularly monitor regional literacy and media exposure indicators to identify areas needing educational support and guide future research and interventions.")
+        )
     )
 })
 

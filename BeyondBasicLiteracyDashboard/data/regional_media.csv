@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:bfb0aa21b6926977d58dc74590701ef4fc00e7209ce52bea8f395f1cdc4d0485
-size 551
-=======
 region,reading_exposure_rate,audiovisual_exposure_rate,internet_exposure_rate
 BARMM,65.2,88.6,55.5
 Bicol Region,64.5,91.5,75.1
@@ -22,4 +17,3 @@ Northern Mindanao,68.8,90.3,70.8
 SOCCSKSARGEN,68.6,90.7,66.6
 Western Visayas,72.8,92.3,75.5
 Zamboanga Peninsula,62.7,88,60.3
->>>>>>> 64557a17c666c2fc26f727dc9000826c15ce954e
