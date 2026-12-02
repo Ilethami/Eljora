@@ -1,3 +1,53 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:64ca3559fa5bbc5d00ea34dac6c7a31c2fd735c1bced6652d7ae29775e69cdaa
-size 1770
+platform,frequency,exposure_rate
+Printed newspaper,Never,70
+Printed newspaper,Less than weekly,25.1
+Printed newspaper,Weekly,3.2
+Printed newspaper,Daily,1.7
+Online/digital newspaper,Never,47.9
+Online/digital newspaper,Less than weekly,34.3
+Online/digital newspaper,Weekly,9.5
+Online/digital newspaper,Daily,8.4
+Printed magazine,Never,49.8
+Printed magazine,Less than weekly,33.9
+Printed magazine,Weekly,9
+Printed magazine,Daily,7.3
+Posters,Never,50.8
+Posters,Less than weekly,38.2
+Posters,Weekly,7.2
+Posters,Daily,3.9
+Television,Never,17.7
+Television,Less than weekly,31.2
+Television,Weekly,14.6
+Television,Daily,36.5
+Radio,Never,47.1
+Radio,Less than weekly,34
+Radio,Weekly,9
+Radio,Daily,9.9
+"Movies, plays and similar shows",Never,41.8
+"Movies, plays and similar shows",Less than weekly,38.6
+"Movies, plays and similar shows",Weekly,11.6
+"Movies, plays and similar shows",Daily,8
+Video streaming,Never,33.5
+Video streaming,Less than weekly,32.3
+Video streaming,Weekly,14.1
+Video streaming,Daily,20.1
+Music streaming,Never,36.5
+Music streaming,Less than weekly,32.7
+Music streaming,Weekly,13.4
+Music streaming,Daily,17.4
+Internet: work/research,Never,47.3
+Internet: work/research,Less than weekly,25.2
+Internet: work/research,Weekly,10.8
+Internet: work/research,Daily,16.7
+Internet: social media,Never,19.5
+Internet: social media,Less than weekly,17.4
+Internet: social media,Weekly,10.6
+Internet: social media,Daily,52.4
+Internet: e-commerce,Never,54.7
+Internet: e-commerce,Less than weekly,29.9
+Internet: e-commerce,Weekly,8.9
+Internet: e-commerce,Daily,6.4
+Internet: government/financial services,Never,63
+Internet: government/financial services,Less than weekly,26.3
+Internet: government/financial services,Weekly,6.6
+Internet: government/financial services,Daily,4.1
