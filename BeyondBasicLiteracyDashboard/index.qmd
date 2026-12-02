@@ -86,14 +86,16 @@ selectInput(
   inputId = "sex_filter",
   label = "Sex (detailed literacy tables)",
   choices = c("All" = "All", "Female" = "Female", "Male" = "Male"),
-  selected = "All"
+  selected = "All",
+  selectize = FALSE
 )
 
 selectInput(
   inputId = "age_filter",
   label = "Age group (detailed literacy tables)",
   choices = c("All" = "All", stats::setNames(age_choices, age_choices)),
-  selected = "All"
+  selected = "All",
+  selectize = FALSE
 )
 
 hr()
