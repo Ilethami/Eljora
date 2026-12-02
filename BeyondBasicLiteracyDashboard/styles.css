@@ -37,20 +37,40 @@ body {
   box-shadow: 0 3px 12px rgba(30, 50, 80, 0.045);
 }
 
-.kpi-card {
-  min-height: 126px;
-  padding: 1.1rem 1.15rem;
-  border-radius: 14px;
-  background: #ffffff;
-  border: 1px solid #e4eaf1;
+/* The Quarto card around each KPI is the visible box.
+   The inner .kpi-card is now just content, so there is no double outline. */
+.card:has(.kpi-card) {
   border-top: 4px solid var(--blue);
-  box-shadow: 0 3px 12px rgba(30, 50, 80, 0.045);
 }
 
-.kpi-blue { border-top-color: var(--blue); }
-.kpi-teal { border-top-color: var(--teal); }
-.kpi-orange { border-top-color: var(--orange); }
-.kpi-purple { border-top-color: var(--purple); }
+.card:has(.kpi-blue) {
+  border-top-color: var(--blue);
+}
+
+.card:has(.kpi-teal) {
+  border-top-color: var(--teal);
+}
+
+.card:has(.kpi-orange) {
+  border-top-color: var(--orange);
+}
+
+.card:has(.kpi-purple) {
+  border-top-color: var(--purple);
+}
+
+.card:has(.kpi-card)>.card-body {
+  padding: 0;
+}
+
+.kpi-card {
+  min-height: 0;
+  padding: 0.8rem 1.1rem;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
 
 .kpi-label {
   color: #64748b;
@@ -69,8 +89,8 @@ body {
 
 .kpi-note,
 .small-note {
-  color: #8290a3 ;
-  font-size: 0.75rem ;
+  color: #8290a3;
+  font-size: 0.75rem;
 }
 
 .sample-alert,
