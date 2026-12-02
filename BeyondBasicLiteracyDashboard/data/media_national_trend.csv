@@ -1,4 +1,4 @@
-year,media_type,exposure_rate
-2024,Reading materials,71.5
-2024,Audiovisual,93.1
-2024,Internet,77.3
+id,year,media_type,exposure_rate,population
+1,2024,Reading materials,71.5,85001944
+2,2024,Audiovisual,93.1,85001944
+3,2024,Internet,77.3,85001944

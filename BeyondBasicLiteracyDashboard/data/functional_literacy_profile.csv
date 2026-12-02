@@ -1,289 +1,289 @@
-region,sex,age_group,functional_literacy_rate
-BARMM,Female,10-14,60.9
-BARMM,Female,15-19,72.8
-BARMM,Female,20-24,75.7
-BARMM,Female,25-29,74.1
-BARMM,Female,30-39,68
-BARMM,Female,40-49,61.9
-BARMM,Female,50-59,56.3
-BARMM,Female,60-64,42.5
-BARMM,Male,10-14,59.9
-BARMM,Male,15-19,69.3
-BARMM,Male,20-24,69.1
-BARMM,Male,25-29,65.4
-BARMM,Male,30-39,63
-BARMM,Male,40-49,61.4
-BARMM,Male,50-59,54.5
-BARMM,Male,60-64,46.2
-Bicol Region,Female,10-14,62.2
-Bicol Region,Female,15-19,77.5
-Bicol Region,Female,20-24,83.2
-Bicol Region,Female,25-29,76.1
-Bicol Region,Female,30-39,76.1
-Bicol Region,Female,40-49,70.4
-Bicol Region,Female,50-59,62.2
-Bicol Region,Female,60-64,54
-Bicol Region,Male,10-14,59.8
-Bicol Region,Male,15-19,67.2
-Bicol Region,Male,20-24,70.1
-Bicol Region,Male,25-29,71.3
-Bicol Region,Male,30-39,64.1
-Bicol Region,Male,40-49,57
-Bicol Region,Male,50-59,49
-Bicol Region,Male,60-64,43.8
-CALABARZON,Female,10-14,75.3
-CALABARZON,Female,15-19,82.1
-CALABARZON,Female,20-24,85.1
-CALABARZON,Female,25-29,85.2
-CALABARZON,Female,30-39,83.2
-CALABARZON,Female,40-49,78.4
-CALABARZON,Female,50-59,75.3
-CALABARZON,Female,60-64,67.8
-CALABARZON,Male,10-14,66.7
-CALABARZON,Male,15-19,79.6
-CALABARZON,Male,20-24,80.2
-CALABARZON,Male,25-29,79.2
-CALABARZON,Male,30-39,77
-CALABARZON,Male,40-49,74.6
-CALABARZON,Male,50-59,68.9
-CALABARZON,Male,60-64,61
-CAR,Female,10-14,74.3
-CAR,Female,15-19,88.3
-CAR,Female,20-24,92.9
-CAR,Female,25-29,89
-CAR,Female,30-39,87.2
-CAR,Female,40-49,84.6
-CAR,Female,50-59,77.6
-CAR,Female,60-64,68.3
-CAR,Male,10-14,70.8
-CAR,Male,15-19,84.1
-CAR,Male,20-24,85.5
-CAR,Male,25-29,82.1
-CAR,Male,30-39,79.8
-CAR,Male,40-49,75.7
-CAR,Male,50-59,71.8
-CAR,Male,60-64,62.6
-Cagayan Valley,Female,10-14,68.5
-Cagayan Valley,Female,15-19,84.6
-Cagayan Valley,Female,20-24,84.2
-Cagayan Valley,Female,25-29,83.8
-Cagayan Valley,Female,30-39,75.7
-Cagayan Valley,Female,40-49,71.5
-Cagayan Valley,Female,50-59,59.1
-Cagayan Valley,Female,60-64,55.7
-Cagayan Valley,Male,10-14,59.8
-Cagayan Valley,Male,15-19,71.9
-Cagayan Valley,Male,20-24,74.1
-Cagayan Valley,Male,25-29,72.2
-Cagayan Valley,Male,30-39,67.6
-Cagayan Valley,Male,40-49,62.8
-Cagayan Valley,Male,50-59,56.5
-Cagayan Valley,Male,60-64,49.5
-Caraga,Female,10-14,58.5
-Caraga,Female,15-19,74
-Caraga,Female,20-24,76.8
-Caraga,Female,25-29,73.2
-Caraga,Female,30-39,71.8
-Caraga,Female,40-49,63.4
-Caraga,Female,50-59,56.3
-Caraga,Female,60-64,47.4
-Caraga,Male,10-14,54
-Caraga,Male,15-19,67.4
-Caraga,Male,20-24,69.4
-Caraga,Male,25-29,61.9
-Caraga,Male,30-39,60.2
-Caraga,Male,40-49,57
-Caraga,Male,50-59,50.2
-Caraga,Male,60-64,44
-Central Luzon,Female,10-14,67
-Central Luzon,Female,15-19,82.2
-Central Luzon,Female,20-24,82.3
-Central Luzon,Female,25-29,81.8
-Central Luzon,Female,30-39,78.5
-Central Luzon,Female,40-49,74.7
-Central Luzon,Female,50-59,68.7
-Central Luzon,Female,60-64,63.7
-Central Luzon,Male,10-14,64.2
-Central Luzon,Male,15-19,77.3
-Central Luzon,Male,20-24,78.5
-Central Luzon,Male,25-29,75.1
-Central Luzon,Male,30-39,71.5
-Central Luzon,Male,40-49,68.5
-Central Luzon,Male,50-59,63
-Central Luzon,Male,60-64,58.8
-Central Visayas,Female,10-14,62.9
-Central Visayas,Female,15-19,78
-Central Visayas,Female,20-24,77.8
-Central Visayas,Female,25-29,77.6
-Central Visayas,Female,30-39,75.2
-Central Visayas,Female,40-49,64
-Central Visayas,Female,50-59,63
-Central Visayas,Female,60-64,52.3
-Central Visayas,Male,10-14,60.9
-Central Visayas,Male,15-19,70.4
-Central Visayas,Male,20-24,73.1
-Central Visayas,Male,25-29,71.1
-Central Visayas,Male,30-39,67.7
-Central Visayas,Male,40-49,59.8
-Central Visayas,Male,50-59,57.9
-Central Visayas,Male,60-64,51.6
-Davao Region,Female,10-14,58.9
-Davao Region,Female,15-19,78.9
-Davao Region,Female,20-24,81.5
-Davao Region,Female,25-29,76.3
-Davao Region,Female,30-39,71.7
-Davao Region,Female,40-49,69.6
-Davao Region,Female,50-59,61.9
-Davao Region,Female,60-64,57.1
-Davao Region,Male,10-14,56.9
-Davao Region,Male,15-19,69.6
-Davao Region,Male,20-24,73.5
-Davao Region,Male,25-29,65.7
-Davao Region,Male,30-39,64.7
-Davao Region,Male,40-49,62
-Davao Region,Male,50-59,54.6
-Davao Region,Male,60-64,51.3
-Eastern Visayas,Female,10-14,60.8
-Eastern Visayas,Female,15-19,76.1
-Eastern Visayas,Female,20-24,78.8
-Eastern Visayas,Female,25-29,72.8
-Eastern Visayas,Female,30-39,70.1
-Eastern Visayas,Female,40-49,64
-Eastern Visayas,Female,50-59,54.2
-Eastern Visayas,Female,60-64,37.5
-Eastern Visayas,Male,10-14,51.3
-Eastern Visayas,Male,15-19,67.1
-Eastern Visayas,Male,20-24,68.8
-Eastern Visayas,Male,25-29,63.2
-Eastern Visayas,Male,30-39,59.5
-Eastern Visayas,Male,40-49,52.1
-Eastern Visayas,Male,50-59,41.4
-Eastern Visayas,Male,60-64,34.1
-Ilocos Region,Female,10-14,58.1
-Ilocos Region,Female,15-19,77.3
-Ilocos Region,Female,20-24,78.1
-Ilocos Region,Female,25-29,75.9
-Ilocos Region,Female,30-39,72.7
-Ilocos Region,Female,40-49,67
-Ilocos Region,Female,50-59,59.7
-Ilocos Region,Female,60-64,54.8
-Ilocos Region,Male,10-14,54.8
-Ilocos Region,Male,15-19,67.1
-Ilocos Region,Male,20-24,68.9
-Ilocos Region,Male,25-29,68.4
-Ilocos Region,Male,30-39,61.5
-Ilocos Region,Male,40-49,55.3
-Ilocos Region,Male,50-59,51.8
-Ilocos Region,Male,60-64,47.6
-MIMAROPA,Female,10-14,68.9
-MIMAROPA,Female,15-19,82.9
-MIMAROPA,Female,20-24,83.8
-MIMAROPA,Female,25-29,80.1
-MIMAROPA,Female,30-39,76.6
-MIMAROPA,Female,40-49,72
-MIMAROPA,Female,50-59,65.2
-MIMAROPA,Female,60-64,57.7
-MIMAROPA,Male,10-14,61.5
-MIMAROPA,Male,15-19,74.9
-MIMAROPA,Male,20-24,78.2
-MIMAROPA,Male,25-29,67.8
-MIMAROPA,Male,30-39,66.1
-MIMAROPA,Male,40-49,64.5
-MIMAROPA,Male,50-59,59.6
-MIMAROPA,Male,60-64,57.7
-NCR,Female,10-14,74
-NCR,Female,15-19,84.4
-NCR,Female,20-24,86.2
-NCR,Female,25-29,84.6
-NCR,Female,30-39,83.5
-NCR,Female,40-49,81.9
-NCR,Female,50-59,79.5
-NCR,Female,60-64,74.8
-NCR,Male,10-14,72.3
-NCR,Male,15-19,80.4
-NCR,Male,20-24,82.7
-NCR,Male,25-29,80.6
-NCR,Male,30-39,78.8
-NCR,Male,40-49,78.9
-NCR,Male,50-59,74.6
-NCR,Male,60-64,76.1
-NIR,Female,10-14,61
-NIR,Female,15-19,79.2
-NIR,Female,20-24,80.2
-NIR,Female,25-29,77.6
-NIR,Female,30-39,71.4
-NIR,Female,40-49,68.9
-NIR,Female,50-59,59
-NIR,Female,60-64,54.1
-NIR,Male,10-14,55.3
-NIR,Male,15-19,70.7
-NIR,Male,20-24,70.2
-NIR,Male,25-29,69.2
-NIR,Male,30-39,60
-NIR,Male,40-49,59.2
-NIR,Male,50-59,54.5
-NIR,Male,60-64,45.8
-Northern Mindanao,Female,10-14,63
-Northern Mindanao,Female,15-19,79.5
-Northern Mindanao,Female,20-24,82.6
-Northern Mindanao,Female,25-29,79
-Northern Mindanao,Female,30-39,75.3
-Northern Mindanao,Female,40-49,71.4
-Northern Mindanao,Female,50-59,67.3
-Northern Mindanao,Female,60-64,60.2
-Northern Mindanao,Male,10-14,58.9
-Northern Mindanao,Male,15-19,73
-Northern Mindanao,Male,20-24,73.7
-Northern Mindanao,Male,25-29,70.9
-Northern Mindanao,Male,30-39,68.3
-Northern Mindanao,Male,40-49,65.1
-Northern Mindanao,Male,50-59,60.8
-Northern Mindanao,Male,60-64,54.5
-SOCCSKSARGEN,Female,10-14,60
-SOCCSKSARGEN,Female,15-19,75.2
-SOCCSKSARGEN,Female,20-24,78.8
-SOCCSKSARGEN,Female,25-29,74.5
-SOCCSKSARGEN,Female,30-39,73.5
-SOCCSKSARGEN,Female,40-49,68.3
-SOCCSKSARGEN,Female,50-59,58.8
-SOCCSKSARGEN,Female,60-64,58.5
-SOCCSKSARGEN,Male,10-14,57.4
-SOCCSKSARGEN,Male,15-19,69
-SOCCSKSARGEN,Male,20-24,70.6
-SOCCSKSARGEN,Male,25-29,65.6
-SOCCSKSARGEN,Male,30-39,62.7
-SOCCSKSARGEN,Male,40-49,59.5
-SOCCSKSARGEN,Male,50-59,54.1
-SOCCSKSARGEN,Male,60-64,53.6
-Western Visayas,Female,10-14,68.5
-Western Visayas,Female,15-19,81.9
-Western Visayas,Female,20-24,84.5
-Western Visayas,Female,25-29,77.8
-Western Visayas,Female,30-39,76
-Western Visayas,Female,40-49,73
-Western Visayas,Female,50-59,68.2
-Western Visayas,Female,60-64,61.7
-Western Visayas,Male,10-14,63.3
-Western Visayas,Male,15-19,74.5
-Western Visayas,Male,20-24,73.5
-Western Visayas,Male,25-29,73.2
-Western Visayas,Male,30-39,66.5
-Western Visayas,Male,40-49,65.6
-Western Visayas,Male,50-59,56.5
-Western Visayas,Male,60-64,50.7
-Zamboanga Peninsula,Female,10-14,55.4
-Zamboanga Peninsula,Female,15-19,73.2
-Zamboanga Peninsula,Female,20-24,72.7
-Zamboanga Peninsula,Female,25-29,69.3
-Zamboanga Peninsula,Female,30-39,65
-Zamboanga Peninsula,Female,40-49,59.8
-Zamboanga Peninsula,Female,50-59,52.7
-Zamboanga Peninsula,Female,60-64,48.2
-Zamboanga Peninsula,Male,10-14,51
-Zamboanga Peninsula,Male,15-19,63
-Zamboanga Peninsula,Male,20-24,63.4
-Zamboanga Peninsula,Male,25-29,61
-Zamboanga Peninsula,Male,30-39,56.8
-Zamboanga Peninsula,Male,40-49,51.9
-Zamboanga Peninsula,Male,50-59,45.2
-Zamboanga Peninsula,Male,60-64,39.1
+id,region,sex,age_group,functional_literacy_rate,population
+1,BARMM,Female,10-14,60.9,283126
+2,BARMM,Female,15-19,72.8,245844
+3,BARMM,Female,20-24,75.7,240838
+4,BARMM,Female,25-29,74.1,232808
+5,BARMM,Female,30-39,68,353482
+6,BARMM,Female,40-49,61.9,248891
+7,BARMM,Female,50-59,56.3,185444
+8,BARMM,Female,60-64,42.5,60813
+9,BARMM,Male,10-14,59.9,296639
+10,BARMM,Male,15-19,69.3,248189
+11,BARMM,Male,20-24,69.1,242370
+12,BARMM,Male,25-29,65.4,231796
+13,BARMM,Male,30-39,63,330976
+14,BARMM,Male,40-49,61.4,221614
+15,BARMM,Male,50-59,54.5,175233
+16,BARMM,Male,60-64,46.2,59663
+17,Bicol Region,Female,10-14,62.2,315033
+18,Bicol Region,Female,15-19,77.5,300926
+19,Bicol Region,Female,20-24,83.2,283417
+20,Bicol Region,Female,25-29,76.1,271772
+21,Bicol Region,Female,30-39,76.1,405072
+22,Bicol Region,Female,40-49,70.4,284111
+23,Bicol Region,Female,50-59,62.2,240266
+24,Bicol Region,Female,60-64,54,96755
+25,Bicol Region,Male,10-14,59.8,333280
+26,Bicol Region,Male,15-19,67.2,316936
+27,Bicol Region,Male,20-24,70.1,305351
+28,Bicol Region,Male,25-29,71.3,293642
+29,Bicol Region,Male,30-39,64.1,448718
+30,Bicol Region,Male,40-49,57,300957
+31,Bicol Region,Male,50-59,49,241436
+32,Bicol Region,Male,60-64,43.8,92488
+33,CALABARZON,Female,10-14,75.3,765626
+34,CALABARZON,Female,15-19,82.1,764503
+35,CALABARZON,Female,20-24,85.1,726661
+36,CALABARZON,Female,25-29,85.2,716875
+37,CALABARZON,Female,30-39,83.2,1304526
+38,CALABARZON,Female,40-49,78.4,1103789
+39,CALABARZON,Female,50-59,75.3,830762
+40,CALABARZON,Female,60-64,67.8,310992
+41,CALABARZON,Male,10-14,66.7,813550
+42,CALABARZON,Male,15-19,79.6,798882
+43,CALABARZON,Male,20-24,80.2,761581
+44,CALABARZON,Male,25-29,79.2,741088
+45,CALABARZON,Male,30-39,77,1297173
+46,CALABARZON,Male,40-49,74.6,1076040
+47,CALABARZON,Male,50-59,68.9,807019
+48,CALABARZON,Male,60-64,61,285243
+49,CAR,Female,10-14,74.3,84397
+50,CAR,Female,15-19,88.3,82562
+51,CAR,Female,20-24,92.9,83628
+52,CAR,Female,25-29,89,78043
+53,CAR,Female,30-39,87.2,147495
+54,CAR,Female,40-49,84.6,101868
+55,CAR,Female,50-59,77.6,73861
+56,CAR,Female,60-64,68.3,30456
+57,CAR,Male,10-14,70.8,87618
+58,CAR,Male,15-19,84.1,86106
+59,CAR,Male,20-24,85.5,92655
+60,CAR,Male,25-29,82.1,85520
+61,CAR,Male,30-39,79.8,152860
+62,CAR,Male,40-49,75.7,107457
+63,CAR,Male,50-59,71.8,74419
+64,CAR,Male,60-64,62.6,27790
+65,Cagayan Valley,Female,10-14,68.5,177413
+66,Cagayan Valley,Female,15-19,84.6,157019
+67,Cagayan Valley,Female,20-24,84.2,146501
+68,Cagayan Valley,Female,25-29,83.8,146351
+69,Cagayan Valley,Female,30-39,75.7,277313
+70,Cagayan Valley,Female,40-49,71.5,217814
+71,Cagayan Valley,Female,50-59,59.1,175930
+72,Cagayan Valley,Female,60-64,55.7,72719
+73,Cagayan Valley,Male,10-14,59.8,188124
+74,Cagayan Valley,Male,15-19,71.9,166379
+75,Cagayan Valley,Male,20-24,74.1,158319
+76,Cagayan Valley,Male,25-29,72.2,156704
+77,Cagayan Valley,Male,30-39,67.6,290936
+78,Cagayan Valley,Male,40-49,62.8,226952
+79,Cagayan Valley,Male,50-59,56.5,181393
+80,Cagayan Valley,Male,60-64,49.5,70814
+81,Caraga,Female,10-14,58.5,142035
+82,Caraga,Female,15-19,74,130548
+83,Caraga,Female,20-24,76.8,124414
+84,Caraga,Female,25-29,73.2,118235
+85,Caraga,Female,30-39,71.8,195918
+86,Caraga,Female,40-49,63.4,131868
+87,Caraga,Female,50-59,56.3,110661
+88,Caraga,Female,60-64,47.4,45348
+89,Caraga,Male,10-14,54,147334
+90,Caraga,Male,15-19,67.4,135627
+91,Caraga,Male,20-24,69.4,138268
+92,Caraga,Male,25-29,61.9,134547
+93,Caraga,Male,30-39,60.2,217995
+94,Caraga,Male,40-49,57,140771
+95,Caraga,Male,50-59,50.2,112564
+96,Caraga,Male,60-64,44,44191
+97,Central Luzon,Female,10-14,67,564197
+98,Central Luzon,Female,15-19,82.2,576245
+99,Central Luzon,Female,20-24,82.3,540771
+100,Central Luzon,Female,25-29,81.8,531827
+101,Central Luzon,Female,30-39,78.5,970313
+102,Central Luzon,Female,40-49,74.7,804715
+103,Central Luzon,Female,50-59,68.7,641832
+104,Central Luzon,Female,60-64,63.7,244765
+105,Central Luzon,Male,10-14,64.2,598127
+106,Central Luzon,Male,15-19,77.3,606999
+107,Central Luzon,Male,20-24,78.5,585243
+108,Central Luzon,Male,25-29,75.1,571783
+109,Central Luzon,Male,30-39,71.5,1011678
+110,Central Luzon,Male,40-49,68.5,816056
+111,Central Luzon,Male,50-59,63,642378
+112,Central Luzon,Male,60-64,58.8,232535
+113,Central Visayas,Female,10-14,62.9,316169
+114,Central Visayas,Female,15-19,78,295162
+115,Central Visayas,Female,20-24,77.8,285007
+116,Central Visayas,Female,25-29,77.6,269307
+117,Central Visayas,Female,30-39,75.2,500128
+118,Central Visayas,Female,40-49,64,386173
+119,Central Visayas,Female,50-59,63,298188
+120,Central Visayas,Female,60-64,52.3,118543
+121,Central Visayas,Male,10-14,60.9,334052
+122,Central Visayas,Male,15-19,70.4,312303
+123,Central Visayas,Male,20-24,73.1,306199
+124,Central Visayas,Male,25-29,71.1,288562
+125,Central Visayas,Male,30-39,67.7,519864
+126,Central Visayas,Male,40-49,59.8,395898
+127,Central Visayas,Male,50-59,57.9,297925
+128,Central Visayas,Male,60-64,51.6,111962
+129,Davao Region,Female,10-14,58.9,273151
+130,Davao Region,Female,15-19,78.9,247970
+131,Davao Region,Female,20-24,81.5,232066
+132,Davao Region,Female,25-29,76.3,222144
+133,Davao Region,Female,30-39,71.7,413356
+134,Davao Region,Female,40-49,69.6,303783
+135,Davao Region,Female,50-59,61.9,238573
+136,Davao Region,Female,60-64,57.1,93292
+137,Davao Region,Male,10-14,56.9,288868
+138,Davao Region,Male,15-19,69.6,256307
+139,Davao Region,Male,20-24,73.5,246742
+140,Davao Region,Male,25-29,65.7,236591
+141,Davao Region,Male,30-39,64.7,433642
+142,Davao Region,Male,40-49,62,329429
+143,Davao Region,Male,50-59,54.6,248376
+144,Davao Region,Male,60-64,51.3,91295
+145,Eastern Visayas,Female,10-14,60.8,240603
+146,Eastern Visayas,Female,15-19,76.1,230665
+147,Eastern Visayas,Female,20-24,78.8,217143
+148,Eastern Visayas,Female,25-29,72.8,216352
+149,Eastern Visayas,Female,30-39,70.1,321653
+150,Eastern Visayas,Female,40-49,64,224091
+151,Eastern Visayas,Female,50-59,54.2,192290
+152,Eastern Visayas,Female,60-64,37.5,78147
+153,Eastern Visayas,Male,10-14,51.3,254106
+154,Eastern Visayas,Male,15-19,67.1,243897
+155,Eastern Visayas,Male,20-24,68.8,234062
+156,Eastern Visayas,Male,25-29,63.2,234962
+157,Eastern Visayas,Male,30-39,59.5,365064
+158,Eastern Visayas,Male,40-49,52.1,242822
+159,Eastern Visayas,Male,50-59,41.4,199930
+160,Eastern Visayas,Male,60-64,34.1,78593
+161,Ilocos Region,Female,10-14,58.1,253078
+162,Ilocos Region,Female,15-19,77.3,232738
+163,Ilocos Region,Female,20-24,78.1,209808
+164,Ilocos Region,Female,25-29,75.9,205886
+165,Ilocos Region,Female,30-39,72.7,384803
+166,Ilocos Region,Female,40-49,67,315380
+167,Ilocos Region,Female,50-59,59.7,252129
+168,Ilocos Region,Female,60-64,54.8,100909
+169,Ilocos Region,Male,10-14,54.8,269990
+170,Ilocos Region,Male,15-19,67.1,248989
+171,Ilocos Region,Male,20-24,68.9,224365
+172,Ilocos Region,Male,25-29,68.4,216543
+173,Ilocos Region,Male,30-39,61.5,399698
+174,Ilocos Region,Male,40-49,55.3,324052
+175,Ilocos Region,Male,50-59,51.8,257808
+176,Ilocos Region,Male,60-64,47.6,97585
+177,MIMAROPA,Female,10-14,68.9,173324
+178,MIMAROPA,Female,15-19,82.9,150500
+179,MIMAROPA,Female,20-24,83.8,135583
+180,MIMAROPA,Female,25-29,80.1,134813
+181,MIMAROPA,Female,30-39,76.6,219543
+182,MIMAROPA,Female,40-49,72,158309
+183,MIMAROPA,Female,50-59,65.2,126465
+184,MIMAROPA,Female,60-64,57.7,49470
+185,MIMAROPA,Male,10-14,61.5,185968
+186,MIMAROPA,Male,15-19,74.9,157671
+187,MIMAROPA,Male,20-24,78.2,138502
+188,MIMAROPA,Male,25-29,67.8,137514
+189,MIMAROPA,Male,30-39,66.1,233272
+190,MIMAROPA,Male,40-49,64.5,172062
+191,MIMAROPA,Male,50-59,59.6,137530
+192,MIMAROPA,Male,60-64,57.7,52029
+193,NCR,Female,10-14,74,636155
+194,NCR,Female,15-19,84.4,558309
+195,NCR,Female,20-24,86.2,567955
+196,NCR,Female,25-29,84.6,568641
+197,NCR,Female,30-39,83.5,1161395
+198,NCR,Female,40-49,81.9,1026460
+199,NCR,Female,50-59,79.5,756964
+200,NCR,Female,60-64,74.8,292031
+201,NCR,Male,10-14,72.3,669107
+202,NCR,Male,15-19,80.4,570492
+203,NCR,Male,20-24,82.7,597597
+204,NCR,Male,25-29,80.6,593225
+205,NCR,Male,30-39,78.8,1106210
+206,NCR,Male,40-49,78.9,970433
+207,NCR,Male,50-59,74.6,702592
+208,NCR,Male,60-64,76.1,250588
+209,NIR,Female,10-14,61,215922
+210,NIR,Female,15-19,79.2,215658
+211,NIR,Female,20-24,80.2,201222
+212,NIR,Female,25-29,77.6,197939
+213,NIR,Female,30-39,71.4,338409
+214,NIR,Female,40-49,68.9,240088
+215,NIR,Female,50-59,59,209402
+216,NIR,Female,60-64,54.1,88356
+217,NIR,Male,10-14,55.3,229186
+218,NIR,Male,15-19,70.7,225668
+219,NIR,Male,20-24,70.2,215910
+220,NIR,Male,25-29,69.2,214458
+221,NIR,Male,30-39,60,373286
+222,NIR,Male,40-49,59.2,259960
+223,NIR,Male,50-59,54.5,209775
+224,NIR,Male,60-64,45.8,84221
+225,Northern Mindanao,Female,10-14,63,243460
+226,Northern Mindanao,Female,15-19,79.5,244395
+227,Northern Mindanao,Female,20-24,82.6,221851
+228,Northern Mindanao,Female,25-29,79,209013
+229,Northern Mindanao,Female,30-39,75.3,385182
+230,Northern Mindanao,Female,40-49,71.4,279605
+231,Northern Mindanao,Female,50-59,67.3,224938
+232,Northern Mindanao,Female,60-64,60.2,89085
+233,Northern Mindanao,Male,10-14,58.9,247467
+234,Northern Mindanao,Male,15-19,73,251795
+235,Northern Mindanao,Male,20-24,73.7,252953
+236,Northern Mindanao,Male,25-29,70.9,242845
+237,Northern Mindanao,Male,30-39,68.3,412020
+238,Northern Mindanao,Male,40-49,65.1,286360
+239,Northern Mindanao,Male,50-59,60.8,223181
+240,Northern Mindanao,Male,60-64,54.5,84994
+241,SOCCSKSARGEN,Female,10-14,60,226131
+242,SOCCSKSARGEN,Female,15-19,75.2,213791
+243,SOCCSKSARGEN,Female,20-24,78.8,198582
+244,SOCCSKSARGEN,Female,25-29,74.5,192648
+245,SOCCSKSARGEN,Female,30-39,73.5,340857
+246,SOCCSKSARGEN,Female,40-49,68.3,245464
+247,SOCCSKSARGEN,Female,50-59,58.8,192036
+248,SOCCSKSARGEN,Female,60-64,58.5,70021
+249,SOCCSKSARGEN,Male,10-14,57.4,238567
+250,SOCCSKSARGEN,Male,15-19,69,221622
+251,SOCCSKSARGEN,Male,20-24,70.6,210463
+252,SOCCSKSARGEN,Male,25-29,65.6,203682
+253,SOCCSKSARGEN,Male,30-39,62.7,353990
+254,SOCCSKSARGEN,Male,40-49,59.5,260739
+255,SOCCSKSARGEN,Male,50-59,54.1,199021
+256,SOCCSKSARGEN,Male,60-64,53.6,68996
+257,Western Visayas,Female,10-14,68.5,215822
+258,Western Visayas,Female,15-19,81.9,213231
+259,Western Visayas,Female,20-24,84.5,199485
+260,Western Visayas,Female,25-29,77.8,198309
+261,Western Visayas,Female,30-39,76,361620
+262,Western Visayas,Female,40-49,73,267494
+263,Western Visayas,Female,50-59,68.2,216568
+264,Western Visayas,Female,60-64,61.7,92071
+265,Western Visayas,Male,10-14,63.3,227359
+266,Western Visayas,Male,15-19,74.5,222583
+267,Western Visayas,Male,20-24,73.5,214255
+268,Western Visayas,Male,25-29,73.2,213864
+269,Western Visayas,Male,30-39,66.5,388044
+270,Western Visayas,Male,40-49,65.6,286377
+271,Western Visayas,Male,50-59,56.5,219421
+272,Western Visayas,Male,60-64,50.7,86714
+273,Zamboanga Peninsula,Female,10-14,55.4,183745
+274,Zamboanga Peninsula,Female,15-19,73.2,187792
+275,Zamboanga Peninsula,Female,20-24,72.7,168963
+276,Zamboanga Peninsula,Female,25-29,69.3,164738
+277,Zamboanga Peninsula,Female,30-39,65,278996
+278,Zamboanga Peninsula,Female,40-49,59.8,194636
+279,Zamboanga Peninsula,Female,50-59,52.7,160487
+280,Zamboanga Peninsula,Female,60-64,48.2,62320
+281,Zamboanga Peninsula,Male,10-14,51,194251
+282,Zamboanga Peninsula,Male,15-19,63,193338
+283,Zamboanga Peninsula,Male,20-24,63.4,179682
+284,Zamboanga Peninsula,Male,25-29,61,174823
+285,Zamboanga Peninsula,Male,30-39,56.8,292948
+286,Zamboanga Peninsula,Male,40-49,51.9,204008
+287,Zamboanga Peninsula,Male,50-59,45.2,162293
+288,Zamboanga Peninsula,Male,60-64,39.1,61216

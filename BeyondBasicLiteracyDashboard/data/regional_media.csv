@@ -1,19 +1,19 @@
-region,reading_exposure_rate,audiovisual_exposure_rate,internet_exposure_rate
-BARMM,65.2,88.6,55.5
-Bicol Region,64.5,91.5,75.1
-CALABARZON,74.8,95.3,84.9
-CAR,76.2,93.8,81.4
-Cagayan Valley,66,91.3,75.5
-Caraga,68.2,91.3,70.6
-Central Luzon,72.8,94.3,85.3
-Central Visayas,81.1,94.4,74.9
-Davao Region,70.7,92.7,72.2
-Eastern Visayas,65.9,93.2,76.4
-Ilocos Region,72.3,94.7,82.1
-MIMAROPA,66,89.2,71.4
-NCR,77.5,96.3,88.1
-NIR,63.1,89,64.2
-Northern Mindanao,68.8,90.3,70.8
-SOCCSKSARGEN,68.6,90.7,66.6
-Western Visayas,72.8,92.3,75.5
-Zamboanga Peninsula,62.7,88,60.3
+id,region,reading_exposure_rate,audiovisual_exposure_rate,internet_exposure_rate,population
+1,BARMM,65.2,88.6,55.5,3657726
+2,Bicol Region,64.5,91.5,75.1,4530160
+3,CALABARZON,74.8,95.3,84.9,13104310
+4,CAR,76.2,93.8,81.4,1396735
+5,Cagayan Valley,66,91.3,75.5,2810681
+6,Caraga,68.2,91.3,70.6,2070324
+7,Central Luzon,72.8,94.3,85.3,9939464
+8,Central Visayas,81.1,94.4,74.9,5035442
+9,Davao Region,70.7,92.7,72.2,4155585
+10,Eastern Visayas,65.9,93.2,76.4,3574380
+11,Ilocos Region,72.3,94.7,82.1,3993761
+12,MIMAROPA,66,89.2,71.4,2362555
+13,NCR,77.5,96.3,88.1,11028154
+14,NIR,63.1,89,64.2,3519460
+15,Northern Mindanao,68.8,90.3,70.8,3899144
+16,SOCCSKSARGEN,68.6,90.7,66.6,3436610
+17,Western Visayas,72.8,92.3,75.5,3623217
+18,Zamboanga Peninsula,62.7,88,60.3,2864236

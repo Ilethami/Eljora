@@ -1,53 +1,937 @@
-platform,frequency,exposure_rate
-Printed newspaper,Never,70
-Printed newspaper,Less than weekly,25.1
-Printed newspaper,Weekly,3.2
-Printed newspaper,Daily,1.7
-Online/digital newspaper,Never,47.9
-Online/digital newspaper,Less than weekly,34.3
-Online/digital newspaper,Weekly,9.5
-Online/digital newspaper,Daily,8.4
-Printed magazine,Never,49.8
-Printed magazine,Less than weekly,33.9
-Printed magazine,Weekly,9
-Printed magazine,Daily,7.3
-Posters,Never,50.8
-Posters,Less than weekly,38.2
-Posters,Weekly,7.2
-Posters,Daily,3.9
-Television,Never,17.7
-Television,Less than weekly,31.2
-Television,Weekly,14.6
-Television,Daily,36.5
-Radio,Never,47.1
-Radio,Less than weekly,34
-Radio,Weekly,9
-Radio,Daily,9.9
-"Movies, plays and similar shows",Never,41.8
-"Movies, plays and similar shows",Less than weekly,38.6
-"Movies, plays and similar shows",Weekly,11.6
-"Movies, plays and similar shows",Daily,8
-Video streaming,Never,33.5
-Video streaming,Less than weekly,32.3
-Video streaming,Weekly,14.1
-Video streaming,Daily,20.1
-Music streaming,Never,36.5
-Music streaming,Less than weekly,32.7
-Music streaming,Weekly,13.4
-Music streaming,Daily,17.4
-Internet: work/research,Never,47.3
-Internet: work/research,Less than weekly,25.2
-Internet: work/research,Weekly,10.8
-Internet: work/research,Daily,16.7
-Internet: social media,Never,19.5
-Internet: social media,Less than weekly,17.4
-Internet: social media,Weekly,10.6
-Internet: social media,Daily,52.4
-Internet: e-commerce,Never,54.7
-Internet: e-commerce,Less than weekly,29.9
-Internet: e-commerce,Weekly,8.9
-Internet: e-commerce,Daily,6.4
-Internet: government/financial services,Never,63
-Internet: government/financial services,Less than weekly,26.3
-Internet: government/financial services,Weekly,6.6
-Internet: government/financial services,Daily,4.1
+id,region,platform,frequency,exposure_rate,population
+1,BARMM,Printed newspaper,Never,53.4,2975969
+2,BARMM,Printed newspaper,Less than weekly,40.2,2975969
+3,BARMM,Printed newspaper,Weekly,4.8,2975969
+4,BARMM,Printed newspaper,Daily,1.7,2975969
+5,BARMM,Online/digital newspaper,Never,51.7,3003351
+6,BARMM,Online/digital newspaper,Less than weekly,37,3003351
+7,BARMM,Online/digital newspaper,Weekly,7,3003351
+8,BARMM,Online/digital newspaper,Daily,4.3,3003351
+9,BARMM,Printed magazine,Never,46,3021623
+10,BARMM,Printed magazine,Less than weekly,40.8,3021623
+11,BARMM,Printed magazine,Weekly,8.3,3021623
+12,BARMM,Printed magazine,Daily,4.9,3021623
+13,BARMM,Posters,Never,50.8,2935335
+14,BARMM,Posters,Less than weekly,41.1,2935335
+15,BARMM,Posters,Weekly,5.4,2935335
+16,BARMM,Posters,Daily,2.8,2935335
+17,BARMM,Television,Never,17.7,3290649
+18,BARMM,Television,Less than weekly,36.7,3290649
+19,BARMM,Television,Weekly,14.9,3290649
+20,BARMM,Television,Daily,30.7,3290649
+21,BARMM,Radio,Never,31.4,3201529
+22,BARMM,Radio,Less than weekly,39.3,3201529
+23,BARMM,Radio,Weekly,15.8,3201529
+24,BARMM,Radio,Daily,13.5,3201529
+25,BARMM,"Movies, plays and similar shows",Never,37.5,3029373
+26,BARMM,"Movies, plays and similar shows",Less than weekly,44,3029373
+27,BARMM,"Movies, plays and similar shows",Weekly,12.2,3029373
+28,BARMM,"Movies, plays and similar shows",Daily,6.4,3029373
+29,BARMM,Video streaming,Never,46.2,2948922
+30,BARMM,Video streaming,Less than weekly,35.9,2948922
+31,BARMM,Video streaming,Weekly,11.2,2948922
+32,BARMM,Video streaming,Daily,6.7,2948922
+33,BARMM,Music streaming,Never,46.7,2943285
+34,BARMM,Music streaming,Less than weekly,35.4,2943285
+35,BARMM,Music streaming,Weekly,11.2,2943285
+36,BARMM,Music streaming,Daily,6.8,2943285
+37,BARMM,Internet: work/research,Never,50.4,2980710
+38,BARMM,Internet: work/research,Less than weekly,32.2,2980710
+39,BARMM,Internet: work/research,Weekly,10,2980710
+40,BARMM,Internet: work/research,Daily,7.4,2980710
+41,BARMM,Internet: social media,Never,27.8,3186977
+42,BARMM,Internet: social media,Less than weekly,25.8,3186977
+43,BARMM,Internet: social media,Weekly,13.7,3186977
+44,BARMM,Internet: social media,Daily,32.7,3186977
+45,BARMM,Internet: e-commerce,Never,61.2,2825121
+46,BARMM,Internet: e-commerce,Less than weekly,29.5,2825121
+47,BARMM,Internet: e-commerce,Weekly,5.6,2825121
+48,BARMM,Internet: e-commerce,Daily,3.7,2825121
+49,BARMM,Internet: government/financial services,Never,65.4,2815234
+50,BARMM,Internet: government/financial services,Less than weekly,29,2815234
+51,BARMM,Internet: government/financial services,Weekly,3.7,2815234
+52,BARMM,Internet: government/financial services,Daily,1.9,2815234
+53,Bicol Region,Printed newspaper,Never,83.8,4149538
+54,Bicol Region,Printed newspaper,Less than weekly,14.4,4149538
+55,Bicol Region,Printed newspaper,Weekly,1.1,4149538
+56,Bicol Region,Printed newspaper,Daily,0.7,4149538
+57,Bicol Region,Online/digital newspaper,Never,55.3,4282085
+58,Bicol Region,Online/digital newspaper,Less than weekly,31.5,4282085
+59,Bicol Region,Online/digital newspaper,Weekly,6.3,4282085
+60,Bicol Region,Online/digital newspaper,Daily,6.9,4282085
+61,Bicol Region,Printed magazine,Never,56.8,4260931
+62,Bicol Region,Printed magazine,Less than weekly,28.6,4260931
+63,Bicol Region,Printed magazine,Weekly,7.7,4260931
+64,Bicol Region,Printed magazine,Daily,6.9,4260931
+65,Bicol Region,Posters,Never,61.7,4223653
+66,Bicol Region,Posters,Less than weekly,30.2,4223653
+67,Bicol Region,Posters,Weekly,5.5,4223653
+68,Bicol Region,Posters,Daily,2.6,4223653
+69,Bicol Region,Television,Never,22.8,4319264
+70,Bicol Region,Television,Less than weekly,37.9,4319264
+71,Bicol Region,Television,Weekly,11.2,4319264
+72,Bicol Region,Television,Daily,28.2,4319264
+73,Bicol Region,Radio,Never,54.7,4150644
+74,Bicol Region,Radio,Less than weekly,31.6,4150644
+75,Bicol Region,Radio,Weekly,5.7,4150644
+76,Bicol Region,Radio,Daily,7.9,4150644
+77,Bicol Region,"Movies, plays and similar shows",Never,47.1,4291729
+78,Bicol Region,"Movies, plays and similar shows",Less than weekly,36.6,4291729
+79,Bicol Region,"Movies, plays and similar shows",Weekly,8.8,4291729
+80,Bicol Region,"Movies, plays and similar shows",Daily,7.5,4291729
+81,Bicol Region,Video streaming,Never,41.8,4294883
+82,Bicol Region,Video streaming,Less than weekly,32.7,4294883
+83,Bicol Region,Video streaming,Weekly,10.8,4294883
+84,Bicol Region,Video streaming,Daily,14.8,4294883
+85,Bicol Region,Music streaming,Never,45.2,4288704
+86,Bicol Region,Music streaming,Less than weekly,32.5,4288704
+87,Bicol Region,Music streaming,Weekly,9.7,4288704
+88,Bicol Region,Music streaming,Daily,12.6,4288704
+89,Bicol Region,Internet: work/research,Never,49.7,4240556
+90,Bicol Region,Internet: work/research,Less than weekly,25.1,4240556
+91,Bicol Region,Internet: work/research,Weekly,9.8,4240556
+92,Bicol Region,Internet: work/research,Daily,15.4,4240556
+93,Bicol Region,Internet: social media,Never,21.5,4360913
+94,Bicol Region,Internet: social media,Less than weekly,20.4,4360913
+95,Bicol Region,Internet: social media,Weekly,9.4,4360913
+96,Bicol Region,Internet: social media,Daily,48.7,4360913
+97,Bicol Region,Internet: e-commerce,Never,64.9,4232755
+98,Bicol Region,Internet: e-commerce,Less than weekly,26.4,4232755
+99,Bicol Region,Internet: e-commerce,Weekly,5.4,4232755
+100,Bicol Region,Internet: e-commerce,Daily,3.3,4232755
+101,Bicol Region,Internet: government/financial services,Never,74.5,4181916
+102,Bicol Region,Internet: government/financial services,Less than weekly,20.1,4181916
+103,Bicol Region,Internet: government/financial services,Weekly,3.7,4181916
+104,Bicol Region,Internet: government/financial services,Daily,1.8,4181916
+105,CALABARZON,Printed newspaper,Never,71.2,12037006
+106,CALABARZON,Printed newspaper,Less than weekly,24,12037006
+107,CALABARZON,Printed newspaper,Weekly,3.1,12037006
+108,CALABARZON,Printed newspaper,Daily,1.7,12037006
+109,CALABARZON,Online/digital newspaper,Never,44.3,12296864
+110,CALABARZON,Online/digital newspaper,Less than weekly,37,12296864
+111,CALABARZON,Online/digital newspaper,Weekly,10.4,12296864
+112,CALABARZON,Online/digital newspaper,Daily,8.4,12296864
+113,CALABARZON,Printed magazine,Never,48.6,12221093
+114,CALABARZON,Printed magazine,Less than weekly,33.7,12221093
+115,CALABARZON,Printed magazine,Weekly,10.3,12221093
+116,CALABARZON,Printed magazine,Daily,7.5,12221093
+117,CALABARZON,Posters,Never,47.4,12244384
+118,CALABARZON,Posters,Less than weekly,41.8,12244384
+119,CALABARZON,Posters,Weekly,7.6,12244384
+120,CALABARZON,Posters,Daily,3.2,12244384
+121,CALABARZON,Television,Never,14.8,12704079
+122,CALABARZON,Television,Less than weekly,32.1,12704079
+123,CALABARZON,Television,Weekly,16.5,12704079
+124,CALABARZON,Television,Daily,36.6,12704079
+125,CALABARZON,Radio,Never,53.8,12315174
+126,CALABARZON,Radio,Less than weekly,33.3,12315174
+127,CALABARZON,Radio,Weekly,7.7,12315174
+128,CALABARZON,Radio,Daily,5.1,12315174
+129,CALABARZON,"Movies, plays and similar shows",Never,43.3,12304234
+130,CALABARZON,"Movies, plays and similar shows",Less than weekly,40.3,12304234
+131,CALABARZON,"Movies, plays and similar shows",Weekly,10.5,12304234
+132,CALABARZON,"Movies, plays and similar shows",Daily,6,12304234
+133,CALABARZON,Video streaming,Never,24,12525712
+134,CALABARZON,Video streaming,Less than weekly,32.4,12525712
+135,CALABARZON,Video streaming,Weekly,16.8,12525712
+136,CALABARZON,Video streaming,Daily,26.8,12525712
+137,CALABARZON,Music streaming,Never,26.6,12511021
+138,CALABARZON,Music streaming,Less than weekly,33.1,12511021
+139,CALABARZON,Music streaming,Weekly,16.2,12511021
+140,CALABARZON,Music streaming,Daily,24.2,12511021
+141,CALABARZON,Internet: work/research,Never,37.6,12355545
+142,CALABARZON,Internet: work/research,Less than weekly,27.2,12355545
+143,CALABARZON,Internet: work/research,Weekly,13.3,12355545
+144,CALABARZON,Internet: work/research,Daily,21.9,12355545
+145,CALABARZON,Internet: social media,Never,14,12692659
+146,CALABARZON,Internet: social media,Less than weekly,16.8,12692659
+147,CALABARZON,Internet: social media,Weekly,10.6,12692659
+148,CALABARZON,Internet: social media,Daily,58.6,12692659
+149,CALABARZON,Internet: e-commerce,Never,42,12280503
+150,CALABARZON,Internet: e-commerce,Less than weekly,35.7,12280503
+151,CALABARZON,Internet: e-commerce,Weekly,13.5,12280503
+152,CALABARZON,Internet: e-commerce,Daily,8.8,12280503
+153,CALABARZON,Internet: government/financial services,Never,51.6,12073073
+154,CALABARZON,Internet: government/financial services,Less than weekly,34,12073073
+155,CALABARZON,Internet: government/financial services,Weekly,8.8,12073073
+156,CALABARZON,Internet: government/financial services,Daily,5.5,12073073
+157,CAR,Printed newspaper,Never,66.3,1292144
+158,CAR,Printed newspaper,Less than weekly,28.4,1292144
+159,CAR,Printed newspaper,Weekly,4.3,1292144
+160,CAR,Printed newspaper,Daily,1,1292144
+161,CAR,Online/digital newspaper,Never,41.3,1310104
+162,CAR,Online/digital newspaper,Less than weekly,35.3,1310104
+163,CAR,Online/digital newspaper,Weekly,11.9,1310104
+164,CAR,Online/digital newspaper,Daily,11.5,1310104
+165,CAR,Printed magazine,Never,43.8,1314179
+166,CAR,Printed magazine,Less than weekly,37,1314179
+167,CAR,Printed magazine,Weekly,10.5,1314179
+168,CAR,Printed magazine,Daily,8.8,1314179
+169,CAR,Posters,Never,43.8,1312456
+170,CAR,Posters,Less than weekly,44.2,1312456
+171,CAR,Posters,Weekly,8.1,1312456
+172,CAR,Posters,Daily,3.9,1312456
+173,CAR,Television,Never,17.7,1353277
+174,CAR,Television,Less than weekly,28.9,1353277
+175,CAR,Television,Weekly,14.8,1353277
+176,CAR,Television,Daily,38.6,1353277
+177,CAR,Radio,Never,44.7,1306302
+178,CAR,Radio,Less than weekly,33.6,1306302
+179,CAR,Radio,Weekly,10.2,1306302
+180,CAR,Radio,Daily,11.5,1306302
+181,CAR,"Movies, plays and similar shows",Never,41.7,1327823
+182,CAR,"Movies, plays and similar shows",Less than weekly,36,1327823
+183,CAR,"Movies, plays and similar shows",Weekly,11.3,1327823
+184,CAR,"Movies, plays and similar shows",Daily,11,1327823
+185,CAR,Video streaming,Never,32.6,1321661
+186,CAR,Video streaming,Less than weekly,31.1,1321661
+187,CAR,Video streaming,Weekly,14.3,1321661
+188,CAR,Video streaming,Daily,22,1321661
+189,CAR,Music streaming,Never,34.1,1322540
+190,CAR,Music streaming,Less than weekly,32.2,1322540
+191,CAR,Music streaming,Weekly,14.4,1322540
+192,CAR,Music streaming,Daily,19.3,1322540
+193,CAR,Internet: work/research,Never,45,1310909
+194,CAR,Internet: work/research,Less than weekly,23.9,1310909
+195,CAR,Internet: work/research,Weekly,12.1,1310909
+196,CAR,Internet: work/research,Daily,19,1310909
+197,CAR,Internet: social media,Never,16.4,1343983
+198,CAR,Internet: social media,Less than weekly,16.2,1343983
+199,CAR,Internet: social media,Weekly,10.8,1343983
+200,CAR,Internet: social media,Daily,56.6,1343983
+201,CAR,Internet: e-commerce,Never,58.6,1281458
+202,CAR,Internet: e-commerce,Less than weekly,26.5,1281458
+203,CAR,Internet: e-commerce,Weekly,8.1,1281458
+204,CAR,Internet: e-commerce,Daily,6.9,1281458
+205,CAR,Internet: government/financial services,Never,60.5,1286514
+206,CAR,Internet: government/financial services,Less than weekly,26.6,1286514
+207,CAR,Internet: government/financial services,Weekly,7.1,1286514
+208,CAR,Internet: government/financial services,Daily,5.8,1286514
+209,Cagayan Valley,Printed newspaper,Never,80.6,2549130
+210,Cagayan Valley,Printed newspaper,Less than weekly,17.3,2549130
+211,Cagayan Valley,Printed newspaper,Weekly,1.7,2549130
+212,Cagayan Valley,Printed newspaper,Daily,0.5,2549130
+213,Cagayan Valley,Online/digital newspaper,Never,58.4,2596542
+214,Cagayan Valley,Online/digital newspaper,Less than weekly,28.5,2596542
+215,Cagayan Valley,Online/digital newspaper,Weekly,7.3,2596542
+216,Cagayan Valley,Online/digital newspaper,Daily,5.7,2596542
+217,Cagayan Valley,Printed magazine,Never,50.8,2605971
+218,Cagayan Valley,Printed magazine,Less than weekly,32.3,2605971
+219,Cagayan Valley,Printed magazine,Weekly,7.6,2605971
+220,Cagayan Valley,Printed magazine,Daily,9.3,2605971
+221,Cagayan Valley,Posters,Never,51.2,2612017
+222,Cagayan Valley,Posters,Less than weekly,39.3,2612017
+223,Cagayan Valley,Posters,Weekly,5.9,2612017
+224,Cagayan Valley,Posters,Daily,3.7,2612017
+225,Cagayan Valley,Television,Never,21.9,2715910
+226,Cagayan Valley,Television,Less than weekly,30.6,2715910
+227,Cagayan Valley,Television,Weekly,12.4,2715910
+228,Cagayan Valley,Television,Daily,35.1,2715910
+229,Cagayan Valley,Radio,Never,53.4,2603432
+230,Cagayan Valley,Radio,Less than weekly,29.3,2603432
+231,Cagayan Valley,Radio,Weekly,6.6,2603432
+232,Cagayan Valley,Radio,Daily,10.7,2603432
+233,Cagayan Valley,"Movies, plays and similar shows",Never,43.1,2668631
+234,Cagayan Valley,"Movies, plays and similar shows",Less than weekly,36,2668631
+235,Cagayan Valley,"Movies, plays and similar shows",Weekly,11.5,2668631
+236,Cagayan Valley,"Movies, plays and similar shows",Daily,9.4,2668631
+237,Cagayan Valley,Video streaming,Never,37.2,2670716
+238,Cagayan Valley,Video streaming,Less than weekly,32.7,2670716
+239,Cagayan Valley,Video streaming,Weekly,11.4,2670716
+240,Cagayan Valley,Video streaming,Daily,18.7,2670716
+241,Cagayan Valley,Music streaming,Never,37.6,2684171
+242,Cagayan Valley,Music streaming,Less than weekly,33.1,2684171
+243,Cagayan Valley,Music streaming,Weekly,11.5,2684171
+244,Cagayan Valley,Music streaming,Daily,17.8,2684171
+245,Cagayan Valley,Internet: work/research,Never,54.3,2601457
+246,Cagayan Valley,Internet: work/research,Less than weekly,21.2,2601457
+247,Cagayan Valley,Internet: work/research,Weekly,9.8,2601457
+248,Cagayan Valley,Internet: work/research,Daily,14.6,2601457
+249,Cagayan Valley,Internet: social media,Never,22,2712976
+250,Cagayan Valley,Internet: social media,Less than weekly,15.2,2712976
+251,Cagayan Valley,Internet: social media,Weekly,8.8,2712976
+252,Cagayan Valley,Internet: social media,Daily,54,2712976
+253,Cagayan Valley,Internet: e-commerce,Never,63.7,2586334
+254,Cagayan Valley,Internet: e-commerce,Less than weekly,24.6,2586334
+255,Cagayan Valley,Internet: e-commerce,Weekly,6.9,2586334
+256,Cagayan Valley,Internet: e-commerce,Daily,4.7,2586334
+257,Cagayan Valley,Internet: government/financial services,Never,70.6,2570306
+258,Cagayan Valley,Internet: government/financial services,Less than weekly,19.9,2570306
+259,Cagayan Valley,Internet: government/financial services,Weekly,6,2570306
+260,Cagayan Valley,Internet: government/financial services,Daily,3.6,2570306
+261,Caraga,Printed newspaper,Never,79,1979479
+262,Caraga,Printed newspaper,Less than weekly,18,1979479
+263,Caraga,Printed newspaper,Weekly,1.7,1979479
+264,Caraga,Printed newspaper,Daily,1.4,1979479
+265,Caraga,Online/digital newspaper,Never,55.9,1990709
+266,Caraga,Online/digital newspaper,Less than weekly,31,1990709
+267,Caraga,Online/digital newspaper,Weekly,6.9,1990709
+268,Caraga,Online/digital newspaper,Daily,6.2,1990709
+269,Caraga,Printed magazine,Never,52.8,1996427
+270,Caraga,Printed magazine,Less than weekly,31.2,1996427
+271,Caraga,Printed magazine,Weekly,8,1996427
+272,Caraga,Printed magazine,Daily,8,1996427
+273,Caraga,Posters,Never,55.4,1996550
+274,Caraga,Posters,Less than weekly,34.9,1996550
+275,Caraga,Posters,Weekly,5.1,1996550
+276,Caraga,Posters,Daily,4.6,1996550
+277,Caraga,Television,Never,24,2037998
+278,Caraga,Television,Less than weekly,36.4,2037998
+279,Caraga,Television,Weekly,14.1,2037998
+280,Caraga,Television,Daily,25.5,2037998
+281,Caraga,Radio,Never,47.7,2010842
+282,Caraga,Radio,Less than weekly,34.2,2010842
+283,Caraga,Radio,Weekly,7.7,2010842
+284,Caraga,Radio,Daily,10.3,2010842
+285,Caraga,"Movies, plays and similar shows",Never,36.7,2016567
+286,Caraga,"Movies, plays and similar shows",Less than weekly,39.8,2016567
+287,Caraga,"Movies, plays and similar shows",Weekly,12.9,2016567
+288,Caraga,"Movies, plays and similar shows",Daily,10.7,2016567
+289,Caraga,Video streaming,Never,38.8,2019430
+290,Caraga,Video streaming,Less than weekly,32.6,2019430
+291,Caraga,Video streaming,Weekly,11.6,2019430
+292,Caraga,Video streaming,Daily,17,2019430
+293,Caraga,Music streaming,Never,43.2,2015736
+294,Caraga,Music streaming,Less than weekly,32,2015736
+295,Caraga,Music streaming,Weekly,10.5,2015736
+296,Caraga,Music streaming,Daily,14.3,2015736
+297,Caraga,Internet: work/research,Never,57.5,1983315
+298,Caraga,Internet: work/research,Less than weekly,20.5,1983315
+299,Caraga,Internet: work/research,Weekly,8.6,1983315
+300,Caraga,Internet: work/research,Daily,13.4,1983315
+301,Caraga,Internet: social media,Never,25.4,2018333
+302,Caraga,Internet: social media,Less than weekly,18.6,2018333
+303,Caraga,Internet: social media,Weekly,10.6,2018333
+304,Caraga,Internet: social media,Daily,45.4,2018333
+305,Caraga,Internet: e-commerce,Never,66.1,1983187
+306,Caraga,Internet: e-commerce,Less than weekly,25.7,1983187
+307,Caraga,Internet: e-commerce,Weekly,5,1983187
+308,Caraga,Internet: e-commerce,Daily,3.2,1983187
+309,Caraga,Internet: government/financial services,Never,75.5,1970700
+310,Caraga,Internet: government/financial services,Less than weekly,18.4,1970700
+311,Caraga,Internet: government/financial services,Weekly,4.2,1970700
+312,Caraga,Internet: government/financial services,Daily,1.8,1970700
+313,Central Luzon,Printed newspaper,Never,72.6,9644013
+314,Central Luzon,Printed newspaper,Less than weekly,23.8,9644013
+315,Central Luzon,Printed newspaper,Weekly,2.4,9644013
+316,Central Luzon,Printed newspaper,Daily,1.2,9644013
+317,Central Luzon,Online/digital newspaper,Never,45.9,9726509
+318,Central Luzon,Online/digital newspaper,Less than weekly,35.5,9726509
+319,Central Luzon,Online/digital newspaper,Weekly,9.2,9726509
+320,Central Luzon,Online/digital newspaper,Daily,9.4,9726509
+321,Central Luzon,Printed magazine,Never,52,9727494
+322,Central Luzon,Printed magazine,Less than weekly,32,9727494
+323,Central Luzon,Printed magazine,Weekly,8.5,9727494
+324,Central Luzon,Printed magazine,Daily,7.4,9727494
+325,Central Luzon,Posters,Never,49.5,9736980
+326,Central Luzon,Posters,Less than weekly,36.3,9736980
+327,Central Luzon,Posters,Weekly,8.5,9736980
+328,Central Luzon,Posters,Daily,5.7,9736980
+329,Central Luzon,Television,Never,13.8,9853497
+330,Central Luzon,Television,Less than weekly,29.1,9853497
+331,Central Luzon,Television,Weekly,14.3,9853497
+332,Central Luzon,Television,Daily,42.8,9853497
+333,Central Luzon,Radio,Never,50.6,9762180
+334,Central Luzon,Radio,Less than weekly,34,9762180
+335,Central Luzon,Radio,Weekly,8.7,9762180
+336,Central Luzon,Radio,Daily,6.7,9762180
+337,Central Luzon,"Movies, plays and similar shows",Never,46.8,9782210
+338,Central Luzon,"Movies, plays and similar shows",Less than weekly,36.6,9782210
+339,Central Luzon,"Movies, plays and similar shows",Weekly,10,9782210
+340,Central Luzon,"Movies, plays and similar shows",Daily,6.7,9782210
+341,Central Luzon,Video streaming,Never,32,9791619
+342,Central Luzon,Video streaming,Less than weekly,30.8,9791619
+343,Central Luzon,Video streaming,Weekly,14.4,9791619
+344,Central Luzon,Video streaming,Daily,22.9,9791619
+345,Central Luzon,Music streaming,Never,37.2,9826708
+346,Central Luzon,Music streaming,Less than weekly,30.5,9826708
+347,Central Luzon,Music streaming,Weekly,13.8,9826708
+348,Central Luzon,Music streaming,Daily,18.5,9826708
+349,Central Luzon,Internet: work/research,Never,51.7,9645971
+350,Central Luzon,Internet: work/research,Less than weekly,25.2,9645971
+351,Central Luzon,Internet: work/research,Weekly,9.9,9645971
+352,Central Luzon,Internet: work/research,Daily,13.2,9645971
+353,Central Luzon,Internet: social media,Never,15.7,9816512
+354,Central Luzon,Internet: social media,Less than weekly,14.5,9816512
+355,Central Luzon,Internet: social media,Weekly,9.9,9816512
+356,Central Luzon,Internet: social media,Daily,59.9,9816512
+357,Central Luzon,Internet: e-commerce,Never,51.3,9744777
+358,Central Luzon,Internet: e-commerce,Less than weekly,33,9744777
+359,Central Luzon,Internet: e-commerce,Weekly,10,9744777
+360,Central Luzon,Internet: e-commerce,Daily,5.7,9744777
+361,Central Luzon,Internet: government/financial services,Never,65.1,9644585
+362,Central Luzon,Internet: government/financial services,Less than weekly,25.8,9644585
+363,Central Luzon,Internet: government/financial services,Weekly,6.5,9644585
+364,Central Luzon,Internet: government/financial services,Daily,2.5,9644585
+365,Central Visayas,Printed newspaper,Never,51,4613764
+366,Central Visayas,Printed newspaper,Less than weekly,38.9,4613764
+367,Central Visayas,Printed newspaper,Weekly,6.5,4613764
+368,Central Visayas,Printed newspaper,Daily,3.6,4613764
+369,Central Visayas,Online/digital newspaper,Never,35.4,4571735
+370,Central Visayas,Online/digital newspaper,Less than weekly,37.9,4571735
+371,Central Visayas,Online/digital newspaper,Weekly,13.5,4571735
+372,Central Visayas,Online/digital newspaper,Daily,13.1,4571735
+373,Central Visayas,Printed magazine,Never,41.2,4551836
+374,Central Visayas,Printed magazine,Less than weekly,37.8,4551836
+375,Central Visayas,Printed magazine,Weekly,10.2,4551836
+376,Central Visayas,Printed magazine,Daily,10.7,4551836
+377,Central Visayas,Posters,Never,44.9,4546523
+378,Central Visayas,Posters,Less than weekly,41.1,4546523
+379,Central Visayas,Posters,Weekly,9.9,4546523
+380,Central Visayas,Posters,Daily,4,4546523
+381,Central Visayas,Television,Never,16.3,4742008
+382,Central Visayas,Television,Less than weekly,29.6,4742008
+383,Central Visayas,Television,Weekly,12.6,4742008
+384,Central Visayas,Television,Daily,41.6,4742008
+385,Central Visayas,Radio,Never,36.3,4664483
+386,Central Visayas,Radio,Less than weekly,38.1,4664483
+387,Central Visayas,Radio,Weekly,8.8,4664483
+388,Central Visayas,Radio,Daily,16.8,4664483
+389,Central Visayas,"Movies, plays and similar shows",Never,40,4625824
+390,Central Visayas,"Movies, plays and similar shows",Less than weekly,38.4,4625824
+391,Central Visayas,"Movies, plays and similar shows",Weekly,13,4625824
+392,Central Visayas,"Movies, plays and similar shows",Daily,8.7,4625824
+393,Central Visayas,Video streaming,Never,36.9,4599535
+394,Central Visayas,Video streaming,Less than weekly,30.6,4599535
+395,Central Visayas,Video streaming,Weekly,13.3,4599535
+396,Central Visayas,Video streaming,Daily,19.3,4599535
+397,Central Visayas,Music streaming,Never,38.7,4627925
+398,Central Visayas,Music streaming,Less than weekly,30.6,4627925
+399,Central Visayas,Music streaming,Weekly,12.8,4627925
+400,Central Visayas,Music streaming,Daily,17.8,4627925
+401,Central Visayas,Internet: work/research,Never,45.5,4523238
+402,Central Visayas,Internet: work/research,Less than weekly,28.3,4523238
+403,Central Visayas,Internet: work/research,Weekly,10.2,4523238
+404,Central Visayas,Internet: work/research,Daily,16,4523238
+405,Central Visayas,Internet: social media,Never,16.6,4671760
+406,Central Visayas,Internet: social media,Less than weekly,19.3,4671760
+407,Central Visayas,Internet: social media,Weekly,9.5,4671760
+408,Central Visayas,Internet: social media,Daily,54.5,4671760
+409,Central Visayas,Internet: e-commerce,Never,56.8,4474380
+410,Central Visayas,Internet: e-commerce,Less than weekly,30.8,4474380
+411,Central Visayas,Internet: e-commerce,Weekly,6.8,4474380
+412,Central Visayas,Internet: e-commerce,Daily,5.7,4474380
+413,Central Visayas,Internet: government/financial services,Never,62.4,4411988
+414,Central Visayas,Internet: government/financial services,Less than weekly,26.5,4411988
+415,Central Visayas,Internet: government/financial services,Weekly,6.9,4411988
+416,Central Visayas,Internet: government/financial services,Daily,4.3,4411988
+417,Davao Region,Printed newspaper,Never,66.6,3792971
+418,Davao Region,Printed newspaper,Less than weekly,26.8,3792971
+419,Davao Region,Printed newspaper,Weekly,4.7,3792971
+420,Davao Region,Printed newspaper,Daily,1.9,3792971
+421,Davao Region,Online/digital newspaper,Never,47.1,3878457
+422,Davao Region,Online/digital newspaper,Less than weekly,36.8,3878457
+423,Davao Region,Online/digital newspaper,Weekly,8.5,3878457
+424,Davao Region,Online/digital newspaper,Daily,7.6,3878457
+425,Davao Region,Printed magazine,Never,47.6,3882696
+426,Davao Region,Printed magazine,Less than weekly,36.2,3882696
+427,Davao Region,Printed magazine,Weekly,9.6,3882696
+428,Davao Region,Printed magazine,Daily,6.7,3882696
+429,Davao Region,Posters,Never,47.5,3862208
+430,Davao Region,Posters,Less than weekly,37.4,3862208
+431,Davao Region,Posters,Weekly,7.6,3862208
+432,Davao Region,Posters,Daily,7.5,3862208
+433,Davao Region,Television,Never,18.1,4028346
+434,Davao Region,Television,Less than weekly,36,4028346
+435,Davao Region,Television,Weekly,15.2,4028346
+436,Davao Region,Television,Daily,30.7,4028346
+437,Davao Region,Radio,Never,36.1,3944876
+438,Davao Region,Radio,Less than weekly,38.2,3944876
+439,Davao Region,Radio,Weekly,10.5,3944876
+440,Davao Region,Radio,Daily,15.1,3944876
+441,Davao Region,"Movies, plays and similar shows",Never,35.1,3941255
+442,Davao Region,"Movies, plays and similar shows",Less than weekly,41.8,3941255
+443,Davao Region,"Movies, plays and similar shows",Weekly,12.5,3941255
+444,Davao Region,"Movies, plays and similar shows",Daily,10.6,3941255
+445,Davao Region,Video streaming,Never,35.4,3912905
+446,Davao Region,Video streaming,Less than weekly,35.4,3912905
+447,Davao Region,Video streaming,Weekly,12.8,3912905
+448,Davao Region,Video streaming,Daily,16.3,3912905
+449,Davao Region,Music streaming,Never,37.7,3897668
+450,Davao Region,Music streaming,Less than weekly,36.4,3897668
+451,Davao Region,Music streaming,Weekly,12.1,3897668
+452,Davao Region,Music streaming,Daily,13.8,3897668
+453,Davao Region,Internet: work/research,Never,48.7,3893194
+454,Davao Region,Internet: work/research,Less than weekly,26.7,3893194
+455,Davao Region,Internet: work/research,Weekly,10,3893194
+456,Davao Region,Internet: work/research,Daily,14.6,3893194
+457,Davao Region,Internet: social media,Never,22.5,3974663
+458,Davao Region,Internet: social media,Less than weekly,21.2,3974663
+459,Davao Region,Internet: social media,Weekly,11.5,3974663
+460,Davao Region,Internet: social media,Daily,44.8,3974663
+461,Davao Region,Internet: e-commerce,Never,60.6,3807485
+462,Davao Region,Internet: e-commerce,Less than weekly,27,3807485
+463,Davao Region,Internet: e-commerce,Weekly,6.6,3807485
+464,Davao Region,Internet: e-commerce,Daily,5.7,3807485
+465,Davao Region,Internet: government/financial services,Never,66.2,3777484
+466,Davao Region,Internet: government/financial services,Less than weekly,24.1,3777484
+467,Davao Region,Internet: government/financial services,Weekly,5.5,3777484
+468,Davao Region,Internet: government/financial services,Daily,4.1,3777484
+469,Eastern Visayas,Printed newspaper,Never,80.5,3343668
+470,Eastern Visayas,Printed newspaper,Less than weekly,17.1,3343668
+471,Eastern Visayas,Printed newspaper,Weekly,1.7,3343668
+472,Eastern Visayas,Printed newspaper,Daily,0.7,3343668
+473,Eastern Visayas,Online/digital newspaper,Never,58.7,3405872
+474,Eastern Visayas,Online/digital newspaper,Less than weekly,29.2,3405872
+475,Eastern Visayas,Online/digital newspaper,Weekly,7.4,3405872
+476,Eastern Visayas,Online/digital newspaper,Daily,4.7,3405872
+477,Eastern Visayas,Printed magazine,Never,53.2,3455757
+478,Eastern Visayas,Printed magazine,Less than weekly,31.2,3455757
+479,Eastern Visayas,Printed magazine,Weekly,9.2,3455757
+480,Eastern Visayas,Printed magazine,Daily,6.5,3455757
+481,Eastern Visayas,Posters,Never,54.2,3453879
+482,Eastern Visayas,Posters,Less than weekly,37.7,3453879
+483,Eastern Visayas,Posters,Weekly,5.4,3453879
+484,Eastern Visayas,Posters,Daily,2.7,3453879
+485,Eastern Visayas,Television,Never,17.8,3529258
+486,Eastern Visayas,Television,Less than weekly,28.1,3529258
+487,Eastern Visayas,Television,Weekly,14.6,3529258
+488,Eastern Visayas,Television,Daily,39.6,3529258
+489,Eastern Visayas,Radio,Never,62.2,3429051
+490,Eastern Visayas,Radio,Less than weekly,26.3,3429051
+491,Eastern Visayas,Radio,Weekly,5.4,3429051
+492,Eastern Visayas,Radio,Daily,6.2,3429051
+493,Eastern Visayas,"Movies, plays and similar shows",Never,34.1,3500649
+494,Eastern Visayas,"Movies, plays and similar shows",Less than weekly,37.8,3500649
+495,Eastern Visayas,"Movies, plays and similar shows",Weekly,16.8,3500649
+496,Eastern Visayas,"Movies, plays and similar shows",Daily,11.4,3500649
+497,Eastern Visayas,Video streaming,Never,32.9,3473873
+498,Eastern Visayas,Video streaming,Less than weekly,31.3,3473873
+499,Eastern Visayas,Video streaming,Weekly,15.8,3473873
+500,Eastern Visayas,Video streaming,Daily,20.1,3473873
+501,Eastern Visayas,Music streaming,Never,38.2,3470206
+502,Eastern Visayas,Music streaming,Less than weekly,31.8,3470206
+503,Eastern Visayas,Music streaming,Weekly,14.4,3470206
+504,Eastern Visayas,Music streaming,Daily,15.7,3470206
+505,Eastern Visayas,Internet: work/research,Never,53.7,3413243
+506,Eastern Visayas,Internet: work/research,Less than weekly,20.3,3413243
+507,Eastern Visayas,Internet: work/research,Weekly,11.2,3413243
+508,Eastern Visayas,Internet: work/research,Daily,14.8,3413243
+509,Eastern Visayas,Internet: social media,Never,24.6,3493044
+510,Eastern Visayas,Internet: social media,Less than weekly,14.2,3493044
+511,Eastern Visayas,Internet: social media,Weekly,10.8,3493044
+512,Eastern Visayas,Internet: social media,Daily,50.3,3493044
+513,Eastern Visayas,Internet: e-commerce,Never,64.4,3412660
+514,Eastern Visayas,Internet: e-commerce,Less than weekly,22.3,3412660
+515,Eastern Visayas,Internet: e-commerce,Weekly,7.8,3412660
+516,Eastern Visayas,Internet: e-commerce,Daily,5.5,3412660
+517,Eastern Visayas,Internet: government/financial services,Never,73.4,3382377
+518,Eastern Visayas,Internet: government/financial services,Less than weekly,18,3382377
+519,Eastern Visayas,Internet: government/financial services,Weekly,6.3,3382377
+520,Eastern Visayas,Internet: government/financial services,Daily,2.3,3382377
+521,Ilocos Region,Printed newspaper,Never,72.4,3715014
+522,Ilocos Region,Printed newspaper,Less than weekly,22.7,3715014
+523,Ilocos Region,Printed newspaper,Weekly,3.2,3715014
+524,Ilocos Region,Printed newspaper,Daily,1.6,3715014
+525,Ilocos Region,Online/digital newspaper,Never,47,3775018
+526,Ilocos Region,Online/digital newspaper,Less than weekly,34.2,3775018
+527,Ilocos Region,Online/digital newspaper,Weekly,9.7,3775018
+528,Ilocos Region,Online/digital newspaper,Daily,9.1,3775018
+529,Ilocos Region,Printed magazine,Never,52,3791873
+530,Ilocos Region,Printed magazine,Less than weekly,32,3791873
+531,Ilocos Region,Printed magazine,Weekly,8.7,3791873
+532,Ilocos Region,Printed magazine,Daily,7.4,3791873
+533,Ilocos Region,Posters,Never,54.1,3763332
+534,Ilocos Region,Posters,Less than weekly,36,3763332
+535,Ilocos Region,Posters,Weekly,6.2,3763332
+536,Ilocos Region,Posters,Daily,3.7,3763332
+537,Ilocos Region,Television,Never,18.3,3903150
+538,Ilocos Region,Television,Less than weekly,32.9,3903150
+539,Ilocos Region,Television,Weekly,14.9,3903150
+540,Ilocos Region,Television,Daily,33.9,3903150
+541,Ilocos Region,Radio,Never,40.5,3815588
+542,Ilocos Region,Radio,Less than weekly,33.7,3815588
+543,Ilocos Region,Radio,Weekly,12.5,3815588
+544,Ilocos Region,Radio,Daily,13.4,3815588
+545,Ilocos Region,"Movies, plays and similar shows",Never,44.9,3843943
+546,Ilocos Region,"Movies, plays and similar shows",Less than weekly,35.2,3843943
+547,Ilocos Region,"Movies, plays and similar shows",Weekly,10.4,3843943
+548,Ilocos Region,"Movies, plays and similar shows",Daily,9.5,3843943
+549,Ilocos Region,Video streaming,Never,32.3,3860530
+550,Ilocos Region,Video streaming,Less than weekly,34.1,3860530
+551,Ilocos Region,Video streaming,Weekly,14.6,3860530
+552,Ilocos Region,Video streaming,Daily,19.1,3860530
+553,Ilocos Region,Music streaming,Never,34.7,3860613
+554,Ilocos Region,Music streaming,Less than weekly,33.3,3860613
+555,Ilocos Region,Music streaming,Weekly,14.3,3860613
+556,Ilocos Region,Music streaming,Daily,17.7,3860613
+557,Ilocos Region,Internet: work/research,Never,51.9,3788310
+558,Ilocos Region,Internet: work/research,Less than weekly,21.7,3788310
+559,Ilocos Region,Internet: work/research,Weekly,10.2,3788310
+560,Ilocos Region,Internet: work/research,Daily,16.2,3788310
+561,Ilocos Region,Internet: social media,Never,16.7,3900334
+562,Ilocos Region,Internet: social media,Less than weekly,15.9,3900334
+563,Ilocos Region,Internet: social media,Weekly,10.9,3900334
+564,Ilocos Region,Internet: social media,Daily,56.5,3900334
+565,Ilocos Region,Internet: e-commerce,Never,55.4,3777058
+566,Ilocos Region,Internet: e-commerce,Less than weekly,29.6,3777058
+567,Ilocos Region,Internet: e-commerce,Weekly,9.1,3777058
+568,Ilocos Region,Internet: e-commerce,Daily,5.9,3777058
+569,Ilocos Region,Internet: government/financial services,Never,65,3747521
+570,Ilocos Region,Internet: government/financial services,Less than weekly,24.1,3747521
+571,Ilocos Region,Internet: government/financial services,Weekly,6,3747521
+572,Ilocos Region,Internet: government/financial services,Daily,4.9,3747521
+573,MIMAROPA,Printed newspaper,Never,76.7,2166419
+574,MIMAROPA,Printed newspaper,Less than weekly,19.2,2166419
+575,MIMAROPA,Printed newspaper,Weekly,3.2,2166419
+576,MIMAROPA,Printed newspaper,Daily,1,2166419
+577,MIMAROPA,Online/digital newspaper,Never,53.3,2211150
+578,MIMAROPA,Online/digital newspaper,Less than weekly,29.9,2211150
+579,MIMAROPA,Online/digital newspaper,Weekly,10.1,2211150
+580,MIMAROPA,Online/digital newspaper,Daily,6.7,2211150
+581,MIMAROPA,Printed magazine,Never,54.2,2204287
+582,MIMAROPA,Printed magazine,Less than weekly,29.3,2204287
+583,MIMAROPA,Printed magazine,Weekly,9.9,2204287
+584,MIMAROPA,Printed magazine,Daily,6.6,2204287
+585,MIMAROPA,Posters,Never,57.4,2204079
+586,MIMAROPA,Posters,Less than weekly,33,2204079
+587,MIMAROPA,Posters,Weekly,6.9,2204079
+588,MIMAROPA,Posters,Daily,2.7,2204079
+589,MIMAROPA,Television,Never,24.7,2270924
+590,MIMAROPA,Television,Less than weekly,29.5,2270924
+591,MIMAROPA,Television,Weekly,16.7,2270924
+592,MIMAROPA,Television,Daily,29.1,2270924
+593,MIMAROPA,Radio,Never,60.9,2186303
+594,MIMAROPA,Radio,Less than weekly,26.6,2186303
+595,MIMAROPA,Radio,Weekly,7.5,2186303
+596,MIMAROPA,Radio,Daily,5,2186303
+597,MIMAROPA,"Movies, plays and similar shows",Never,49.4,2218598
+598,MIMAROPA,"Movies, plays and similar shows",Less than weekly,31.2,2218598
+599,MIMAROPA,"Movies, plays and similar shows",Weekly,12.3,2218598
+600,MIMAROPA,"Movies, plays and similar shows",Daily,7.1,2218598
+601,MIMAROPA,Video streaming,Never,37.1,2218844
+602,MIMAROPA,Video streaming,Less than weekly,31.3,2218844
+603,MIMAROPA,Video streaming,Weekly,15.8,2218844
+604,MIMAROPA,Video streaming,Daily,15.9,2218844
+605,MIMAROPA,Music streaming,Never,39.8,2245500
+606,MIMAROPA,Music streaming,Less than weekly,32.9,2245500
+607,MIMAROPA,Music streaming,Weekly,15.6,2245500
+608,MIMAROPA,Music streaming,Daily,11.7,2245500
+609,MIMAROPA,Internet: work/research,Never,50.9,2225341
+610,MIMAROPA,Internet: work/research,Less than weekly,22.8,2225341
+611,MIMAROPA,Internet: work/research,Weekly,12.6,2225341
+612,MIMAROPA,Internet: work/research,Daily,13.6,2225341
+613,MIMAROPA,Internet: social media,Never,25,2275688
+614,MIMAROPA,Internet: social media,Less than weekly,15.3,2275688
+615,MIMAROPA,Internet: social media,Weekly,13.7,2275688
+616,MIMAROPA,Internet: social media,Daily,46,2275688
+617,MIMAROPA,Internet: e-commerce,Never,59.2,2191700
+618,MIMAROPA,Internet: e-commerce,Less than weekly,24.8,2191700
+619,MIMAROPA,Internet: e-commerce,Weekly,10.2,2191700
+620,MIMAROPA,Internet: e-commerce,Daily,5.8,2191700
+621,MIMAROPA,Internet: government/financial services,Never,71.2,2187062
+622,MIMAROPA,Internet: government/financial services,Less than weekly,19.5,2187062
+623,MIMAROPA,Internet: government/financial services,Weekly,6.5,2187062
+624,MIMAROPA,Internet: government/financial services,Daily,2.8,2187062
+625,NCR,Printed newspaper,Never,60.5,10064353
+626,NCR,Printed newspaper,Less than weekly,31,10064353
+627,NCR,Printed newspaper,Weekly,4.7,10064353
+628,NCR,Printed newspaper,Daily,3.8,10064353
+629,NCR,Online/digital newspaper,Never,36.2,10323274
+630,NCR,Online/digital newspaper,Less than weekly,37.1,10323274
+631,NCR,Online/digital newspaper,Weekly,12.2,10323274
+632,NCR,Online/digital newspaper,Daily,14.6,10323274
+633,NCR,Printed magazine,Never,47.4,10238493
+634,NCR,Printed magazine,Less than weekly,36.8,10238493
+635,NCR,Printed magazine,Weekly,8.7,10238493
+636,NCR,Printed magazine,Daily,7.1,10238493
+637,NCR,Posters,Never,49,10234641
+638,NCR,Posters,Less than weekly,38.8,10234641
+639,NCR,Posters,Weekly,7.7,10234641
+640,NCR,Posters,Daily,4.5,10234641
+641,NCR,Television,Never,12,10811961
+642,NCR,Television,Less than weekly,26.5,10811961
+643,NCR,Television,Weekly,14,10811961
+644,NCR,Television,Daily,47.6,10811961
+645,NCR,Radio,Never,47.4,10329790
+646,NCR,Radio,Less than weekly,36.1,10329790
+647,NCR,Radio,Weekly,8.6,10329790
+648,NCR,Radio,Daily,7.9,10329790
+649,NCR,"Movies, plays and similar shows",Never,37.1,10480938
+650,NCR,"Movies, plays and similar shows",Less than weekly,42.6,10480938
+651,NCR,"Movies, plays and similar shows",Weekly,12.3,10480938
+652,NCR,"Movies, plays and similar shows",Daily,8,10480938
+653,NCR,Video streaming,Never,24.1,10563975
+654,NCR,Video streaming,Less than weekly,33.4,10563975
+655,NCR,Video streaming,Weekly,15.8,10563975
+656,NCR,Video streaming,Daily,26.7,10563975
+657,NCR,Music streaming,Never,26.5,10579749
+658,NCR,Music streaming,Less than weekly,33.5,10579749
+659,NCR,Music streaming,Weekly,15.7,10579749
+660,NCR,Music streaming,Daily,24.3,10579749
+661,NCR,Internet: work/research,Never,32.6,10540784
+662,NCR,Internet: work/research,Less than weekly,26.8,10540784
+663,NCR,Internet: work/research,Weekly,12.4,10540784
+664,NCR,Internet: work/research,Daily,28.2,10540784
+665,NCR,Internet: social media,Never,11.1,10758578
+666,NCR,Internet: social media,Less than weekly,17.3,10758578
+667,NCR,Internet: social media,Weekly,10.3,10758578
+668,NCR,Internet: social media,Daily,61.2,10758578
+669,NCR,Internet: e-commerce,Never,39.1,10457652
+670,NCR,Internet: e-commerce,Less than weekly,35.8,10457652
+671,NCR,Internet: e-commerce,Weekly,12.3,10457652
+672,NCR,Internet: e-commerce,Daily,12.8,10457652
+673,NCR,Internet: government/financial services,Never,45.5,10268230
+674,NCR,Internet: government/financial services,Less than weekly,35.2,10268230
+675,NCR,Internet: government/financial services,Weekly,10.3,10268230
+676,NCR,Internet: government/financial services,Daily,9,10268230
+677,NIR,Printed newspaper,Never,73.1,3205174
+678,NIR,Printed newspaper,Less than weekly,23.6,3205174
+679,NIR,Printed newspaper,Weekly,2.5,3205174
+680,NIR,Printed newspaper,Daily,0.7,3205174
+681,NIR,Online/digital newspaper,Never,59.4,3229683
+682,NIR,Online/digital newspaper,Less than weekly,27.7,3229683
+683,NIR,Online/digital newspaper,Weekly,8.7,3229683
+684,NIR,Online/digital newspaper,Daily,4.3,3229683
+685,NIR,Printed magazine,Never,55,3226693
+686,NIR,Printed magazine,Less than weekly,31.5,3226693
+687,NIR,Printed magazine,Weekly,7.3,3226693
+688,NIR,Printed magazine,Daily,6.1,3226693
+689,NIR,Posters,Never,53.9,3273661
+690,NIR,Posters,Less than weekly,37,3273661
+691,NIR,Posters,Weekly,6.5,3273661
+692,NIR,Posters,Daily,2.6,3273661
+693,NIR,Television,Never,21.3,3355528
+694,NIR,Television,Less than weekly,32.2,3355528
+695,NIR,Television,Weekly,13.1,3355528
+696,NIR,Television,Daily,33.4,3355528
+697,NIR,Radio,Never,45.4,3319650
+698,NIR,Radio,Less than weekly,36.5,3319650
+699,NIR,Radio,Weekly,7.9,3319650
+700,NIR,Radio,Daily,10.2,3319650
+701,NIR,"Movies, plays and similar shows",Never,45.8,3241358
+702,NIR,"Movies, plays and similar shows",Less than weekly,36.4,3241358
+703,NIR,"Movies, plays and similar shows",Weekly,10.9,3241358
+704,NIR,"Movies, plays and similar shows",Daily,6.9,3241358
+705,NIR,Video streaming,Never,40.5,3235624
+706,NIR,Video streaming,Less than weekly,31.5,3235624
+707,NIR,Video streaming,Weekly,12.5,3235624
+708,NIR,Video streaming,Daily,15.5,3235624
+709,NIR,Music streaming,Never,42.3,3245325
+710,NIR,Music streaming,Less than weekly,32.9,3245325
+711,NIR,Music streaming,Weekly,11.6,3245325
+712,NIR,Music streaming,Daily,13.2,3245325
+713,NIR,Internet: work/research,Never,54.6,3201059
+714,NIR,Internet: work/research,Less than weekly,24.4,3201059
+715,NIR,Internet: work/research,Weekly,9.7,3201059
+716,NIR,Internet: work/research,Daily,11.3,3201059
+717,NIR,Internet: social media,Never,27.4,3298843
+718,NIR,Internet: social media,Less than weekly,17.9,3298843
+719,NIR,Internet: social media,Weekly,9.4,3298843
+720,NIR,Internet: social media,Daily,45.3,3298843
+721,NIR,Internet: e-commerce,Never,65.7,3175955
+722,NIR,Internet: e-commerce,Less than weekly,24.2,3175955
+723,NIR,Internet: e-commerce,Weekly,6.4,3175955
+724,NIR,Internet: e-commerce,Daily,3.7,3175955
+725,NIR,Internet: government/financial services,Never,70.9,3147651
+726,NIR,Internet: government/financial services,Less than weekly,22,3147651
+727,NIR,Internet: government/financial services,Weekly,4.5,3147651
+728,NIR,Internet: government/financial services,Daily,2.5,3147651
+729,Northern Mindanao,Printed newspaper,Never,76.7,3687661
+730,Northern Mindanao,Printed newspaper,Less than weekly,21.3,3687661
+731,Northern Mindanao,Printed newspaper,Weekly,1.6,3687661
+732,Northern Mindanao,Printed newspaper,Daily,0.4,3687661
+733,Northern Mindanao,Online/digital newspaper,Never,58.3,3732811
+734,Northern Mindanao,Online/digital newspaper,Less than weekly,32,3732811
+735,Northern Mindanao,Online/digital newspaper,Weekly,6.3,3732811
+736,Northern Mindanao,Online/digital newspaper,Daily,3.4,3732811
+737,Northern Mindanao,Printed magazine,Never,48.7,3780390
+738,Northern Mindanao,Printed magazine,Less than weekly,37.1,3780390
+739,Northern Mindanao,Printed magazine,Weekly,6.7,3780390
+740,Northern Mindanao,Printed magazine,Daily,7.4,3780390
+741,Northern Mindanao,Posters,Never,49.9,3795541
+742,Northern Mindanao,Posters,Less than weekly,42.5,3795541
+743,Northern Mindanao,Posters,Weekly,5.1,3795541
+744,Northern Mindanao,Posters,Daily,2.4,3795541
+745,Northern Mindanao,Television,Never,21.7,3848847
+746,Northern Mindanao,Television,Less than weekly,33,3848847
+747,Northern Mindanao,Television,Weekly,16.6,3848847
+748,Northern Mindanao,Television,Daily,28.8,3848847
+749,Northern Mindanao,Radio,Never,42.7,3789841
+750,Northern Mindanao,Radio,Less than weekly,35,3789841
+751,Northern Mindanao,Radio,Weekly,10.5,3789841
+752,Northern Mindanao,Radio,Daily,11.8,3789841
+753,Northern Mindanao,"Movies, plays and similar shows",Never,42.2,3795821
+754,Northern Mindanao,"Movies, plays and similar shows",Less than weekly,42.6,3795821
+755,Northern Mindanao,"Movies, plays and similar shows",Weekly,10.9,3795821
+756,Northern Mindanao,"Movies, plays and similar shows",Daily,4.3,3795821
+757,Northern Mindanao,Video streaming,Never,42.5,3810064
+758,Northern Mindanao,Video streaming,Less than weekly,33.7,3810064
+759,Northern Mindanao,Video streaming,Weekly,11.7,3810064
+760,Northern Mindanao,Video streaming,Daily,12.1,3810064
+761,Northern Mindanao,Music streaming,Never,46.5,3814696
+762,Northern Mindanao,Music streaming,Less than weekly,33.1,3814696
+763,Northern Mindanao,Music streaming,Weekly,10.3,3814696
+764,Northern Mindanao,Music streaming,Daily,10,3814696
+765,Northern Mindanao,Internet: work/research,Never,59.6,3765915
+766,Northern Mindanao,Internet: work/research,Less than weekly,24.4,3765915
+767,Northern Mindanao,Internet: work/research,Weekly,8.3,3765915
+768,Northern Mindanao,Internet: work/research,Daily,7.7,3765915
+769,Northern Mindanao,Internet: social media,Never,26.4,3831178
+770,Northern Mindanao,Internet: social media,Less than weekly,17.9,3831178
+771,Northern Mindanao,Internet: social media,Weekly,13.2,3831178
+772,Northern Mindanao,Internet: social media,Daily,42.5,3831178
+773,Northern Mindanao,Internet: e-commerce,Never,62.9,3749576
+774,Northern Mindanao,Internet: e-commerce,Less than weekly,28.7,3749576
+775,Northern Mindanao,Internet: e-commerce,Weekly,6.1,3749576
+776,Northern Mindanao,Internet: e-commerce,Daily,2.3,3749576
+777,Northern Mindanao,Internet: government/financial services,Never,70.3,3742190
+778,Northern Mindanao,Internet: government/financial services,Less than weekly,24.3,3742190
+779,Northern Mindanao,Internet: government/financial services,Weekly,4,3742190
+780,Northern Mindanao,Internet: government/financial services,Daily,1.4,3742190
+781,SOCCSKSARGEN,Printed newspaper,Never,70.4,3069912
+782,SOCCSKSARGEN,Printed newspaper,Less than weekly,26.7,3069912
+783,SOCCSKSARGEN,Printed newspaper,Weekly,2.2,3069912
+784,SOCCSKSARGEN,Printed newspaper,Daily,0.8,3069912
+785,SOCCSKSARGEN,Online/digital newspaper,Never,50.1,3163185
+786,SOCCSKSARGEN,Online/digital newspaper,Less than weekly,35.1,3163185
+787,SOCCSKSARGEN,Online/digital newspaper,Weekly,8.8,3163185
+788,SOCCSKSARGEN,Online/digital newspaper,Daily,6,3163185
+789,SOCCSKSARGEN,Printed magazine,Never,51.1,3161508
+790,SOCCSKSARGEN,Printed magazine,Less than weekly,33.7,3161508
+791,SOCCSKSARGEN,Printed magazine,Weekly,8.7,3161508
+792,SOCCSKSARGEN,Printed magazine,Daily,6.6,3161508
+793,SOCCSKSARGEN,Posters,Never,53,3142250
+794,SOCCSKSARGEN,Posters,Less than weekly,36.8,3142250
+795,SOCCSKSARGEN,Posters,Weekly,6.1,3142250
+796,SOCCSKSARGEN,Posters,Daily,4.1,3142250
+797,SOCCSKSARGEN,Television,Never,20.1,3317791
+798,SOCCSKSARGEN,Television,Less than weekly,32.2,3317791
+799,SOCCSKSARGEN,Television,Weekly,15.1,3317791
+800,SOCCSKSARGEN,Television,Daily,32.5,3317791
+801,SOCCSKSARGEN,Radio,Never,34.6,3296728
+802,SOCCSKSARGEN,Radio,Less than weekly,35.7,3296728
+803,SOCCSKSARGEN,Radio,Weekly,12.3,3296728
+804,SOCCSKSARGEN,Radio,Daily,17.4,3296728
+805,SOCCSKSARGEN,"Movies, plays and similar shows",Never,38.9,3247905
+806,SOCCSKSARGEN,"Movies, plays and similar shows",Less than weekly,38.7,3247905
+807,SOCCSKSARGEN,"Movies, plays and similar shows",Weekly,12.3,3247905
+808,SOCCSKSARGEN,"Movies, plays and similar shows",Daily,10.1,3247905
+809,SOCCSKSARGEN,Video streaming,Never,41.5,3233180
+810,SOCCSKSARGEN,Video streaming,Less than weekly,31,3233180
+811,SOCCSKSARGEN,Video streaming,Weekly,11.6,3233180
+812,SOCCSKSARGEN,Video streaming,Daily,15.9,3233180
+813,SOCCSKSARGEN,Music streaming,Never,44,3239305
+814,SOCCSKSARGEN,Music streaming,Less than weekly,33.2,3239305
+815,SOCCSKSARGEN,Music streaming,Weekly,10.5,3239305
+816,SOCCSKSARGEN,Music streaming,Daily,12.3,3239305
+817,SOCCSKSARGEN,Internet: work/research,Never,53.4,3163661
+818,SOCCSKSARGEN,Internet: work/research,Less than weekly,23.7,3163661
+819,SOCCSKSARGEN,Internet: work/research,Weekly,9.9,3163661
+820,SOCCSKSARGEN,Internet: work/research,Daily,13,3163661
+821,SOCCSKSARGEN,Internet: social media,Never,28.7,3280375
+822,SOCCSKSARGEN,Internet: social media,Less than weekly,16.7,3280375
+823,SOCCSKSARGEN,Internet: social media,Weekly,10.7,3280375
+824,SOCCSKSARGEN,Internet: social media,Daily,43.9,3280375
+825,SOCCSKSARGEN,Internet: e-commerce,Never,65.4,3129002
+826,SOCCSKSARGEN,Internet: e-commerce,Less than weekly,23.5,3129002
+827,SOCCSKSARGEN,Internet: e-commerce,Weekly,6.4,3129002
+828,SOCCSKSARGEN,Internet: e-commerce,Daily,4.8,3129002
+829,SOCCSKSARGEN,Internet: government/financial services,Never,71,3112403
+830,SOCCSKSARGEN,Internet: government/financial services,Less than weekly,21.7,3112403
+831,SOCCSKSARGEN,Internet: government/financial services,Weekly,4.6,3112403
+832,SOCCSKSARGEN,Internet: government/financial services,Daily,2.8,3112403
+833,Western Visayas,Printed newspaper,Never,73.7,3444691
+834,Western Visayas,Printed newspaper,Less than weekly,21.5,3444691
+835,Western Visayas,Printed newspaper,Weekly,3.6,3444691
+836,Western Visayas,Printed newspaper,Daily,1.1,3444691
+837,Western Visayas,Online/digital newspaper,Never,48.6,3519516
+838,Western Visayas,Online/digital newspaper,Less than weekly,31.4,3519516
+839,Western Visayas,Online/digital newspaper,Weekly,10.9,3519516
+840,Western Visayas,Online/digital newspaper,Daily,9.1,3519516
+841,Western Visayas,Printed magazine,Never,49.1,3513417
+842,Western Visayas,Printed magazine,Less than weekly,33,3513417
+843,Western Visayas,Printed magazine,Weekly,10.7,3513417
+844,Western Visayas,Printed magazine,Daily,7.2,3513417
+845,Western Visayas,Posters,Never,51.2,3497196
+846,Western Visayas,Posters,Less than weekly,36.6,3497196
+847,Western Visayas,Posters,Weekly,8.4,3497196
+848,Western Visayas,Posters,Daily,3.8,3497196
+849,Western Visayas,Television,Never,24.1,3547581
+850,Western Visayas,Television,Less than weekly,27.7,3547581
+851,Western Visayas,Television,Weekly,15.9,3547581
+852,Western Visayas,Television,Daily,32.3,3547581
+853,Western Visayas,Radio,Never,46.2,3525325
+854,Western Visayas,Radio,Less than weekly,29.4,3525325
+855,Western Visayas,Radio,Weekly,9.4,3525325
+856,Western Visayas,Radio,Daily,15,3525325
+857,Western Visayas,"Movies, plays and similar shows",Never,41,3517776
+858,Western Visayas,"Movies, plays and similar shows",Less than weekly,32.1,3517776
+859,Western Visayas,"Movies, plays and similar shows",Weekly,14,3517776
+860,Western Visayas,"Movies, plays and similar shows",Daily,12.9,3517776
+861,Western Visayas,Video streaming,Never,37.4,3528752
+862,Western Visayas,Video streaming,Less than weekly,28.5,3528752
+863,Western Visayas,Video streaming,Weekly,15.2,3528752
+864,Western Visayas,Video streaming,Daily,19,3528752
+865,Western Visayas,Music streaming,Never,42,3519178
+866,Western Visayas,Music streaming,Less than weekly,29.5,3519178
+867,Western Visayas,Music streaming,Weekly,13.5,3519178
+868,Western Visayas,Music streaming,Daily,15,3519178
+869,Western Visayas,Internet: work/research,Never,52,3498205
+870,Western Visayas,Internet: work/research,Less than weekly,22.6,3498205
+871,Western Visayas,Internet: work/research,Weekly,10,3498205
+872,Western Visayas,Internet: work/research,Daily,15.4,3498205
+873,Western Visayas,Internet: social media,Never,23.3,3554734
+874,Western Visayas,Internet: social media,Less than weekly,15,3554734
+875,Western Visayas,Internet: social media,Weekly,10.2,3554734
+876,Western Visayas,Internet: social media,Daily,51.5,3554734
+877,Western Visayas,Internet: e-commerce,Never,62.6,3479965
+878,Western Visayas,Internet: e-commerce,Less than weekly,25.8,3479965
+879,Western Visayas,Internet: e-commerce,Weekly,6.5,3479965
+880,Western Visayas,Internet: e-commerce,Daily,5.1,3479965
+881,Western Visayas,Internet: government/financial services,Never,70.5,3456343
+882,Western Visayas,Internet: government/financial services,Less than weekly,21.2,3456343
+883,Western Visayas,Internet: government/financial services,Weekly,5.3,3456343
+884,Western Visayas,Internet: government/financial services,Daily,3,3456343
+885,Zamboanga Peninsula,Printed newspaper,Never,71.5,2541131
+886,Zamboanga Peninsula,Printed newspaper,Less than weekly,25.1,2541131
+887,Zamboanga Peninsula,Printed newspaper,Weekly,2.6,2541131
+888,Zamboanga Peninsula,Printed newspaper,Daily,0.8,2541131
+889,Zamboanga Peninsula,Online/digital newspaper,Never,60.8,2541685
+890,Zamboanga Peninsula,Online/digital newspaper,Less than weekly,28.9,2541685
+891,Zamboanga Peninsula,Online/digital newspaper,Weekly,7.1,2541685
+892,Zamboanga Peninsula,Online/digital newspaper,Daily,3.1,2541685
+893,Zamboanga Peninsula,Printed magazine,Never,50.6,2600133
+894,Zamboanga Peninsula,Printed magazine,Less than weekly,33.8,2600133
+895,Zamboanga Peninsula,Printed magazine,Weekly,9.3,2600133
+896,Zamboanga Peninsula,Printed magazine,Daily,6.3,2600133
+897,Zamboanga Peninsula,Posters,Never,54.5,2571251
+898,Zamboanga Peninsula,Posters,Less than weekly,36.6,2571251
+899,Zamboanga Peninsula,Posters,Weekly,6.6,2571251
+900,Zamboanga Peninsula,Posters,Daily,2.3,2571251
+901,Zamboanga Peninsula,Television,Never,24,2700404
+902,Zamboanga Peninsula,Television,Less than weekly,32.3,2700404
+903,Zamboanga Peninsula,Television,Weekly,14.9,2700404
+904,Zamboanga Peninsula,Television,Daily,28.8,2700404
+905,Zamboanga Peninsula,Radio,Never,42.5,2614082
+906,Zamboanga Peninsula,Radio,Less than weekly,33.1,2614082
+907,Zamboanga Peninsula,Radio,Weekly,10.4,2614082
+908,Zamboanga Peninsula,Radio,Daily,14,2614082
+909,Zamboanga Peninsula,"Movies, plays and similar shows",Never,44.5,2605177
+910,Zamboanga Peninsula,"Movies, plays and similar shows",Less than weekly,35.5,2605177
+911,Zamboanga Peninsula,"Movies, plays and similar shows",Weekly,12.8,2605177
+912,Zamboanga Peninsula,"Movies, plays and similar shows",Daily,7.3,2605177
+913,Zamboanga Peninsula,Video streaming,Never,42.6,2615075
+914,Zamboanga Peninsula,Video streaming,Less than weekly,32,2615075
+915,Zamboanga Peninsula,Video streaming,Weekly,12.3,2615075
+916,Zamboanga Peninsula,Video streaming,Daily,13.1,2615075
+917,Zamboanga Peninsula,Music streaming,Never,44.7,2624659
+918,Zamboanga Peninsula,Music streaming,Less than weekly,33.2,2624659
+919,Zamboanga Peninsula,Music streaming,Weekly,10.7,2624659
+920,Zamboanga Peninsula,Music streaming,Daily,11.4,2624659
+921,Zamboanga Peninsula,Internet: work/research,Never,56.1,2587058
+922,Zamboanga Peninsula,Internet: work/research,Less than weekly,23.1,2587058
+923,Zamboanga Peninsula,Internet: work/research,Weekly,9.4,2587058
+924,Zamboanga Peninsula,Internet: work/research,Daily,11.4,2587058
+925,Zamboanga Peninsula,Internet: social media,Never,32.2,2679105
+926,Zamboanga Peninsula,Internet: social media,Less than weekly,20.3,2679105
+927,Zamboanga Peninsula,Internet: social media,Weekly,10.7,2679105
+928,Zamboanga Peninsula,Internet: social media,Daily,36.8,2679105
+929,Zamboanga Peninsula,Internet: e-commerce,Never,70,2551553
+930,Zamboanga Peninsula,Internet: e-commerce,Less than weekly,23.4,2551553
+931,Zamboanga Peninsula,Internet: e-commerce,Weekly,4.6,2551553
+932,Zamboanga Peninsula,Internet: e-commerce,Daily,2,2551553
+933,Zamboanga Peninsula,Internet: government/financial services,Never,73.7,2545029
+934,Zamboanga Peninsula,Internet: government/financial services,Less than weekly,20.2,2545029
+935,Zamboanga Peninsula,Internet: government/financial services,Weekly,4.3,2545029
+936,Zamboanga Peninsula,Internet: government/financial services,Daily,1.8,2545029
