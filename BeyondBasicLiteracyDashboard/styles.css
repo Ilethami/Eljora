@@ -31,6 +31,19 @@ body {
   padding-top: 0.4rem;
 }
 
+/* Size every row and card to its content instead of stretching it.
+   Quarto sets the row sizes inline, so !important is needed. */
+.dashboard-page .bslib-grid {
+  grid-template-rows: none !important;
+  grid-auto-rows: auto !important;
+  align-items: start;
+}
+
+.dashboard-page .card {
+  height: auto;
+  min-height: 0;
+}
+
 .card {
   border: 1px solid #e5eaf1;
   border-radius: 14px;
@@ -91,33 +104,6 @@ body {
 .small-note {
   color: #8290a3;
   font-size: 0.75rem;
-}
-
-.sample-alert,
-.live-alert,
-.analysis-note {
-  padding: 0.85rem 1rem;
-  border-radius: 10px;
-  margin: 0.3rem 0;
-  font-size: 0.9rem;
-}
-
-.sample-alert {
-  color: #784d0b;
-  background: #fff5df;
-  border: 1px solid #f4dba6;
-}
-
-.live-alert {
-  color: #155b48;
-  background: #e8f6f0;
-  border: 1px solid #bce5d5;
-}
-
-.analysis-note {
-  color: #42536a;
-  background: #eef3f8;
-  border: 1px solid #dce5ef;
 }
 
 .correlation-card {
