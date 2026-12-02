@@ -1,0 +1,1 @@
+uiOutput("kpi_functional")
