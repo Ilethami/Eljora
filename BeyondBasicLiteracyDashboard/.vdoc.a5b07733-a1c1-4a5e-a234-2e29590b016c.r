@@ -1,1 +1,0 @@
-uiOutput("kpi_functional")
