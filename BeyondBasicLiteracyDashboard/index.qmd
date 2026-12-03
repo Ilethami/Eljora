@@ -416,16 +416,56 @@ It allows users to compare literacy rates, explore media consumption patterns, a
 Across Philippine regions, are higher levels of media exposure associated with higher basic or functional literacy rates?
 
 
-## Key findings and recommendations
+## Key findings 
 
 ```{r}
 uiOutput("findings_and_recommendations")
 ```
 
+## Insights and Recommendation
+**Analytical Insights**
+
+
+- Basic literacy rates are evidently higher than functional literacy rates across all Philippine regions, implying that while most Filipinos possess fundamental reading and writing skills, a gap remains in higher-order comprehension and application skills.
+
+- Some regions have a higher literacy rate than others, suggesting that some areas receive unequal access to educational opportunities and learning resources.
+
+- Economically advanced and urbanized areas exhibit higher literacy outcomes, while some regions remain at a lower literacy level.
+
+- Media exposure differs across regions, suggesting that access to information and digital platforms remains inconsistent throughout the country.
+
+- Social media demonstrates a strong positive relationship with literacy, indicating that regions with more social media exposure tend to have higher literacy rates as well.
+
+- Online/digital newspapers, government and financial service websites, posters, and e-commerce platforms also show a strong positive relationship with literacy.
+
+- Video streaming and music streaming show a moderate to strong positive relationship with literacy. However, the associations are weaker than those observed for information-focused media.
+
+- Movies, plays, similar shows, and radio display a weak negative association with literacy rates, demonstrating how literacy outcomes may not be closely linked to these media exposures at the regional level.
+
+- Digital media platforms, specifically social media and online newspapers, exhibit high user engagement with a strong positive association with literacy rates. Meanwhile, traditional media such as print newspapers and radio have lower usage and weaker relationships with literacy outcomes. Thus, highlighting the importance of digital information access across regions with higher literacy performance
+
+- Numerous media indicators remain statistically significant even after adjustment tests, showing that the strongest relationships are not due to chance.
+
+- The findings suggest that regions with higher engagement in digital and information-focused platforms tend to perform better in both basic and functional literacy.
+
+
+- The findings exhibit a relationship between media exposure and literacy. However, they do not prove that media exposure positively heightens literacy rates. Other factors to consider are education quality, income, and access to technology, which may influence the results.
+
+- Overall, the results suggest that accessibility and engagement with digital and information-based media environments are strongly associated with higher literacy performance across Philippine regions, implying that these media indicators are valuable considerations in improving literacy and education within the country. \
+
+
+**Recommendations to consider**
+
+
+- Develop functional literacy programs that strengthen reading comprehension, critical thinking, and the practical application of information, particularly in regions with a large gap between basic and functional literacy.
+  
+- Expand access to books, libraries, newspapers, and digital reading materials, especially in regions with lower reading-oriented media exposure and literacy outcomes.
+
+- Promote the educational use of digital media by encouraging online research, reading, and information gathering alongside responsible and productive internet use.
+
+- Regularly monitor regional literacy and media exposure indicators to identify areas needing educational support and guide future research and interventions.
+
 ## Data sources and methodology
-
-**Primary source:** Philippine Statistics Authority (PSA), Functional Literacy, Education and Mass Media Survey (FLEMMS) 2024 tables supplied and compiled by the group. Add the exact PSA publication title, source URL, access date, and table/page references used in your final submission.
-
 **Tables represented in this dashboard:**
 
 - Literacy Table 1: Basic literacy by region, sex, and age group.
@@ -441,6 +481,15 @@ uiOutput("findings_and_recommendations")
 
 **Data handling:** All rates in the CSV templates should be numeric percentages on a 0–100 scale (for example, enter `93.4`, not `0.934` or `93.4%`). Population fields should be numeric counts, and every converted CSV carries an `id` column and a `population` column written by data.r. Use consistent region names in the literacy and media CSV files so the tables can be joined correctly.
 
+**Primary source:** Philippine Statistics Authority (PSA), Functional Literacy, Education and Mass Media Survey (FLEMMS) 2024 tables supplied and compiled by the group. Add the exact PSA publication title, source URL, access date, and table/page references used in your final submission. 
+
+
+1. &nbsp;&nbsp;&nbsp;Functional Literacy, Education and Mass Media Survey (FLEMMS) 2024 \
+[https://psa.gov.ph/statistics/education-mass-media](https://psa.gov.ph/statistics/education-mass-media) 
+2. &nbsp;&nbsp;&nbsp;Literacy Statistics \
+[https://psa.gov.ph/content/every-10-filipinos-9-have-basic-literacy-while-7-have-functional-literacy-final-results](https://psa.gov.ph/content/every-10-filipinos-9-have-basic-literacy-while-7-have-functional-literacy-final-results) 
+3. &nbsp;&nbsp;&nbsp;Mass Media Exposure Statistics \
+[https://psa.gov.ph/content/over-68-million-filipinos-aged-10-64-years-used-internet-social-media-2024](https://psa.gov.ph/content/over-68-million-filipinos-aged-10-64-years-used-internet-social-media-2024) 
 ```{r}
 #| context: server
 
@@ -838,14 +887,7 @@ output$findings_and_recommendations <- renderUI({
         class = "findings-wrap",
         tags$h4("Descriptive findings for the selected regions"),
         tags$p(paste0(avg_label, " basic literacy: ", format_rate(basic_avg), ". ", avg_label, " functional literacy: ", format_rate(functional_avg), ". ", avg_label, " gap: ", if (is.finite(gap)) paste0(sprintf("%.1f", gap), " percentage points.") else "not available.")),
-        tags$p(correlation_text),
-        tags$h4("Recommendations to consider"),
-        tags$ul(
-            tags$li("Develop functional literacy programs that strengthen reading comprehension, critical thinking, and the practical application of information, particularly in regions with a large gap between basic and functional literacy."),
-            tags$li("Expand access to books, libraries, newspapers, and digital reading materials, especially in regions with lower reading-oriented media exposure and literacy outcomes."),
-            tags$li("Promote the educational use of digital media by encouraging online research, reading, and information gathering alongside responsible and productive internet use."),
-            tags$li("Regularly monitor regional literacy and media exposure indicators to identify areas needing educational support and guide future research and interventions.")
-        )
+        tags$p(correlation_text)
     )
 })
 ```
