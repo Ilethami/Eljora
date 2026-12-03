@@ -186,6 +186,28 @@ label_for <- function(col) {
     tools::toTitleCase(gsub("_", " ", col))
 }
 
+# ---- Minimal chart styling (data-ink): no frame, no minor grid, light guides ----
+theme_clean <- function(base_size = 12) {
+    ggplot2::theme_minimal(base_size = base_size) +
+        ggplot2::theme(
+            panel.grid = ggplot2::element_blank(),
+            panel.grid.major.x = ggplot2::element_line(color = "#E9EDF2", linewidth = 0.3),
+            axis.ticks = ggplot2::element_blank(),
+            axis.text = ggplot2::element_text(color = "#5B6573"),
+            axis.title = ggplot2::element_text(color = "#5B6573", size = base_size - 1),
+            legend.position = "top",
+            legend.title = ggplot2::element_blank(),
+            legend.text = ggplot2::element_text(color = "#5B6573")
+        )
+}
+
+# Hide the plotly toolbar; the hover text carries the exact values.
+quiet_plotly <- function(p) {
+    plotly::config(p, displayModeBar = FALSE)
+}
+
+media_palette <- c("#277DA1", "#43AA8B", "#E07A36")
+
 group_for <- function(col) {
     if (col %in% names(indicator_groups)) {
         return(unname(indicator_groups[[col]]))
@@ -294,7 +316,7 @@ p("The region selection affects every KPI, chart, correlation result and written
 
 <!-- HOME PAGE -->
 # Home
-## Overview indicators
+## Overview indicators (Literacy Table 4)
 
 ```{r}
 uiOutput("kpi_basic")
@@ -312,34 +334,54 @@ uiOutput("kpi_gap")
 uiOutput("kpi_regions")
 ```
 
-## Literacy across regions
+## Literacy across regions (Literacy Table 4)
 
 ### Column {width="70%"}
-
+::: {.card .split-card}
+::: {.split-row}
+::: {.split-main}
 ```{r}
 plotlyOutput("home_literacy_chart", height = "430px")
 ```
+:::
 
-## Media exposure across regions
+::: {.split-side}
+Compare basic and functional literacy across the selected regions. Use the region selector to focus on specific areas and identify differences between the two literacy measures.
+:::
+:::
+:::
+
+
+## Media exposure across regions (Media Tables 2a–2c)
 
 ### Column {width="70%"}
-
+::: {.card .split-card}
+::: {.split-row}
+::: {.split-main}
 ```{r}
 plotlyOutput("home_media_chart", height = "430px")
 ```
+:::
 
-## Correlation explorer
+::: {.split-side}
+Compare reading, audio/visual, and internet platform exposure across the selected regions. The chart reflects the regional media indicators available in the dataset.
+:::
+:::
+:::
 
-### Column {width="70%"}
 
+## Correlation explorer (Literacy Table 4 and Media Tables 2a–2c)
+
+::: {.card .split-card}
+::: {.split-row}
+::: {.split-main}
 ```{r}
-plotlyOutput("correlation_scatter", height = "560px")
+plotlyOutput("correlation_scatter", height = "600px")
 ```
 
-### Column {width="30%"}
+:::
 
-Basic and functional literacy rates (Literacy Table 4) are compared with each media exposure indicator (Media Tables 2a, 2b and 2c). All rates cover ages 10 to 64, each point is one region, and the regions selected in the sidebar are used (all matched regions by default). The Spearman rank correlation describes the strength and direction of a regional association; it does not establish cause and effect.
-
+::: {.split-side}
 ```{r}
 selectInput(
     inputId = "media_variable",
@@ -348,7 +390,11 @@ selectInput(
     selected = if ("internet_social_media" %in% media_cols) "internet_social_media" else media_cols[1],
     selectize = FALSE
 )
+```
 
+Basic and functional literacy rates (Literacy Table 4) are compared with each media exposure indicator (Media Tables 2a, 2b and 2c). All rates cover ages 10 to 64, each point is one region, and the regions selected in the sidebar are used (all matched regions by default). The Spearman rank correlation describes the strength and direction of a regional association; it does not establish cause and effect.
+
+```{r}
 selectInput(
     inputId = "literacy_variable",
     label = "Literacy outcome (Y-axis)",
@@ -356,49 +402,71 @@ selectInput(
     selected = if ("basic_literacy_rate" %in% literacy_cols) "basic_literacy_rate" else literacy_cols[1],
     selectize = FALSE
 )
-
-uiOutput("correlation_summary")
 ```
 
-## Correlation matrix
 
-### Column {width="70%"}
 
+```{r}
+uiOutput("correlation_summary")
+```
+:::
+:::
+:::
+
+## Correlation matrix (Literacy Table 4 and Media Tables 2a–2c)
+
+::: {.card .split-card}
+::: {.split-row}
+::: {.split-main}
 ```{r}
 plotlyOutput("correlation_heatmap", height = "560px")
 ```
+:::
 
-### Column {width="30%"}
-
+::: {.split-side}
 Spearman rho is shown for every media indicator against basic and functional literacy. Blue cells represent positive associations, while red cells represent negative associations.
+:::
+:::
+:::
 
-## Correlation table
+## Correlation table (Literacy Table 4 and Media Tables 2a–2c)
 
-### Column {width="70%"}
-
+::: {.card .split-card}
+::: {.split-row}
+::: {.split-main .table-wide}
 ```{r}
 tableOutput("correlation_table")
 ```
+:::
 
-### Column {width="30%"}
-
+::: {.split-side}
 Unadjusted p-values come from the Spearman rank correlation test. Because many indicators are tested together, Holm-adjusted p-values are shown alongside them.
+:::
+:::
+:::
 
 ## Frequency of exposure to media platforms (Media Table 3)
 
-### Column {width="68%"}
-
+::: {.card .split-card}
+::: {.split-row}
+::: {.split-main}
 ```{r}
-plotlyOutput("media_frequency_chart", height = "420px")
+plotlyOutput("media_frequency_chart", height = "460px")
 ```
+:::
 
-
+::: {.split-side}
+Each bar shows how often people use a platform, as a share of everyone who answered for that platform. Values combine the selected regions and are weighted by the number of people who answered each item.
+:::
+:::
+:::
 
 <!-- ABOUT PAGE -->
 # About
 
 ## Why this dashboard was created
 
+::: {.about-text}
 **The problem is:**
 
 Although the Philippines has a high basic literacy rate, its functional literacy rate is considerably lower. Regional differences in literacy outcomes and media exposure make it difficult to identify literacy gaps and understand how media exposure is associated with literacy using statistical tables alone.
@@ -414,17 +482,22 @@ It allows users to compare literacy rates, explore media consumption patterns, a
 **The central question is:**
 
 Across Philippine regions, are higher levels of media exposure associated with higher basic or functional literacy rates?
+:::
 
+## Key findings
 
-## Key findings 
-
+::: {.about-text}
 ```{r}
 uiOutput("findings_and_recommendations")
 ```
+:::
 
 ## Insights and Recommendation
-**Analytical Insights**
 
+### Column {width="62%"}
+
+::: {.about-text}
+**Analytical Insights**
 
 - Basic literacy rates are evidently higher than functional literacy rates across all Philippine regions, implying that while most Filipinos possess fundamental reading and writing skills, a gap remains in higher-order comprehension and application skills.
 
@@ -448,24 +521,30 @@ uiOutput("findings_and_recommendations")
 
 - The findings suggest that regions with higher engagement in digital and information-focused platforms tend to perform better in both basic and functional literacy.
 
-
 - The findings exhibit a relationship between media exposure and literacy. However, they do not prove that media exposure positively heightens literacy rates. Other factors to consider are education quality, income, and access to technology, which may influence the results.
 
-- Overall, the results suggest that accessibility and engagement with digital and information-based media environments are strongly associated with higher literacy performance across Philippine regions, implying that these media indicators are valuable considerations in improving literacy and education within the country. \
+- Overall, the results suggest that accessibility and engagement with digital and information-based media environments are strongly associated with higher literacy performance across Philippine regions, implying that these media indicators are valuable considerations in improving literacy and education within the country.
+:::
 
+### Column {width="38%"}
 
+::: {.about-text}
 **Recommendations to consider**
 
-
 - Develop functional literacy programs that strengthen reading comprehension, critical thinking, and the practical application of information, particularly in regions with a large gap between basic and functional literacy.
-  
+
 - Expand access to books, libraries, newspapers, and digital reading materials, especially in regions with lower reading-oriented media exposure and literacy outcomes.
 
 - Promote the educational use of digital media by encouraging online research, reading, and information gathering alongside responsible and productive internet use.
 
 - Regularly monitor regional literacy and media exposure indicators to identify areas needing educational support and guide future research and interventions.
+:::
 
 ## Data sources and methodology
+
+### Column {width="50%"}
+
+::: {.about-text}
 **Tables represented in this dashboard:**
 
 - Literacy Table 1: Basic literacy by region, sex, and age group.
@@ -475,21 +554,26 @@ uiOutput("findings_and_recommendations")
 - Media Tables 2a–2c: Regional reading, audio/visual, and internet exposure.
 - Media Table 3: Frequency of exposure to media platforms in 2024.
 
+**Primary source:** Philippine Statistics Authority (PSA), Functional Literacy, Education and Mass Media Survey (FLEMMS) 2024 tables supplied and compiled by the group. Add the exact PSA publication title, source URL, access date, and table/page references used in your final submission.
+
+1. &nbsp;&nbsp;&nbsp;Functional Literacy, Education and Mass Media Survey (FLEMMS) 2024 \
+[https://psa.gov.ph/statistics/education-mass-media](https://psa.gov.ph/statistics/education-mass-media)
+2. &nbsp;&nbsp;&nbsp;Literacy Statistics \
+[https://psa.gov.ph/content/every-10-filipinos-9-have-basic-literacy-while-7-have-functional-literacy-final-results](https://psa.gov.ph/content/every-10-filipinos-9-have-basic-literacy-while-7-have-functional-literacy-final-results)
+3. &nbsp;&nbsp;&nbsp;Mass Media Exposure Statistics \
+[https://psa.gov.ph/content/over-68-million-filipinos-aged-10-64-years-used-internet-social-media-2024](https://psa.gov.ph/content/over-68-million-filipinos-aged-10-64-years-used-internet-social-media-2024)
+:::
+
+### Column {width="50%"}
+
+::: {.about-text}
 **Methods:** Descriptive statistics, regional comparisons, percentage-point gaps, and Spearman rank correlation. The correlation analysis pairs the basic and functional literacy rates of Literacy Table 4 with each media exposure indicator of Media Tables 2a, 2b and 2c. All rates cover ages 10 to 64, and the regions selected in the sidebar are used (all matched regions by default; the number of observations is shown with each result). Because many indicators are tested together, Holm-adjusted p-values are reported next to the unadjusted ones. When regions are combined, rates are weighted by the population aged 10 to 64 stored in the CSV files.
 
 **Interpretation caution:** Regional correlation is an ecological, region-level analysis. It cannot establish that media exposure causes literacy to increase. Differences may also be associated with education, income, infrastructure, language, age composition, and other factors. A small number of regional observations also limits statistical power.
 
 **Data handling:** All rates in the CSV templates should be numeric percentages on a 0–100 scale (for example, enter `93.4`, not `0.934` or `93.4%`). Population fields should be numeric counts, and every converted CSV carries an `id` column and a `population` column written by data.r. Use consistent region names in the literacy and media CSV files so the tables can be joined correctly.
+:::
 
-**Primary source:** Philippine Statistics Authority (PSA), Functional Literacy, Education and Mass Media Survey (FLEMMS) 2024 tables supplied and compiled by the group. Add the exact PSA publication title, source URL, access date, and table/page references used in your final submission. 
-
-
-1. &nbsp;&nbsp;&nbsp;Functional Literacy, Education and Mass Media Survey (FLEMMS) 2024 \
-[https://psa.gov.ph/statistics/education-mass-media](https://psa.gov.ph/statistics/education-mass-media) 
-2. &nbsp;&nbsp;&nbsp;Literacy Statistics \
-[https://psa.gov.ph/content/every-10-filipinos-9-have-basic-literacy-while-7-have-functional-literacy-final-results](https://psa.gov.ph/content/every-10-filipinos-9-have-basic-literacy-while-7-have-functional-literacy-final-results) 
-3. &nbsp;&nbsp;&nbsp;Mass Media Exposure Statistics \
-[https://psa.gov.ph/content/over-68-million-filipinos-aged-10-64-years-used-internet-social-media-2024](https://psa.gov.ph/content/over-68-million-filipinos-aged-10-64-years-used-internet-social-media-2024) 
 ```{r}
 #| context: server
 
@@ -644,10 +728,9 @@ output$home_literacy_chart <- renderPlotly({
         ggplot2::scale_fill_manual(values = c("Basic literacy" = "#277DA1", "Functional literacy" = "#43AA8B")) +
         ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20), expand = c(0, 0)) +
         ggplot2::labs(x = NULL, y = "Rate (%)", fill = NULL) +
-        ggplot2::theme_minimal(base_size = 12) +
-        ggplot2::theme(legend.position = "top", panel.grid.minor = ggplot2::element_blank())
+        theme_clean()
 
-    plotly::ggplotly(p, tooltip = "text")
+    quiet_plotly(plotly::ggplotly(p, tooltip = "text"))
 })
 
 # Home: media exposure comparison.
@@ -681,12 +764,12 @@ output$home_media_chart <- renderPlotly({
     ) +
         ggplot2::geom_col(position = "dodge", width = 0.72) +
         ggplot2::coord_flip() +
+        ggplot2::scale_fill_manual(values = unname(media_palette)) +
         ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20), expand = c(0, 0)) +
         ggplot2::labs(x = NULL, y = "Exposure rate (%)", fill = NULL) +
-        ggplot2::theme_minimal(base_size = 12) +
-        ggplot2::theme(legend.position = "top", panel.grid.minor = ggplot2::element_blank())
+        theme_clean()
 
-    plotly::ggplotly(p, tooltip = "text")
+    quiet_plotly(plotly::ggplotly(p, tooltip = "text"))
 })
 
 # Scatter plot and correlation summary use the selected regions.
@@ -725,21 +808,24 @@ output$correlation_scatter <- renderPlotly({
             data = d, x = ~x, y = ~y,
             type = "scatter", mode = "markers+text",
             text = ~region, textposition = "top center",
-            textfont = list(size = 10, color = "#42536a"),
+            textfont = list(size = 10, color = "#8A94A3"),
             hovertext = ~hover, hoverinfo = "text",
-            marker = list(size = 9, color = "#277DA1", opacity = 0.9),
+            marker = list(size = 8, color = "#277DA1", opacity = 0.85),
             showlegend = FALSE
         ) |>
         plotly::add_lines(
             data = fit_line, x = ~x, y = ~y,
-            line = list(color = "#E07A36", width = 2),
+            line = list(color = "#E07A36", width = 1.5, dash = "dot"),
             hoverinfo = "skip", showlegend = FALSE
         ) |>
         plotly::layout(
-            xaxis = list(title = paste0(x_label, " (%)"), zeroline = FALSE),
-            yaxis = list(title = paste0(y_label, " (%)"), zeroline = FALSE),
-            margin = list(t = 20)
-        )
+            xaxis = list(title = paste0(x_label, " (%)"), zeroline = FALSE, showgrid = FALSE,
+                         showline = FALSE, ticks = "", titlefont = list(size = 12, color = "#5B6573")),
+            yaxis = list(title = paste0(y_label, " (%)"), zeroline = FALSE, gridcolor = "#E9EDF2",
+                         showline = FALSE, ticks = "", titlefont = list(size = 12, color = "#5B6573")),
+            margin = list(t = 10)
+        ) |>
+        plotly::config(displayModeBar = FALSE)
 })
 
 output$correlation_summary <- renderUI({
@@ -793,13 +879,15 @@ output$correlation_heatmap <- renderPlotly({
         colorscale = list(c(0, "#D96C5F"), c(0.5, "#FFFFFF"), c(1, "#277DA1")),
         texttemplate = "%{z:.2f}",
         hovertemplate = "%{y}<br>%{x}<br>rho = %{z:.3f}<extra></extra>",
-        colorbar = list(title = "rho")
+        xgap = 2, ygap = 2,
+        colorbar = list(title = "", thickness = 10, len = 0.6, outlinewidth = 0)
     ) |>
         plotly::layout(
-            xaxis = list(title = ""),
-            yaxis = list(title = "", autorange = "reversed"),
+            xaxis = list(title = "", ticks = "", showgrid = FALSE),
+            yaxis = list(title = "", autorange = "reversed", ticks = "", showgrid = FALSE),
             margin = list(l = 10)
-        )
+        ) |>
+        plotly::config(displayModeBar = FALSE)
 })
 
 output$correlation_table <- renderTable(
@@ -855,12 +943,14 @@ output$media_frequency_chart <- renderPlotly({
         x = platform, y = exposure_rate, fill = frequency,
         text = paste0(platform, "<br>", frequency, ": ", sprintf("%.1f%%", exposure_rate), tip)
     )) +
-        ggplot2::geom_col(position = "fill") +
-        ggplot2::scale_y_continuous(labels = scales::label_percent()) +
-        ggplot2::labs(x = NULL, y = "Share within platform", fill = "Frequency") +
-        ggplot2::theme_minimal(base_size = 12) +
-        ggplot2::theme(legend.position = "top", axis.text.x = ggplot2::element_text(angle = 25, hjust = 1))
-    plotly::ggplotly(p, tooltip = "text")
+        ggplot2::geom_col(position = "fill", width = 0.7) +
+        ggplot2::coord_flip() +
+        ggplot2::scale_x_discrete(limits = rev(levels(plot_data$platform))) +
+        ggplot2::scale_y_continuous(labels = scales::label_percent(), expand = c(0, 0)) +
+        ggplot2::scale_fill_viridis_d(option = "mako", begin = 0.25, end = 0.92, direction = -1) +
+        ggplot2::labs(x = NULL, y = "Share within platform", fill = NULL) +
+        theme_clean()
+    quiet_plotly(plotly::ggplotly(p, tooltip = "text"))
 })
 
 # Auto-generated summary to help the group interpret its selected results.

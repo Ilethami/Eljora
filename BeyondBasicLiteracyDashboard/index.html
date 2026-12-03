@@ -120,10 +120,19 @@ grid-auto-rows: minmax(0, 1fr);">
 <div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 70fr);
 grid-auto-rows: minmax(0, 1fr);">
 <div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, 1fr); grid-auto-columns: minmax(0, 1fr);">
-<div class="card cell html-fill-item html-fill-container bslib-card" data-bslib-card-init="" data-require-bs-caller="card()">
+<div class="card split-card html-fill-item html-fill-container bslib-card" data-bslib-card-init="" data-require-bs-caller="card()">
 <div class="card-body html-fill-item html-fill-container">
+<div class="split-row html-fill-item html-fill-container">
+<div class="split-main html-fill-item html-fill-container">
+<div class="cell html-fill-item html-fill-container">
 <div class="cell-output-display html-fill-item html-fill-container">
 <div class="plotly html-widget html-widget-output shiny-report-size shiny-report-theme html-fill-item html-fill-container" id="home_literacy_chart" style="width:100%;height:430px;"></div>
+</div>
+</div>
+</div>
+<div class="split-side html-fill-item html-fill-container">
+<p>Compare basic and functional literacy across the selected regions. Use the region selector to focus on specific areas and identify differences between the two literacy measures.</p>
+</div>
 </div>
 </div>
 <script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
@@ -132,33 +141,38 @@ grid-auto-rows: minmax(0, 1fr);">
 <div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 70fr);
 grid-auto-rows: minmax(0, 1fr);">
 <div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, 1fr); grid-auto-columns: minmax(0, 1fr);">
-<div class="card cell html-fill-item html-fill-container bslib-card" data-bslib-card-init="" data-require-bs-caller="card()">
+<div class="card split-card html-fill-item html-fill-container bslib-card" data-bslib-card-init="" data-require-bs-caller="card()">
 <div class="card-body html-fill-item html-fill-container">
+<div class="split-row html-fill-item html-fill-container">
+<div class="split-main html-fill-item html-fill-container">
+<div class="cell html-fill-item html-fill-container">
 <div class="cell-output-display html-fill-item html-fill-container">
 <div class="plotly html-widget html-widget-output shiny-report-size shiny-report-theme html-fill-item html-fill-container" id="home_media_chart" style="width:100%;height:430px;"></div>
 </div>
 </div>
+</div>
+<div class="split-side html-fill-item html-fill-container">
+<p>Compare reading, audio/visual, and internet platform exposure across the selected regions. The chart reflects the regional media indicators available in the dataset.</p>
+</div>
+</div>
+</div>
 <script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
 </div>
 </div>
-<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 70fr) minmax(3em, 30fr);
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr);
 grid-auto-rows: minmax(0, 1fr);">
-<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, 1fr); grid-auto-columns: minmax(0, 1fr);">
-<div class="card cell html-fill-item html-fill-container bslib-card" data-bslib-card-init="" data-require-bs-caller="card()">
+<div class="card split-card html-fill-item html-fill-container bslib-card" data-bslib-card-init="" data-require-bs-caller="card()">
 <div class="card-body html-fill-item html-fill-container">
+<div class="split-row html-fill-item html-fill-container">
+<div class="split-main html-fill-item html-fill-container">
+<div class="cell html-fill-item html-fill-container">
 <div class="cell-output-display html-fill-item html-fill-container">
-<div class="plotly html-widget html-widget-output shiny-report-size shiny-report-theme html-fill-item html-fill-container" id="correlation_scatter" style="width:100%;height:560px;"></div>
+<div class="plotly html-widget html-widget-output shiny-report-size shiny-report-theme html-fill-item html-fill-container" id="correlation_scatter" style="width:100%;height:600px;"></div>
 </div>
 </div>
-<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
-</div><div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, max-content) minmax(3em, 1fr); grid-auto-columns: minmax(0, 1fr);">
-<div class="card html-fill-item html-fill-container bslib-card" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()">
-<div class="card-body html-fill-item html-fill-container">
-<p>Basic and functional literacy rates (Literacy Table 4) are compared with each media exposure indicator (Media Tables 2a, 2b and 2c). All rates cover ages 10 to 64, each point is one region, and the regions selected in the sidebar are used (all matched regions by default). The Spearman rank correlation describes the strength and direction of a regional association; it does not establish cause and effect.</p>
 </div>
-<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
-<div class="card cell html-fill-item html-fill-container bslib-card" data-bslib-card-init="" data-require-bs-caller="card()">
-<div class="card-body html-fill-item html-fill-container">
+<div class="split-side html-fill-item html-fill-container">
+<div class="cell html-fill-item html-fill-container">
 <div class="cell-output-display html-fill-item html-fill-container no-overflow-x">
 <div class="form-group shiny-input-container html-fill-item html-fill-container">
 <label class="control-label" id="media_variable-label" for="media_variable">Media exposure (X-axis)</label>
@@ -179,6 +193,9 @@ grid-auto-rows: minmax(0, 1fr);">
 </div>
 </div>
 </div>
+</div>
+<p>Basic and functional literacy rates (Literacy Table 4) are compared with each media exposure indicator (Media Tables 2a, 2b and 2c). All rates cover ages 10 to 64, each point is one region, and the regions selected in the sidebar are used (all matched regions by default). The Spearman rank correlation describes the strength and direction of a regional association; it does not establish cause and effect.</p>
+<div class="cell html-fill-item html-fill-container">
 <div class="cell-output-display html-fill-item html-fill-container no-overflow-x">
 <div class="form-group shiny-input-container html-fill-item html-fill-container">
 <label class="control-label" id="literacy_variable-label" for="literacy_variable">Literacy outcome (Y-axis)</label>
@@ -188,69 +205,82 @@ grid-auto-rows: minmax(0, 1fr);">
 </div>
 </div>
 </div>
+</div>
+<div class="cell html-fill-item html-fill-container">
 <div class="cell-output-display html-fill-item html-fill-container no-overflow-x">
 <div id="correlation_summary" class="shiny-html-output html-fill-item html-fill-container"></div>
 </div>
 </div>
+</div>
+</div>
+</div>
 <script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
 </div>
-</div>
-<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 70fr) minmax(3em, 30fr);
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr);
 grid-auto-rows: minmax(0, 1fr);">
-<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, 1fr); grid-auto-columns: minmax(0, 1fr);">
-<div class="card cell html-fill-item html-fill-container bslib-card" data-bslib-card-init="" data-require-bs-caller="card()">
+<div class="card split-card html-fill-item html-fill-container bslib-card" data-bslib-card-init="" data-require-bs-caller="card()">
 <div class="card-body html-fill-item html-fill-container">
+<div class="split-row html-fill-item html-fill-container">
+<div class="split-main html-fill-item html-fill-container">
+<div class="cell html-fill-item html-fill-container">
 <div class="cell-output-display html-fill-item html-fill-container">
 <div class="plotly html-widget html-widget-output shiny-report-size shiny-report-theme html-fill-item html-fill-container" id="correlation_heatmap" style="width:100%;height:560px;"></div>
 </div>
 </div>
-<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
-</div><div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, max-content); grid-auto-columns: minmax(0, 1fr);">
-<div class="card html-fill-item html-fill-container bslib-card" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()">
-<div class="card-body html-fill-item html-fill-container">
+</div>
+<div class="split-side html-fill-item html-fill-container">
 <p>Spearman rho is shown for every media indicator against basic and functional literacy. Blue cells represent positive associations, while red cells represent negative associations.</p>
 </div>
+</div>
+</div>
 <script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
 </div>
-</div>
-<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 70fr) minmax(3em, 30fr);
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr);
 grid-auto-rows: minmax(0, 1fr);">
-<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, 1fr); grid-auto-columns: minmax(0, 1fr);">
-<div class="card cell html-fill-item html-fill-container bslib-card" data-bslib-card-init="" data-require-bs-caller="card()">
+<div class="card split-card html-fill-item html-fill-container bslib-card" data-bslib-card-init="" data-require-bs-caller="card()">
 <div class="card-body html-fill-item html-fill-container">
+<div class="split-row html-fill-item html-fill-container">
+<div class="split-main table-wide html-fill-item html-fill-container">
+<div class="cell html-fill-item html-fill-container">
 <div class="cell-output-display html-fill-item html-fill-container no-overflow-x">
 <div id="correlation_table" class="shiny-html-output shiny-table-output html-fill-item html-fill-container"></div>
 </div>
 </div>
-<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
-</div><div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, max-content); grid-auto-columns: minmax(0, 1fr);">
-<div class="card html-fill-item html-fill-container bslib-card" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()">
-<div class="card-body html-fill-item html-fill-container">
+</div>
+<div class="split-side html-fill-item html-fill-container">
 <p>Unadjusted p-values come from the Spearman rank correlation test. Because many indicators are tested together, Holm-adjusted p-values are shown alongside them.</p>
 </div>
+</div>
+</div>
 <script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
 </div>
-</div>
-<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 68fr);
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr);
 grid-auto-rows: minmax(0, 1fr);">
-<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, 1fr); grid-auto-columns: minmax(0, 1fr);">
-<div class="card cell html-fill-item html-fill-container bslib-card" data-bslib-card-init="" data-require-bs-caller="card()">
+<div class="card split-card html-fill-item html-fill-container bslib-card" data-bslib-card-init="" data-require-bs-caller="card()">
 <div class="card-body html-fill-item html-fill-container">
+<div class="split-row html-fill-item html-fill-container">
+<div class="split-main html-fill-item html-fill-container">
+<div class="cell html-fill-item html-fill-container">
 <div class="cell-output-display html-fill-item html-fill-container">
-<div class="plotly html-widget html-widget-output shiny-report-size shiny-report-theme html-fill-item html-fill-container" id="media_frequency_chart" style="width:100%;height:420px;"></div>
+<div class="plotly html-widget html-widget-output shiny-report-size shiny-report-theme html-fill-item html-fill-container" id="media_frequency_chart" style="width:100%;height:460px;"></div>
 </div>
 </div>
-<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
-<!-- ABOUT PAGE -->
 </div>
+<div class="split-side html-fill-item html-fill-container">
+<p>Each bar shows how often people use a platform, as a share of everyone who answered for that platform. Values combine the selected regions and are weighted by the number of people who answered each item.</p>
+</div>
+</div>
+</div>
+<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div><!-- ABOUT PAGE -->
 </div>
 </div>
 </div><div id="about" class="dashboard-page tab-pane grid-skip html-fill-item html-fill-container" data-orientation="rows" aria-labelledby="tab-about">
-<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, max-content) minmax(3em, 1fr) minmax(3em, max-content) minmax(3em, max-content); grid-auto-columns: minmax(0, 1fr);">
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, max-content) minmax(3em, max-content) minmax(3em, 1fr) minmax(3em, 1fr); grid-auto-columns: minmax(0, 1fr);">
 <div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr);
 grid-auto-rows: minmax(0, 1fr);">
 <div class="card html-fill-item html-fill-container bslib-card" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()">
 <div class="card-body html-fill-item html-fill-container">
+<div class="about-text html-fill-item html-fill-container">
 <strong>The problem is:</strong>
 <p>Although the Philippines has a high basic literacy rate, its functional literacy rate is considerably lower. Regional differences in literacy outcomes and media exposure make it difficult to identify literacy gaps and understand how media exposure is associated with literacy using statistical tables alone.</p>
 <p>Local government units (LGUs), policymakers, and educators need an accessible way to explore these patterns and identify regions that may require further educational support.</p>
@@ -260,10 +290,14 @@ grid-auto-rows: minmax(0, 1fr);">
 <strong>The central question is:</strong>
 <p>Across Philippine regions, are higher levels of media exposure associated with higher basic or functional literacy rates?</p>
 </div>
+</div>
 <script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
 </div>
 <div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr);
 grid-auto-rows: minmax(0, 1fr);">
+<div class="card html-fill-item html-fill-container bslib-card" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()">
+<div class="card-body html-fill-item html-fill-container">
+<div class="about-text html-fill-item html-fill-container">
 <div class="card cell html-fill-item html-fill-container bslib-card" data-bslib-card-init="" data-require-bs-caller="card()">
 <div class="card-body html-fill-item html-fill-container">
 <div class="cell-output-display html-fill-item html-fill-container no-overflow-x">
@@ -272,10 +306,15 @@ grid-auto-rows: minmax(0, 1fr);">
 </div>
 <script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
 </div>
-<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr);
+</div>
+<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
+</div>
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 62fr) minmax(3em, 38fr);
 grid-auto-rows: minmax(0, 1fr);">
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, max-content); grid-auto-columns: minmax(0, 1fr);">
 <div class="card html-fill-item html-fill-container bslib-card" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()">
 <div class="card-body html-fill-item html-fill-container">
+<div class="about-text html-fill-item html-fill-container">
 <strong>Analytical Insights</strong>
 <ul>
 <li><p>Basic literacy rates are evidently higher than functional literacy rates across all Philippine regions, implying that while most Filipinos possess fundamental reading and writing skills, a gap remains in higher-order comprehension and application skills.</p></li>
@@ -290,9 +329,15 @@ grid-auto-rows: minmax(0, 1fr);">
 <li><p>Numerous media indicators remain statistically significant even after adjustment tests, showing that the strongest relationships are not due to chance.</p></li>
 <li><p>The findings suggest that regions with higher engagement in digital and information-focused platforms tend to perform better in both basic and functional literacy.</p></li>
 <li><p>The findings exhibit a relationship between media exposure and literacy. However, they do not prove that media exposure positively heightens literacy rates. Other factors to consider are education quality, income, and access to technology, which may influence the results.</p></li>
-<li><p>Overall, the results suggest that accessibility and engagement with digital and information-based media environments are strongly associated with higher literacy performance across Philippine regions, implying that these media indicators are valuable considerations in improving literacy and education within the country.<br>
-</p></li>
+<li><p>Overall, the results suggest that accessibility and engagement with digital and information-based media environments are strongly associated with higher literacy performance across Philippine regions, implying that these media indicators are valuable considerations in improving literacy and education within the country.</p></li>
 </ul>
+</div>
+</div>
+<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
+</div><div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, max-content); grid-auto-columns: minmax(0, 1fr);">
+<div class="card html-fill-item html-fill-container bslib-card" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()">
+<div class="card-body html-fill-item html-fill-container">
+<div class="about-text html-fill-item html-fill-container">
 <strong>Recommendations to consider</strong>
 <ul>
 <li><p>Develop functional literacy programs that strengthen reading comprehension, critical thinking, and the practical application of information, particularly in regions with a large gap between basic and functional literacy.</p></li>
@@ -301,12 +346,16 @@ grid-auto-rows: minmax(0, 1fr);">
 <li><p>Regularly monitor regional literacy and media exposure indicators to identify areas needing educational support and guide future research and interventions.</p></li>
 </ul>
 </div>
+</div>
 <script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
 </div>
-<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr);
+</div>
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 50fr) minmax(3em, 50fr);
 grid-auto-rows: minmax(0, 1fr);">
+<div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, max-content); grid-auto-columns: minmax(0, 1fr);">
 <div class="card html-fill-item html-fill-container bslib-card" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()">
 <div class="card-body html-fill-item html-fill-container">
+<div class="about-text html-fill-item html-fill-container">
 <strong>Tables represented in this dashboard:</strong>
 <ul>
 <li>Literacy Table 1: Basic literacy by region, sex, and age group.</li>
@@ -316,9 +365,6 @@ grid-auto-rows: minmax(0, 1fr);">
 <li>Media Tables 2a–2c: Regional reading, audio/visual, and internet exposure.</li>
 <li>Media Table 3: Frequency of exposure to media platforms in 2024.</li>
 </ul>
-<p><strong>Methods:</strong> Descriptive statistics, regional comparisons, percentage-point gaps, and Spearman rank correlation. The correlation analysis pairs the basic and functional literacy rates of Literacy Table 4 with each media exposure indicator of Media Tables 2a, 2b and 2c. All rates cover ages 10 to 64, and the regions selected in the sidebar are used (all matched regions by default; the number of observations is shown with each result). Because many indicators are tested together, Holm-adjusted p-values are reported next to the unadjusted ones. When regions are combined, rates are weighted by the population aged 10 to 64 stored in the CSV files.</p>
-<p><strong>Interpretation caution:</strong> Regional correlation is an ecological, region-level analysis. It cannot establish that media exposure causes literacy to increase. Differences may also be associated with education, income, infrastructure, language, age composition, and other factors. A small number of regional observations also limits statistical power.</p>
-<p><strong>Data handling:</strong> All rates in the CSV templates should be numeric percentages on a 0–100 scale (for example, enter <code>93.4</code>, not <code>0.934</code> or <code>93.4%</code>). Population fields should be numeric counts, and every converted CSV carries an <code>id</code> column and a <code>population</code> column written by data.r. Use consistent region names in the literacy and media CSV files so the tables can be joined correctly.</p>
 <p><strong>Primary source:</strong> Philippine Statistics Authority (PSA), Functional Literacy, Education and Mass Media Survey (FLEMMS) 2024 tables supplied and compiled by the group. Add the exact PSA publication title, source URL, access date, and table/page references used in your final submission.</p>
 <ol type="1">
 <li>&nbsp;&nbsp;&nbsp;Functional Literacy, Education and Mass Media Survey (FLEMMS) 2024<br>
@@ -329,8 +375,21 @@ grid-auto-rows: minmax(0, 1fr);">
 <a href="https://psa.gov.ph/content/over-68-million-filipinos-aged-10-64-years-used-internet-social-media-2024">https://psa.gov.ph/content/over-68-million-filipinos-aged-10-64-years-used-internet-social-media-2024</a></li>
 </ol>
 </div>
-<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div><div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden html-fill-item html-fill-container">
+</div>
+<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
+</div><div class="html-fill-item html-fill-container bslib-grid" style="display: grid; grid-template-rows: minmax(3em, max-content); grid-auto-columns: minmax(0, 1fr);">
+<div class="card html-fill-item html-fill-container bslib-card" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()">
+<div class="card-body html-fill-item html-fill-container">
+<div class="about-text html-fill-item html-fill-container">
+<p><strong>Methods:</strong> Descriptive statistics, regional comparisons, percentage-point gaps, and Spearman rank correlation. The correlation analysis pairs the basic and functional literacy rates of Literacy Table 4 with each media exposure indicator of Media Tables 2a, 2b and 2c. All rates cover ages 10 to 64, and the regions selected in the sidebar are used (all matched regions by default; the number of observations is shown with each result). Because many indicators are tested together, Holm-adjusted p-values are reported next to the unadjusted ones. When regions are combined, rates are weighted by the population aged 10 to 64 stored in the CSV files.</p>
+<p><strong>Interpretation caution:</strong> Regional correlation is an ecological, region-level analysis. It cannot establish that media exposure causes literacy to increase. Differences may also be associated with education, income, infrastructure, language, age composition, and other factors. A small number of regional observations also limits statistical power.</p>
+<p><strong>Data handling:</strong> All rates in the CSV templates should be numeric percentages on a 0–100 scale (for example, enter <code>93.4</code>, not <code>0.934</code> or <code>93.4%</code>). Population fields should be numeric counts, and every converted CSV carries an <code>id</code> column and a <code>population</code> column written by data.r. Use consistent region names in the literacy and media CSV files so the tables can be joined correctly.</p>
+</div>
+</div>
+<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
+<div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden html-fill-item html-fill-container">
 
+</div>
 </div>
 </div>
 </div>
@@ -344,16 +403,23 @@ grid-auto-rows: minmax(0, 1fr);">
   --teal: #43aa8b;
   --orange: #e07a36;
   --purple: #8064a2;
-  --page-bg: #f4f7fb;
+  --page-bg: #f6f8fb;
+  --ink: #1f2933;
+  --ink-soft: #000000;
+  --line: #e6ebf1;
 }
 
 body {
   background: var(--page-bg);
+  color: var(--ink);
+  font-feature-settings: "tnum" 1;
 }
 
+/* ---------- Navigation ---------- */
 .navbar {
   background: var(--navy) !important;
-  box-shadow: 0 2px 12px rgba(20, 36, 59, 0.14);
+  box-shadow: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .navbar .navbar-brand,
@@ -361,11 +427,17 @@ body {
   color: #ffffff !important;
 }
 
+.navbar .nav-link {
+  border-bottom: 2px solid transparent;
+}
+
 .navbar .nav-link.active,
 .navbar .nav-link:hover {
   color: #a9dbe8 !important;
+  border-bottom-color: #a9dbe8;
 }
 
+/* ---------- Page layout ---------- */
 .dashboard-page {
   padding-top: 0.4rem;
 }
@@ -376,6 +448,7 @@ body {
   grid-template-rows: none !important;
   grid-auto-rows: auto !important;
   align-items: start;
+  gap: 0.9rem;
 }
 
 .dashboard-page .card {
@@ -383,15 +456,39 @@ body {
   min-height: 0;
 }
 
+/* ---------- Cards: flat, thin outline, no shadow ---------- */
 .card {
-  border: 1px solid #e5eaf1;
-  border-radius: 14px;
-  box-shadow: 0 3px 12px rgba(30, 50, 80, 0.045);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: none;
+  background: #ffffff;
 }
 
+.card-header {
+  background: transparent;
+  border-bottom: 1px solid var(--line);
+  color: var(--navy);
+  font-size: 0.95rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+}
+
+.card-body {
+  padding: 1rem 1.2rem;
+}
+
+/* Plots sit directly on the card: no extra padding around them. */
+.card-body:has(.plotly) {
+  padding: 0.4rem 0.6rem;
+}
+
+/* ---------- KPI cards (unchanged from the previous styling) ---------- */
 /* The Quarto card around each KPI is the visible box.
    The inner .kpi-card is now just content, so there is no double outline. */
 .card:has(.kpi-card) {
+  border: 1px solid #e5eaf1;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(30, 50, 80, 0.045);
   border-top: 4px solid var(--blue);
 }
 
@@ -445,20 +542,173 @@ body {
   font-size: 0.75rem;
 }
 
+/* ---------- Visualization + text merged into one card ---------- */
+.split-card {
+  width: 100%;
+}
+
+.split-card>.card-body,
+.split-card {
+  padding: 0.8rem 1rem;
+}
+
+/* Visualization on the left, text on the right, both aligned to the top. */
+.split-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 30%;
+  grid-auto-flow: column;
+  align-items: start;
+  column-gap: 1.2rem;
+  width: 100%;
+}
+
+.split-main {
+  grid-column: 1;
+  min-width: 0;
+  align-self: start;
+}
+
+.split-side {
+  grid-column: 2;
+  align-self: center;
+  padding-left: 1.2rem;
+  border-left: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.split-side> :first-child,
+.split-side>.shiny-input-container:first-child {
+  margin-top: 0;
+}
+
+.split-side p {
+  margin-bottom: 0.6rem;
+}
+
+/* Anything Quarto wraps inside the merged card must not draw its own box. */
+.split-card .card,
+.split-card .card-body {
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  padding: 0;
+}
+
+@media (max-width: 992px) {
+  .split-row {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-flow: row;
+  }
+
+  .split-main,
+  .split-side {
+    grid-column: 1;
+  }
+
+  .split-side {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    padding: 0.8rem 0 0;
+  }
+}
+
+/* ---------- Correlation summary ---------- */
 .correlation-card {
-  padding: 1rem;
-  background: #f2f7fb;
-  border: 1px solid #dce8f1;
-  border-radius: 12px;
+  padding: 0.2rem 0 0;
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+}
+
+/* Compact so the right-hand column stays within the scatter plot's height. */
+.correlation-card p {
+  margin-bottom: 0.3rem;
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.correlation-card .kpi-label {
+  font-size: 0.78rem;
+}
+
+.correlation-note {
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+  line-height: 1.45;
+  text-align: justify;
+  margin: 0;
+}
+
+.dashboard-page .shiny-input-container {
+  margin-bottom: 0.6rem;
+  width: 100%;
+}
+
+.correlation-card small {
+  color: var(--ink-soft);
 }
 
 .correlation-value {
   color: var(--blue);
-  font-size: 1.8rem;
+  font-size: 1.5rem;
   font-weight: 750;
-  margin: 0.25rem 0 0.5rem;
+  margin: 0.1rem 0 0.35rem;
 }
 
+/* ---------- Controls ---------- */
+.form-label,
+.control-label {
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.form-select,
+.form-control,
+.selectize-input {
+  border-color: var(--line);
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+.form-select:focus,
+.form-control:focus,
+.selectize-input.focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 2px rgba(39, 125, 161, 0.15);
+}
+
+/* ---------- Tables ---------- */
+.table-wide {
+  overflow-x: auto;
+}
+
+table.table {
+  font-size: 0.82rem;
+  margin-bottom: 0;
+}
+
+table.table> :not(caption)>*>* {
+  border-bottom-color: var(--line);
+  padding: 0.4rem 0.6rem;
+}
+
+table.table thead th {
+  color: var(--ink-soft);
+  font-weight: 650;
+  border-bottom: 2px solid var(--line);
+  white-space: nowrap;
+}
+
+table.table-striped>tbody>tr:nth-of-type(odd)>* {
+  --bs-table-accent-bg: #f8fafc;
+}
+
+/* ---------- Text: findings and About page ---------- */
 .findings-wrap h4 {
   color: var(--navy);
   font-size: 1.05rem;
@@ -470,6 +720,37 @@ body {
   margin-bottom: 0.45rem;
 }
 
+.about-text {
+  width: 100%;
+  max-width: none;
+  line-height: 1.6;
+}
+
+.about-text p,
+.about-text li,
+.findings-wrap p {
+  text-align: justify;
+  hyphens: auto;
+}
+
+.about-text p {
+  margin-bottom: 0.8rem;
+}
+
+.about-text li {
+  margin-bottom: 0.55rem;
+}
+
+.about-text strong {
+  color: var(--navy);
+}
+
+.about-text a {
+  color: var(--blue);
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Sidebar ---------- */
 .sidebar-help {
   color: #718096;
   font-size: 0.82rem;
@@ -479,6 +760,11 @@ body {
 @media (max-width: 768px) {
   .kpi-value {
     font-size: 1.65rem;
+  }
+
+  .about-text p,
+  .about-text li {
+    text-align: left;
   }
 }</style>
 <div class="cell-output-display no-overflow-x">
@@ -696,6 +982,28 @@ label_for <- function(col) {
     }
     tools::toTitleCase(gsub("_", " ", col))
 }
+
+# ---- Minimal chart styling (data-ink): no frame, no minor grid, light guides ----
+theme_clean <- function(base_size = 12) {
+    ggplot2::theme_minimal(base_size = base_size) +
+        ggplot2::theme(
+            panel.grid = ggplot2::element_blank(),
+            panel.grid.major.x = ggplot2::element_line(color = "#E9EDF2", linewidth = 0.3),
+            axis.ticks = ggplot2::element_blank(),
+            axis.text = ggplot2::element_text(color = "#5B6573"),
+            axis.title = ggplot2::element_text(color = "#5B6573", size = base_size - 1),
+            legend.position = "top",
+            legend.title = ggplot2::element_blank(),
+            legend.text = ggplot2::element_text(color = "#5B6573")
+        )
+}
+
+# Hide the plotly toolbar; the hover text carries the exact values.
+quiet_plotly <- function(p) {
+    plotly::config(p, displayModeBar = FALSE)
+}
+
+media_palette <- c("#277DA1", "#43AA8B", "#E07A36")
 
 group_for <- function(col) {
     if (col %in% names(indicator_groups)) {
@@ -935,10 +1243,9 @@ output$home_literacy_chart <- renderPlotly({
         ggplot2::scale_fill_manual(values = c("Basic literacy" = "#277DA1", "Functional literacy" = "#43AA8B")) +
         ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20), expand = c(0, 0)) +
         ggplot2::labs(x = NULL, y = "Rate (%)", fill = NULL) +
-        ggplot2::theme_minimal(base_size = 12) +
-        ggplot2::theme(legend.position = "top", panel.grid.minor = ggplot2::element_blank())
+        theme_clean()
 
-    plotly::ggplotly(p, tooltip = "text")
+    quiet_plotly(plotly::ggplotly(p, tooltip = "text"))
 })
 
 # Home: media exposure comparison.
@@ -972,12 +1279,12 @@ output$home_media_chart <- renderPlotly({
     ) +
         ggplot2::geom_col(position = "dodge", width = 0.72) +
         ggplot2::coord_flip() +
+        ggplot2::scale_fill_manual(values = unname(media_palette)) +
         ggplot2::scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20), expand = c(0, 0)) +
         ggplot2::labs(x = NULL, y = "Exposure rate (%)", fill = NULL) +
-        ggplot2::theme_minimal(base_size = 12) +
-        ggplot2::theme(legend.position = "top", panel.grid.minor = ggplot2::element_blank())
+        theme_clean()
 
-    plotly::ggplotly(p, tooltip = "text")
+    quiet_plotly(plotly::ggplotly(p, tooltip = "text"))
 })
 
 # Scatter plot and correlation summary use the selected regions.
@@ -1016,21 +1323,24 @@ output$correlation_scatter <- renderPlotly({
             data = d, x = ~x, y = ~y,
             type = "scatter", mode = "markers+text",
             text = ~region, textposition = "top center",
-            textfont = list(size = 10, color = "#42536a"),
+            textfont = list(size = 10, color = "#8A94A3"),
             hovertext = ~hover, hoverinfo = "text",
-            marker = list(size = 9, color = "#277DA1", opacity = 0.9),
+            marker = list(size = 8, color = "#277DA1", opacity = 0.85),
             showlegend = FALSE
         ) |>
         plotly::add_lines(
             data = fit_line, x = ~x, y = ~y,
-            line = list(color = "#E07A36", width = 2),
+            line = list(color = "#E07A36", width = 1.5, dash = "dot"),
             hoverinfo = "skip", showlegend = FALSE
         ) |>
         plotly::layout(
-            xaxis = list(title = paste0(x_label, " (%)"), zeroline = FALSE),
-            yaxis = list(title = paste0(y_label, " (%)"), zeroline = FALSE),
-            margin = list(t = 20)
-        )
+            xaxis = list(title = paste0(x_label, " (%)"), zeroline = FALSE, showgrid = FALSE,
+                         showline = FALSE, ticks = "", titlefont = list(size = 12, color = "#5B6573")),
+            yaxis = list(title = paste0(y_label, " (%)"), zeroline = FALSE, gridcolor = "#E9EDF2",
+                         showline = FALSE, ticks = "", titlefont = list(size = 12, color = "#5B6573")),
+            margin = list(t = 10)
+        ) |>
+        plotly::config(displayModeBar = FALSE)
 })
 
 output$correlation_summary <- renderUI({
@@ -1084,13 +1394,15 @@ output$correlation_heatmap <- renderPlotly({
         colorscale = list(c(0, "#D96C5F"), c(0.5, "#FFFFFF"), c(1, "#277DA1")),
         texttemplate = "%{z:.2f}",
         hovertemplate = "%{y}<br>%{x}<br>rho = %{z:.3f}<extra><\u002fextra>",
-        colorbar = list(title = "rho")
+        xgap = 2, ygap = 2,
+        colorbar = list(title = "", thickness = 10, len = 0.6, outlinewidth = 0)
     ) |>
         plotly::layout(
-            xaxis = list(title = ""),
-            yaxis = list(title = "", autorange = "reversed"),
+            xaxis = list(title = "", ticks = "", showgrid = FALSE),
+            yaxis = list(title = "", autorange = "reversed", ticks = "", showgrid = FALSE),
             margin = list(l = 10)
-        )
+        ) |>
+        plotly::config(displayModeBar = FALSE)
 })
 
 output$correlation_table <- renderTable(
@@ -1146,12 +1458,14 @@ output$media_frequency_chart <- renderPlotly({
         x = platform, y = exposure_rate, fill = frequency,
         text = paste0(platform, "<br>", frequency, ": ", sprintf("%.1f%%", exposure_rate), tip)
     )) +
-        ggplot2::geom_col(position = "fill") +
-        ggplot2::scale_y_continuous(labels = scales::label_percent()) +
-        ggplot2::labs(x = NULL, y = "Share within platform", fill = "Frequency") +
-        ggplot2::theme_minimal(base_size = 12) +
-        ggplot2::theme(legend.position = "top", axis.text.x = ggplot2::element_text(angle = 25, hjust = 1))
-    plotly::ggplotly(p, tooltip = "text")
+        ggplot2::geom_col(position = "fill", width = 0.7) +
+        ggplot2::coord_flip() +
+        ggplot2::scale_x_discrete(limits = rev(levels(plot_data$platform))) +
+        ggplot2::scale_y_continuous(labels = scales::label_percent(), expand = c(0, 0)) +
+        ggplot2::scale_fill_viridis_d(option = "mako", begin = 0.25, end = 0.92, direction = -1) +
+        ggplot2::labs(x = NULL, y = "Share within platform", fill = NULL) +
+        theme_clean()
+    quiet_plotly(plotly::ggplotly(p, tooltip = "text"))
 })
 
 # Auto-generated summary to help the group interpret its selected results.

@@ -5,16 +5,23 @@
   --teal: #43aa8b;
   --orange: #e07a36;
   --purple: #8064a2;
-  --page-bg: #f4f7fb;
+  --page-bg: #f6f8fb;
+  --ink: #1f2933;
+  --ink-soft: #000000;
+  --line: #e6ebf1;
 }
 
 body {
   background: var(--page-bg);
+  color: var(--ink);
+  font-feature-settings: "tnum" 1;
 }
 
+/* ---------- Navigation ---------- */
 .navbar {
   background: var(--navy) !important;
-  box-shadow: 0 2px 12px rgba(20, 36, 59, 0.14);
+  box-shadow: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .navbar .navbar-brand,
@@ -22,11 +29,17 @@ body {
   color: #ffffff !important;
 }
 
+.navbar .nav-link {
+  border-bottom: 2px solid transparent;
+}
+
 .navbar .nav-link.active,
 .navbar .nav-link:hover {
   color: #a9dbe8 !important;
+  border-bottom-color: #a9dbe8;
 }
 
+/* ---------- Page layout ---------- */
 .dashboard-page {
   padding-top: 0.4rem;
 }
@@ -37,6 +50,7 @@ body {
   grid-template-rows: none !important;
   grid-auto-rows: auto !important;
   align-items: start;
+  gap: 0.9rem;
 }
 
 .dashboard-page .card {
@@ -44,15 +58,39 @@ body {
   min-height: 0;
 }
 
+/* ---------- Cards: flat, thin outline, no shadow ---------- */
 .card {
-  border: 1px solid #e5eaf1;
-  border-radius: 14px;
-  box-shadow: 0 3px 12px rgba(30, 50, 80, 0.045);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: none;
+  background: #ffffff;
 }
 
+.card-header {
+  background: transparent;
+  border-bottom: 1px solid var(--line);
+  color: var(--navy);
+  font-size: 0.95rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+}
+
+.card-body {
+  padding: 1rem 1.2rem;
+}
+
+/* Plots sit directly on the card: no extra padding around them. */
+.card-body:has(.plotly) {
+  padding: 0.4rem 0.6rem;
+}
+
+/* ---------- KPI cards (unchanged from the previous styling) ---------- */
 /* The Quarto card around each KPI is the visible box.
    The inner .kpi-card is now just content, so there is no double outline. */
 .card:has(.kpi-card) {
+  border: 1px solid #e5eaf1;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(30, 50, 80, 0.045);
   border-top: 4px solid var(--blue);
 }
 
@@ -106,20 +144,173 @@ body {
   font-size: 0.75rem;
 }
 
+/* ---------- Visualization + text merged into one card ---------- */
+.split-card {
+  width: 100%;
+}
+
+.split-card>.card-body,
+.split-card {
+  padding: 0.8rem 1rem;
+}
+
+/* Visualization on the left, text on the right, both aligned to the top. */
+.split-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 30%;
+  grid-auto-flow: column;
+  align-items: start;
+  column-gap: 1.2rem;
+  width: 100%;
+}
+
+.split-main {
+  grid-column: 1;
+  min-width: 0;
+  align-self: start;
+}
+
+.split-side {
+  grid-column: 2;
+  align-self: center;
+  padding-left: 1.2rem;
+  border-left: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.split-side> :first-child,
+.split-side>.shiny-input-container:first-child {
+  margin-top: 0;
+}
+
+.split-side p {
+  margin-bottom: 0.6rem;
+}
+
+/* Anything Quarto wraps inside the merged card must not draw its own box. */
+.split-card .card,
+.split-card .card-body {
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  padding: 0;
+}
+
+@media (max-width: 992px) {
+  .split-row {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-flow: row;
+  }
+
+  .split-main,
+  .split-side {
+    grid-column: 1;
+  }
+
+  .split-side {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    padding: 0.8rem 0 0;
+  }
+}
+
+/* ---------- Correlation summary ---------- */
 .correlation-card {
-  padding: 1rem;
-  background: #f2f7fb;
-  border: 1px solid #dce8f1;
-  border-radius: 12px;
+  padding: 0.2rem 0 0;
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+}
+
+/* Compact so the right-hand column stays within the scatter plot's height. */
+.correlation-card p {
+  margin-bottom: 0.3rem;
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.correlation-card .kpi-label {
+  font-size: 0.78rem;
+}
+
+.correlation-note {
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+  line-height: 1.45;
+  text-align: justify;
+  margin: 0;
+}
+
+.dashboard-page .shiny-input-container {
+  margin-bottom: 0.6rem;
+  width: 100%;
+}
+
+.correlation-card small {
+  color: var(--ink-soft);
 }
 
 .correlation-value {
   color: var(--blue);
-  font-size: 1.8rem;
+  font-size: 1.5rem;
   font-weight: 750;
-  margin: 0.25rem 0 0.5rem;
+  margin: 0.1rem 0 0.35rem;
 }
 
+/* ---------- Controls ---------- */
+.form-label,
+.control-label {
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.form-select,
+.form-control,
+.selectize-input {
+  border-color: var(--line);
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+.form-select:focus,
+.form-control:focus,
+.selectize-input.focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 2px rgba(39, 125, 161, 0.15);
+}
+
+/* ---------- Tables ---------- */
+.table-wide {
+  overflow-x: auto;
+}
+
+table.table {
+  font-size: 0.82rem;
+  margin-bottom: 0;
+}
+
+table.table> :not(caption)>*>* {
+  border-bottom-color: var(--line);
+  padding: 0.4rem 0.6rem;
+}
+
+table.table thead th {
+  color: var(--ink-soft);
+  font-weight: 650;
+  border-bottom: 2px solid var(--line);
+  white-space: nowrap;
+}
+
+table.table-striped>tbody>tr:nth-of-type(odd)>* {
+  --bs-table-accent-bg: #f8fafc;
+}
+
+/* ---------- Text: findings and About page ---------- */
 .findings-wrap h4 {
   color: var(--navy);
   font-size: 1.05rem;
@@ -131,6 +322,37 @@ body {
   margin-bottom: 0.45rem;
 }
 
+.about-text {
+  width: 100%;
+  max-width: none;
+  line-height: 1.6;
+}
+
+.about-text p,
+.about-text li,
+.findings-wrap p {
+  text-align: justify;
+  hyphens: auto;
+}
+
+.about-text p {
+  margin-bottom: 0.8rem;
+}
+
+.about-text li {
+  margin-bottom: 0.55rem;
+}
+
+.about-text strong {
+  color: var(--navy);
+}
+
+.about-text a {
+  color: var(--blue);
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Sidebar ---------- */
 .sidebar-help {
   color: #718096;
   font-size: 0.82rem;
@@ -140,5 +362,10 @@ body {
 @media (max-width: 768px) {
   .kpi-value {
     font-size: 1.65rem;
+  }
+
+  .about-text p,
+  .about-text li {
+    text-align: left;
   }
 }
